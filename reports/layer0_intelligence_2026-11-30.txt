@@ -1,0 +1,46 @@
+=================================================================
+  MARKET INTELLIGENCE REPORT — Monday, November 30 2026
+  Layer 0 | Generated: 11:21 AM IST
+=================================================================
+
+MARKET REGIME    : BULL
+CONFIDENCE SCORE : 60/100
+TREND TYPE       : BREAKOUT_FRIENDLY
+SIZE MULTIPLIER  : 1.0x
+
+INDIAN MARKET (prev close):
+  Nifty 50              :  26,150.55  (+2.12%)
+  Bank Nifty            :  64,787.15  (+2.77%)
+  India VIX             :      16.16  (-2.39%)
+
+GIFT NIFTY (pre-market indicator):
+  Open estimate  : 26359.75  [ESTIMATED]
+  Change vs prev : +0.80%
+  Bias           : BULLISH
+  Based on       : S&P 500 +1.60% overnight (GIFT Nifty unavailable)
+
+FII/DII FLOWS (prev session):
+  FII Net : Rs 0 cr
+  DII Net : Rs 0 cr
+
+GLOBAL MACRO (overnight impact):
+  S&P 500 (US)          :   7,297.49  (+1.60%)
+  Nasdaq (US)           :  24,129.50  (+2.31%)
+  US VIX                :      23.42  (-1.64%)
+  Crude Oil (WTI)       :      83.78  (+0.84%)
+  Gold                  :   3,689.60  (+1.37%)
+  Silver                :      44.21  (+2.42%)
+  USD/INR               :      92.32  (-0.14%)
+
+REGIME FACTORS:
+  * GIFT Nifty est. +0.8% (bullish)
+  * India VIX 16.16 (normal)
+  * FII flows neutral (Rs 0 cr)
+
+SECTOR ROTATION POSTURE:
+  Prioritize : Metals, IT, Banking, Infra
+  Avoid      : None
+
+TRADING VERDICT: Full position sizing. Favor breakouts and momentum. All sectors open.
+
+=================================================================
