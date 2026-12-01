@@ -1,0 +1,158 @@
+=================================================================
+  MOMENTUM SCANNER v2 (NSE) — Tuesday, December 01 2026 07:39 PM
+=================================================================
+
+MARKET REGIME: BULL  [GO]
+  Nifty 50:  Rs26150.55  | Today: +2.1%  | 1W: +1.4%
+  EMA20: ABOVE  | EMA50: ABOVE
+  India VIX: 16.16  (-2.4%)
+
+SECTOR PERFORMANCE (today avg):
+  Leading : Energy (+nan%) | IT (+nan%) | Banking (+nan%)
+  Lagging : Electricals (+nan%) | NewEconomy (+nan%) | PSU (+nan%)
+
+Found 31 momentum stocks → 9 pass regime filter.
+
+#    Ticker           Price    Day%    RSI    Vol   52wH%     RS   Ext  Score  Grade
+--------------------------------------------------------------------------------
+1    NHPC         Rs     nan   +nan%   61.2   1.8x   +nan%   +2.9%  0.0x    6/10   A
+2    DRREDDY      Rs     nan   +nan%   55.6   2.5x   +nan%   -3.2%  0.0x    6/10   A
+3    TECHM        Rs     nan   +nan%   67.9   1.4x   +nan%   +2.7%  0.0x    5/10   B
+4    POWERGRID    Rs     nan   +nan%   69.4   2.1x   +nan%   +2.2%  0.0x    5/10   B
+5    HAL          Rs     nan   +nan%   69.0   2.1x   +nan%   +1.8%  0.0x    5/10   B
+6    NYKAA        Rs     nan   +nan%   57.4   0.8x   +nan%   +1.1%  0.0x    5/10   B
+7    INFY         Rs     nan   +nan%   60.6   0.9x   +nan%   +0.8%  0.0x    5/10   B
+8    KOTAKBANK    Rs     nan   +nan%   67.8   1.1x   +nan%   +0.2%  0.0x    5/10   B
+9    WIPRO        Rs     nan   +nan%   56.6   0.7x   +nan%   -1.4%  0.0x    5/10   B
+
+COLUMNS: Day% = today change | RSI | Vol = volume ratio vs 20d avg |
+         52wH% = distance from 52w high | RS = relative to Nifty today |
+         Ext = ATR extension (>2x = overstretched) | Grade: A+/A/B/C
+
+=================================================================
+  DETAIL — TOP 10
+=================================================================
+
+  NHPC (Energy) — Rsnan | Grade A | 6/10
+  52w: Rs69.84 — Rs85.15 | ATR: nan%/day | Ext: 0x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [+] Volume > 1.5x avg
+    [-] Far from 52w High (>10%)
+    [-] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+2.9%)
+    [+] Not ATR-extended (0.0x ATR from SMA20)
+    [-] In leading sector (Energy)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  DRREDDY (Pharma) — Rsnan | Grade A | 6/10
+  52w: Rs1135.6 — Rs1400.9 | ATR: nan%/day | Ext: 0x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [+] Volume > 1.5x avg
+    [-] Far from 52w High (>10%)
+    [+] RS vs Nifty (55d slope +ve)
+    [-] Outperforming Nifty today (-3.2%)
+    [+] Not ATR-extended (0.0x ATR from SMA20)
+    [-] In leading sector (Pharma)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  TECHM (IT) — Rsnan | Grade B | 5/10
+  52w: Rs643.66 — Rs950.5 | ATR: nan%/day | Ext: 0x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [-] MACD Bullish
+    [-] Volume > 1.5x avg
+    [-] Far from 52w High (>10%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+2.7%)
+    [+] Not ATR-extended (0.0x ATR from SMA20)
+    [-] In leading sector (IT)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  POWERGRID (Energy) — Rsnan | Grade B | 5/10
+  52w: Rs241.84 — Rs315.74 | ATR: nan%/day | Ext: 0x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [-] MACD Bullish
+    [+] Volume > 1.5x avg
+    [-] Far from 52w High (>10%)
+    [-] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+2.2%)
+    [+] Not ATR-extended (0.0x ATR from SMA20)
+    [-] In leading sector (Energy)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  HAL (Defence) — Rsnan | Grade B | 5/10
+  52w: Rs3480.15 — Rs5274.2 | ATR: nan%/day | Ext: 0x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [-] MACD Bullish
+    [+] Volume > 1.5x avg
+    [-] Far from 52w High (>10%)
+    [-] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+1.8%)
+    [+] Not ATR-extended (0.0x ATR from SMA20)
+    [-] In leading sector (Defence)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  NYKAA (NewEconomy) — Rsnan | Grade B | 5/10
+  52w: Rs234.7 — Rs365.2 | ATR: nan%/day | Ext: 0x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [-] Far from 52w High (>10%)
+    [-] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+1.1%)
+    [+] Not ATR-extended (0.0x ATR from SMA20)
+    [-] In leading sector (NewEconomy)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  INFY (IT) — Rsnan | Grade B | 5/10
+  52w: Rs963.23 — Rs1616.97 | ATR: nan%/day | Ext: 0x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [-] MACD Bullish
+    [-] Volume > 1.5x avg
+    [-] Far from 52w High (>10%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.8%)
+    [+] Not ATR-extended (0.0x ATR from SMA20)
+    [-] In leading sector (IT)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  KOTAKBANK (Banking) — Rsnan | Grade B | 5/10
+  52w: Rs352.79 — Rs515.8 | ATR: nan%/day | Ext: 0x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [-] MACD Bullish
+    [-] Volume > 1.5x avg
+    [-] Far from 52w High (>10%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.2%)
+    [+] Not ATR-extended (0.0x ATR from SMA20)
+    [-] In leading sector (Banking)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  WIPRO (IT) — Rsnan | Grade B | 5/10
+  52w: Rs156.79 — Rs262.81 | ATR: nan%/day | Ext: 0x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [-] Far from 52w High (>10%)
+    [+] RS vs Nifty (55d slope +ve)
+    [-] Outperforming Nifty today (-1.4%)
+    [+] Not ATR-extended (0.0x ATR from SMA20)
+    [-] In leading sector (IT)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+=================================================================
+  SCORING: 8-10=A+  6-7=A  5=B  <5=C
+  10 criteria (1pt each): RSI zone | MA stack | MACD |
+  Volume | 52w high | RS slope | RS today | Not extended |
+  Sector leader | RS accelerating
+=================================================================
