@@ -1,0 +1,88 @@
+=================================================================
+  MOMENTUM SCANNER v2 (NSE) — Thursday, December 03 2026 12:47 AM
+=================================================================
+
+MARKET REGIME: NEUTRAL [SELECTIVE]
+  Nifty 50:  Rs25893.25  | Today: -1.0%  | 1W: +2.1%
+  EMA20: ABOVE  | EMA50: ABOVE
+  India VIX: 15.77  (-2.4%)
+
+SECTOR PERFORMANCE (today avg):
+  Leading : Energy (+nan%) | IT (+nan%) | Banking (+nan%)
+  Lagging : Electricals (+nan%) | NewEconomy (+nan%) | PSU (+nan%)
+
+Found 41 momentum stocks → 4 pass regime filter.
+
+#    Ticker           Price    Day%    RSI    Vol   52wH%     RS   Ext  Score  Grade
+--------------------------------------------------------------------------------
+1    DRREDDY      Rs     nan   +nan%   58.8   1.7x   +nan%   +1.8%  0.0x    7/10   A
+2    TATACONSUM   Rs     nan   +nan%   58.5   0.7x   +nan%   +2.9%  0.0x    6/10   A
+3    WIPRO        Rs     nan   +nan%   59.0   0.5x   +nan%   +2.1%  0.0x    6/10   A
+4    TRENT        Rs     nan   +nan%   67.6   2.6x   +nan%   +1.5%  0.0x    6/10   A
+
+COLUMNS: Day% = today change | RSI | Vol = volume ratio vs 20d avg |
+         52wH% = distance from 52w high | RS = relative to Nifty today |
+         Ext = ATR extension (>2x = overstretched) | Grade: A+/A/B/C
+
+=================================================================
+  DETAIL — TOP 10
+=================================================================
+
+  DRREDDY (Pharma) — Rsnan | Grade A | 7/10
+  52w: Rs1135.6 — Rs1400.9 | ATR: nan%/day | Ext: 0x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [+] Volume > 1.5x avg
+    [-] Far from 52w High (>10%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+1.8%)
+    [+] Not ATR-extended (0.0x ATR from SMA20)
+    [-] In leading sector (Pharma)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  TATACONSUM (FMCG) — Rsnan | Grade A | 6/10
+  52w: Rs936.5 — Rs1260.34 | ATR: nan%/day | Ext: 0x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [-] Far from 52w High (>10%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+2.9%)
+    [+] Not ATR-extended (0.0x ATR from SMA20)
+    [-] In leading sector (FMCG)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  WIPRO (IT) — Rsnan | Grade A | 6/10
+  52w: Rs156.79 — Rs262.81 | ATR: nan%/day | Ext: 0x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [-] Far from 52w High (>10%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+2.1%)
+    [+] Not ATR-extended (0.0x ATR from SMA20)
+    [-] In leading sector (IT)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  TRENT (Consumer) — Rsnan | Grade A | 6/10
+  52w: Rs2193.96 — Rs4283.27 | ATR: nan%/day | Ext: 0x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [-] MACD Bullish
+    [+] Volume > 1.5x avg
+    [-] Far from 52w High (>10%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+1.5%)
+    [+] Not ATR-extended (0.0x ATR from SMA20)
+    [-] In leading sector (Consumer)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+=================================================================
+  SCORING: 8-10=A+  6-7=A  5=B  <5=C
+  10 criteria (1pt each): RSI zone | MA stack | MACD |
+  Volume | 52w high | RS slope | RS today | Not extended |
+  Sector leader | RS accelerating
+=================================================================
