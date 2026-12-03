@@ -1,0 +1,39 @@
+=================================================================
+  OPENING RANGE REPORT v2 — Thursday, December 03 2026 03:52 AM IST
+=================================================================
+
+NIFTY AT 9:45am: BEARISH
+  Price: 25739.25  |  Gap: +0.4%  |  VWAP: nan
+  ORB: 25739.25 — 25819.85
+
+REGIME: NEUTRAL  |  POSITION SIZE: HALF SIZE (Rs 25,000/trade)
+
+SUMMARY: 0 TRADE NOW | 0 WATCH | 1 WAIT | 3 SKIP
+
+=================================================================
+  WAIT — No Signal Yet
+=================================================================
+  TATACONSUM  [40%]  |  Rs 1115.3  |  ORB: 1113.6—1119.5  |  VWAP: 1115.7
+    [~] Inside opening range — direction not confirmed yet
+
+=================================================================
+  SKIP — No Valid Setup
+=================================================================
+  TRENT  [40%]  |  Rs 3423.8
+    [-] Below VWAP with no breakout — no valid long
+  DRREDDY  [30%]  |  Rs 1372.8
+    [-] Below VWAP with no breakout — no valid long
+  WIPRO  [30%]  |  Rs 192.23
+    [-] Below VWAP with no breakout — no valid long
+
+=================================================================
+  TRADE MANAGEMENT RULES:
+  1. Enter only on TRADE NOW — price must cross entry trigger
+  2. Confirm with volume spike at breakout candle
+  3. Sell 50% at Target 1 — move stop to entry (risk-free)
+  4. Trail stop below each new higher low for Target 2
+  5. Exit 100% if any 5-min candle closes below VWAP
+  6. Exit 100% if Nifty breaks its opening range low
+  7. No new entries after 1:30pm IST
+  8. Max 3 trades per day
+=================================================================
