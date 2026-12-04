@@ -1,0 +1,49 @@
+=================================================================
+  PERFORMANCE AUDIT — Friday, December 04 2026
+  Layer 3 | 01:37 PM IST
+=================================================================
+
+TODAY'S SUMMARY:
+  Good Wins       : 0
+  Good Losses     : 0
+  False Positives : 1
+  Valid Skips     : 0
+  Missed Trades   : 1
+
+TRADE-BY-TRADE BREAKDOWN:
+-----------------------------------------------------------------
+  [MISSED]     KOTAKBANK    | Verdict: WATCH
+               Entry: Rs 520.0 | Stop: Rs 517.8 | T1: Rs 537.64
+               EOD: O:519.0 H:537.0 L:514.0 C:529.9500122070312
+               Entry triggered but no target set — monitor
+
+  [FP]         ICICIBANK    | Verdict: TRADE NOW
+               Entry: Rs 1645.05 | Stop: Rs 1630.75 | T1: Rs 1702.33
+               EOD: O:1644.0 H:1667.300048828125 L:1630.800048828125 C:1663.0
+               Triggered but no target/stop hit — closed at Rs 1663.0 (+1.1%)
+
+=================================================================
+  RUNNING PERFORMANCE (100 days tracked)
+=================================================================
+  Total Trades    : 192
+  Win Rate        : 5.7%
+  Good Wins       : 11
+  Good Losses     : 55
+  False Positives : 126
+  Valid Skips     : 26
+  Missed Trades   : 342
+
+SYSTEM CALIBRATION NOTES:
+  Win rate low. Review regime filter — may be trading in wrong conditions.
+  High false positives — add VWAP reclaim confirmation before entry.
+  Many missed trades — entry trigger may be set too high above ORB.
+
+=================================================================
+  OUTCOME KEY:
+  GOOD_WIN      = Signal triggered, hit Target 1 or better
+  GOOD_LOSS     = Signal triggered, stop hit cleanly — system worked
+  FALSE_POSITIVE= Triggered but reversed without hitting SL
+  VALID_SKIP    = Correctly avoided a bad setup
+  MISSED_TRADE  = Did not trigger but setup would have worked
+  FALSE_NEGATIVE= Incorrectly skipped a winning setup
+=================================================================
