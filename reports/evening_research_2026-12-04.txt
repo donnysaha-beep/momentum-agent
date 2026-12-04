@@ -1,0 +1,229 @@
+=================================================================
+  EVENING RESEARCH REPORT v2 (NSE) — December 04, 2026
+=================================================================
+
+MARKET REGIME: NEUTRAL
+  Nifty 50: Rs25648.5  1D: -0.1%  1W: -0.9%  1M: +9.4%  3M: +6.5%
+
+Ticker             Price      1D      1M    RS-1M    RSI   Ext Verdict       
+---------------------------------------------------------------------------
+DRREDDY        Rs     nan    nan%    nan%     nan%   63.8  0.0x   WATCH NOW
+CIPLA          Rs     nan    nan%    nan%     nan%   64.7  0.0x   WATCH
+NYKAA          Rs     nan    nan%    nan%     nan%   59.0  0.0x   WATCH
+ADANIPORTS     Rs     nan    nan%    nan%     nan%   58.3  0.0x   WATCH
+KOTAKBANK      Rs     nan    nan%    nan%     nan%   68.6  0.0x   WATCH
+ICICIBANK      Rs     nan    nan%    nan%     nan%   62.7  0.0x   WATCH
+
+=================================================================
+  FULL DETAIL
+=================================================================
+
+  DRREDDY — Dr. Reddy's Laboratories Limited
+  Healthcare | Rs1.2T | P/E: 41.19083
+  Price: Rsnan  |  52w range: Rs1135.6 — Rs1405.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.9%
+    1M:  nan%  vs Nifty +9.4%  -> RS: nan%
+    3M:  nan%  vs Nifty +6.5%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 63.8  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 1.15x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Asian Equities Traded in the US as American Depositary Receipts Decline in Thursday Trading
+    * Asian Equities Traded in the US as American Depositary Receipts Fall in Wednesday Trading
+    * Dr. Reddy's (BSE:500124) Stock Fair Value Edges Higher After Margin Gains Ease Analyst Concerns
+    * Bausch (BHC) Down 4.4% Since Last Earnings Report: Can It Rebound?
+    * Asian Equities Traded in the US as American Depositary Receipts Decline in Wednesday Trading
+
+-----------------------------------------------------------------
+
+  CIPLA — Cipla Limited
+  Healthcare | Rs1.2T | P/E: 41.015625
+  Price: Rsnan  |  52w range: Rs1181.32 — Rs1516.57
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.9%
+    1M:  nan%  vs Nifty +9.4%  -> RS: nan%
+    3M:  nan%  vs Nifty +6.5%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 64.7  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 1.2x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
+
+  RECENT NEWS:
+    * 3 Indian Export Stocks That Could Benefit If The Rupee Hits 100 Against The Dollar
+    * Merck's $8.4 Billion Keytruda Fortress Gets a 2028 Warning
+    * India's Cipla posts another profit decline, names insider Dinesh Jain CFO
+    * Cipla Ltd (BOM:500087) Full Year 2026 Earnings Call Highlights: Strong India Growth and ...
+    * Pfizer Just Scored a Win That Wall Street Can't Ignore
+
+-----------------------------------------------------------------
+
+  NYKAA — FSN E-Commerce Ventures Limited
+  Consumer Cyclical | Rs1.0T | P/E: 317.0089
+  Price: Rsnan  |  52w range: Rs234.7 — Rs365.2
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.9%
+    1M:  nan%  vs Nifty +9.4%  -> RS: nan%
+    3M:  nan%  vs Nifty +6.5%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 59.0  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.56x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * 3 Indian Founder Led Stocks With Revenue Growth Up To 30%
+    * FSN E-Commerce Ventures Ltd (BOM:543384) (Q2 2027) Earnings Call Highlights: PAT Surges 207% as ...
+    * FSN E-Commerce Ventures Ltd (BOM:543384) (Q1 2027) Earnings Call Highlights: GMV Surges 34% and ...
+    * India's Nykaa posts higher quarterly profit on strong beauty demand, fashion growth
+    * FSN E-Commerce Ventures Ltd (BOM:543384) Full Year 2026 Earnings Call Highlights: Record ...
+
+-----------------------------------------------------------------
+
+  ADANIPORTS — Adani Ports and Special Economic Zone Limited
+  Industrials | Rs4.4T | P/E: 31.992659
+  Price: Rsnan  |  52w range: Rs1298.13 — Rs1942.7
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.9%
+    1M:  nan%  vs Nifty +9.4%  -> RS: nan%
+    3M:  nan%  vs Nifty +6.5%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 58.3  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.51x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * 3 Stocks Tied To Shifting Trade Routes Investors May Want To Watch
+    * India Infrastructure Stocks Riding The Supply Chain Shift
+    * 3 India Logistics Stocks Riding The Shift From Road To Rail
+    * Adani Ports Stock And Gulf Port Shares In Focus As Cargo Routes Shift
+    * Gautam Adani’s Net Worth Swells By $2 Billion—Becomes Asia’s Richest Person
+
+-----------------------------------------------------------------
+
+  KOTAKBANK — Kotak Mahindra Bank Limited
+  Financial Services | Rs5.3T | P/E: 24.55746
+  Price: Rsnan  |  52w range: Rs352.79 — Rs519.7
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.9%
+    1M:  nan%  vs Nifty +9.4%  -> RS: nan%
+    3M:  nan%  vs Nifty +6.5%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 68.6  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 1.18x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+
+  RECENT NEWS:
+    * European Stock Indexes Rise as Tech Rally Extends
+    * CORPWATCH: India clears SBI Mutual Fund for near-10% South Indian Bank stake
+    * Is Deutsche Bank (XTRA:DBK) Reasonable Or Stretched After A 239% Run?
+    * CCI approves Kotak’s purchase of Deutsche Bank’s India retail operations
+    * Indian bank stocks rise as RBI rate-hike bets build, Nifty Private Bank up 1%
+
+-----------------------------------------------------------------
+
+  ICICIBANK — ICICI Bank Limited
+  Financial Services | Rs12.0T | P/E: 20.42245
+  Price: Rsnan  |  52w range: Rs1195.82 — Rs1685.1
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.9%
+    1M:  nan%  vs Nifty +9.4%  -> RS: nan%
+    3M:  nan%  vs Nifty +6.5%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 62.7  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.61x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+
+  RECENT NEWS:
+    * Asian Equities Traded in the US as American Depositary Receipts Fall in Friday Trading
+    * 3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates
+    * Asian Equities Traded in the US as American Depositary Receipts Fall in Wednesday Trading
+    * Asian Equities Traded in the US as American Depositary Receipts Rise in Monday Trading
+    * Why Is UBS (UBS) Down 5.7% Since Last Earnings Report?
+
+-----------------------------------------------------------------
+
+=================================================================
+  VERDICT KEY:
+  WATCH NOW = strong setup, entry conditions met
+  WATCH     = good stock, monitor for entry trigger
+  WAIT      = momentum present but entry not ideal yet
+  AVOID     = overbought or breaking down
+=================================================================
