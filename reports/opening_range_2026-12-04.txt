@@ -1,0 +1,99 @@
+=================================================================
+  OPENING RANGE REPORT v2 — Friday, December 04 2026 05:15 AM IST
+=================================================================
+
+NIFTY AT 9:45am: BEARISH
+  Price: 25771.2  |  Gap: +0.2%  |  VWAP: nan
+  ORB: 25567.45 — 25683.85
+
+REGIME: NEUTRAL  |  POSITION SIZE: HALF SIZE (Rs 25,000/trade)
+
+SUMMARY: 1 TRADE NOW | 1 WATCH | 1 WAIT | 3 SKIP
+
+=================================================================
+  *** TRADE NOW ***
+=================================================================
+  TRADE NOW  [80% probability]
+  KOTAKBANK
+  ─────────────────────────────────────────────
+  Current Price  : Rs 532.0
+  Gap from prev  : +0.3%  (prev Rs 517.35 | opened Rs 519.0)
+  Opening Range  : Rs 517.85 — Rs 519.95  (0.41% wide)
+  VWAP           : Rs 525.63  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs 11.76
+
+  TRADE PLAN:
+    Entry trigger  : Rs 520.0  (break above ORB high)
+    Target 1 (50%) : Rs 537.64  (+3.4%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 549.4  (+5.7%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 517.8  (-0.4%)  [below ORB low]
+    Risk/Reward    : 1:8.07 (T1)  |  1:13.45 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 48 shares
+    Capital needed : Rs 24,960
+    Max loss       : Rs 106  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] VWAP sloping upward
+
+=================================================================
+  WATCH — Set Price Alert at Entry Trigger
+=================================================================
+  WATCH — near breakout  [70% probability]
+  ICICIBANK
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1660.7
+  Gap from prev  : +0.1%  (prev Rs 1643.0 | opened Rs 1644.0)
+  Opening Range  : Rs 1630.8 — Rs 1645.0  (0.87% wide)
+  VWAP           : Rs 1645.16  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 38.19
+
+  TRADE PLAN:
+    Entry trigger  : Rs 1645.05  (break above ORB high)
+    Target 1 (50%) : Rs 1702.33  (+3.5%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 1740.51  (+5.8%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1630.75  (-0.9%)  [below ORB low]
+    Risk/Reward    : 1:4.0 (T1)  |  1:6.67 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 15 shares
+    Capital needed : Rs 24,676
+    Max loss       : Rs 214  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+
+=================================================================
+  WAIT — No Signal Yet
+=================================================================
+  ADANIPORTS  [50%]  |  Rs 1918.1  |  ORB: 1916.0—1936.8  |  VWAP: 1917.31
+    [~] Inside opening range — direction not confirmed yet
+
+=================================================================
+  SKIP — No Valid Setup
+=================================================================
+  DRREDDY  [40%]  |  Rs 1388.8
+    [-] Below VWAP with no breakout — no valid long
+  CIPLA  [40%]  |  Rs 1456.2
+    [-] Stock broke below ORB low — setup invalidated
+    [-] Below VWAP with no breakout — no valid long
+  NYKAA  [40%]  |  Rs 358.9
+    [-] Stock broke below ORB low — setup invalidated
+    [-] Below VWAP with no breakout — no valid long
+
+=================================================================
+  TRADE MANAGEMENT RULES:
+  1. Enter only on TRADE NOW — price must cross entry trigger
+  2. Confirm with volume spike at breakout candle
+  3. Sell 50% at Target 1 — move stop to entry (risk-free)
+  4. Trail stop below each new higher low for Target 2
+  5. Exit 100% if any 5-min candle closes below VWAP
+  6. Exit 100% if Nifty breaks its opening range low
+  7. No new entries after 1:30pm IST
+  8. Max 3 trades per day
+=================================================================
