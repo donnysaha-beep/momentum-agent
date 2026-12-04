@@ -1,0 +1,45 @@
+=================================================================
+  MARKET INTELLIGENCE REPORT — Friday, December 04 2026
+  Layer 0 | Generated: 03:00 AM IST
+=================================================================
+
+MARKET REGIME    : NEUTRAL
+CONFIDENCE SCORE : 20/100
+TREND TYPE       : BREAKOUT_FRIENDLY
+SIZE MULTIPLIER  : 0.75x
+
+INDIAN MARKET (prev close):
+  Nifty 50              :  25,648.50  (-0.08%)
+  Bank Nifty            :  63,275.70  (-0.80%)
+  India VIX             :      15.31  (-4.91%)
+
+GIFT NIFTY (pre-market indicator):
+  Open estimate  : 25656.19  [ESTIMATED]
+  Change vs prev : +0.03%
+  Bias           : NEUTRAL
+  Based on       : S&P 500 +0.06% overnight (GIFT Nifty unavailable)
+
+FII/DII FLOWS (prev session):
+  FII Net : N/A
+  DII Net : N/A
+
+GLOBAL MACRO (overnight impact):
+  S&P 500 (US)          :   7,405.98  (+0.06%)
+  Nasdaq (US)           :  24,773.02  (+0.34%)
+  US VIX                :      18.46  (+0.44%)
+  Crude Oil (WTI)       :      83.84  (-3.62%)
+  Gold                  :   3,733.80  (+1.48%)
+  Silver                :      45.12  (+2.00%)
+  USD/INR               :      92.87  (-0.12%)
+
+REGIME FACTORS:
+  * GIFT Nifty neutral
+  * India VIX 15.31 (normal)
+
+SECTOR ROTATION POSTURE:
+  Prioritize : Aviation, Consumer, Metals, Banking, Infra
+  Avoid      : Energy
+
+TRADING VERDICT: 75% position sizing. Trade only A+ setups. Stick to leading sectors.
+
+=================================================================
