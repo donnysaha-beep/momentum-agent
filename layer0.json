@@ -1,26 +1,25 @@
 {
-  "date": "2026-12-04",
-  "regime": "NEUTRAL",
+  "date": "2026-12-07",
+  "regime": "CAUTION",
   "confidence": 20,
-  "trend_type": "BREAKOUT_FRIENDLY",
-  "size_multiplier": 0.75,
+  "trend_type": "MEAN_REVERSION",
+  "size_multiplier": 0.5,
   "prioritize_sectors": [
-    "Aviation",
-    "Consumer",
-    "Metals",
-    "Banking",
-    "Infra"
+    "IT",
+    "Pharma"
   ],
   "avoid_sectors": [
-    "Energy"
+    "Energy",
+    "Banking",
+    "NewEconomy"
   ],
-  "gift_bias": "NEUTRAL",
-  "gift_estimated_chg": 0.03,
-  "india_vix": 15.31,
-  "india_vix_chg": -4.91,
-  "fii_net_cr": null,
-  "dii_net_cr": null,
-  "sp500_chg": 0.06,
-  "crude_chg": -3.62,
-  "gold_chg": 1.48
+  "gift_bias": "BEARISH",
+  "gift_estimated_chg": -0.73,
+  "india_vix": 15.06,
+  "india_vix_chg": 0.0,
+  "fii_net_cr": 0.0,
+  "dii_net_cr": 0.0,
+  "sp500_chg": -1.47,
+  "crude_chg": 0.48,
+  "gold_chg": 0.3
 }
