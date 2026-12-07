@@ -1,0 +1,156 @@
+=================================================================
+  OPENING RANGE REPORT v2 — Monday, December 07 2026 03:28 PM IST
+=================================================================
+
+NIFTY AT 9:45am: BEARISH
+  Price: 25845.65  |  Gap: +0.1%  |  VWAP: nan
+  ORB: 25689.2 — 25788.95
+
+REGIME: CAUTION  |  POSITION SIZE: QUARTER SIZE (Rs 12,500/trade)
+
+SUMMARY: 1 TRADE NOW | 4 WATCH | 0 WAIT | 0 SKIP
+
+=================================================================
+  *** TRADE NOW ***
+=================================================================
+  TRADE NOW  [80% probability]
+  DRREDDY
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1436.0
+  Gap from prev  : +0.8%  (prev Rs 1383.6 | opened Rs 1394.9)
+  Opening Range  : Rs 1394.4 — Rs 1416.5  (1.58% wide)
+  VWAP           : Rs 1426.68  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs 30.77
+
+  TRADE PLAN:
+    Entry trigger  : Rs 1416.55  (break above ORB high)
+    Target 1 (50%) : Rs 1462.71  (+3.3%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 1493.48  (+5.4%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1394.35  (-1.6%)  [below ORB low]
+    Risk/Reward    : 1:2.08 (T1)  |  1:3.46 (T2)
+
+  POSITION SIZE (CAUTION regime):
+    Qty            : 8 shares
+    Capital needed : Rs 11,332
+    Max loss       : Rs 178  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] VWAP sloping upward
+
+=================================================================
+  WATCH — Set Price Alert at Entry Trigger
+=================================================================
+  WATCH — near breakout  [80% probability]
+  HCLTECH
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1509.0
+  Gap from prev  : +1.2%  (prev Rs 1438.8 | opened Rs 1456.7)
+  Opening Range  : Rs 1456.3 — Rs 1479.7  (1.61% wide)
+  VWAP           : Rs 1497.44  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 45.5
+
+  TRADE PLAN:
+    Entry trigger  : Rs 1479.75  (break above ORB high)
+    Target 1 (50%) : Rs 1548.0  (+4.6%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 1593.5  (+7.7%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1456.25  (-1.6%)  [below ORB low]
+    Risk/Reward    : 1:2.9 (T1)  |  1:4.84 (T2)
+
+  POSITION SIZE (CAUTION regime):
+    Qty            : 8 shares
+    Capital needed : Rs 11,838
+    Max loss       : Rs 188  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+
+  WATCH — near breakout  [70% probability]
+  TECHM
+  ─────────────────────────────────────────────
+  Current Price  : Rs 962.0
+  Gap from prev  : +1.0%  (prev Rs 913.9 | opened Rs 922.9)
+  Opening Range  : Rs 921.5 — Rs 941.55  (2.18% wide)
+  VWAP           : Rs 954.32  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 28.81
+
+  TRADE PLAN:
+    Entry trigger  : Rs 941.6  (break above ORB high)
+    Target 1 (50%) : Rs 984.81  (+4.6%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 1013.62  (+7.7%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 921.45  (-2.1%)  [below ORB low]
+    Risk/Reward    : 1:2.14 (T1)  |  1:3.57 (T2)
+
+  POSITION SIZE (CAUTION regime):
+    Qty            : 13 shares
+    Capital needed : Rs 12,241
+    Max loss       : Rs 262  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+
+  WATCH — near breakout  [70% probability]
+  JSWSTEEL
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1344.0
+  Gap from prev  : +0.1%  (prev Rs 1303.6 | opened Rs 1304.4)
+  Opening Range  : Rs 1304.4 — Rs 1321.6  (1.32% wide)
+  VWAP           : Rs 1332.27  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 30.72
+
+  TRADE PLAN:
+    Entry trigger  : Rs 1321.65  (break above ORB high)
+    Target 1 (50%) : Rs 1367.72  (+3.5%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 1398.44  (+5.8%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1304.35  (-1.3%)  [below ORB low]
+    Risk/Reward    : 1:2.66 (T1)  |  1:4.44 (T2)
+
+  POSITION SIZE (CAUTION regime):
+    Qty            : 9 shares
+    Capital needed : Rs 11,895
+    Max loss       : Rs 156  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+
+  WATCH — near breakout  [70% probability]
+  MARICO
+  ─────────────────────────────────────────────
+  Current Price  : Rs 942.0
+  Gap from prev  : +0.4%  (prev Rs 929.75 | opened Rs 933.8)
+  Opening Range  : Rs 929.7 — Rs 939.9  (1.1% wide)
+  VWAP           : Rs 939.08  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 19.18
+
+  TRADE PLAN:
+    Entry trigger  : Rs 939.95  (break above ORB high)
+    Target 1 (50%) : Rs 968.73  (+3.1%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 987.91  (+5.1%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 929.65  (-1.1%)  [below ORB low]
+    Risk/Reward    : 1:2.78 (T1)  |  1:4.64 (T2)
+
+  POSITION SIZE (CAUTION regime):
+    Qty            : 13 shares
+    Capital needed : Rs 12,219
+    Max loss       : Rs 134  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+
+=================================================================
+  TRADE MANAGEMENT RULES:
+  1. Enter only on TRADE NOW — price must cross entry trigger
+  2. Confirm with volume spike at breakout candle
+  3. Sell 50% at Target 1 — move stop to entry (risk-free)
+  4. Trail stop below each new higher low for Target 2
+  5. Exit 100% if any 5-min candle closes below VWAP
+  6. Exit 100% if Nifty breaks its opening range low
+  7. No new entries after 1:30pm IST
+  8. Max 3 trades per day
+=================================================================
