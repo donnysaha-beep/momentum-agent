@@ -1,27 +1,42 @@
 =================================================================
   PERFORMANCE AUDIT — Tuesday, December 08 2026
-  Layer 3 | 02:47 AM IST
+  Layer 3 | 11:55 PM IST
 =================================================================
 
 TODAY'S SUMMARY:
   Good Wins       : 0
   Good Losses     : 0
-  False Positives : 0
+  False Positives : 1
   Valid Skips     : 0
-  Missed Trades   : 0
+  Missed Trades   : 2
 
 TRADE-BY-TRADE BREAKDOWN:
 -----------------------------------------------------------------
+  [MISSED]     HEROMOTOCO   | Verdict: WATCH
+               Entry: Rs 5467.05 | Stop: Rs 5436.95 | T1: Rs 5711.13
+               EOD: O:5462.5 H:5598.5 L:5432.5 C:5549.0
+               Entry triggered but no target set — monitor
+
+  [MISSED]     TITAN        | Verdict: WATCH
+               Entry: Rs 4767.05 | Stop: Rs 4662.15 | T1: Rs 4954.76
+               EOD: O:4670.0 H:4842.0 L:4662.2001953125 C:4817.0
+               Entry triggered but no target set — monitor
+
+  [FP]         DRREDDY      | Verdict: TRADE NOW
+               Entry: Rs 1441.65 | Stop: Rs 1422.05 | T1: Rs 1487.63
+               EOD: O:1439.9000244140625 H:1452.0999755859375 L:1422.0999755859375 C:1446.0
+               Triggered but no target/stop hit — closed at Rs 1446.0 (+0.3%)
+
 =================================================================
-  RUNNING PERFORMANCE (100 days tracked)
+  RUNNING PERFORMANCE (101 days tracked)
 =================================================================
-  Total Trades    : 192
+  Total Trades    : 193
   Win Rate        : 5.7%
   Good Wins       : 11
   Good Losses     : 55
-  False Positives : 126
+  False Positives : 127
   Valid Skips     : 26
-  Missed Trades   : 342
+  Missed Trades   : 344
 
 SYSTEM CALIBRATION NOTES:
   Win rate low. Review regime filter — may be trading in wrong conditions.
