@@ -1,0 +1,126 @@
+=================================================================
+  BEAR SCANNER — Tuesday, December 08 2026 03:49 PM IST
+  Short-side signals for NSE India
+=================================================================
+
+NIFTY AT 10:00am: NEUTRAL
+  Price: 25932.25  |  Gap: +0.1%  |  VWAP: nan
+  ORB: 25876.4 — 25964.55
+
+REGIME: CAUTION  |  SHORT SIZE: ACTIVE SHORT SIZE (Rs 62,500/trade)
+
+SUMMARY: 1 SHORT NOW | 2 WATCH SHORT | 0 WAIT | 3 SKIP
+
+=================================================================
+  *** SHORT NOW ***
+=================================================================
+  SHORT NOW  [50% probability]
+  MARICO
+  ─────────────────────────────────────────────
+  Current Price  : Rs 939.0
+  Gap from prev  : +0.1%  (prev Rs 942.0 | opened Rs 943.0)
+  Opening Range  : Rs 942.25 — Rs 948.0  (0.61% wide)
+  VWAP           : Rs 942.68  (BELOW, sloping DOWN)
+  Volume         : WEAK
+  RSI (daily)    : 65.2
+  ATR (daily)    : Rs 19.09
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 942.2  (break BELOW ORB low)
+    Target 1 (50%) : Rs 913.57  (-3.0%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 894.48  (-5.1%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 948.05  (+0.6%)  [above ORB high]
+    Risk/Reward    : 1:4.9 (T1)  |  1:8.16 (T2)
+
+  POSITION SIZE (CAUTION regime):
+    Qty            : 66 shares
+    Capital needed : Rs 62,185  (margin)
+    Max loss       : Rs 386  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Broke ORB low with VWAP rejection
+    [~] Volume weak — keep position size at minimum
+
+=================================================================
+  WATCH SHORT — Set Price Alert at Entry Trigger
+=================================================================
+  WATCH SHORT — near breakdown  [50% probability]
+  ICICIBANK
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1665.2
+  Gap from prev  : +0.3%  (prev Rs 1657.0 | opened Rs 1662.0)
+  Opening Range  : Rs 1660.2 — Rs 1667.2  (0.42% wide)
+  VWAP           : Rs 1666.87  (BELOW, sloping DOWN)
+  Volume         : EXPANDING
+  RSI (daily)    : 64.7
+  ATR (daily)    : Rs 37.22
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 1660.15  (break BELOW ORB low)
+    Target 1 (50%) : Rs 1604.32  (-3.4%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 1567.1  (-5.6%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1667.25  (+0.4%)  [above ORB high]
+    Risk/Reward    : 1:7.81 (T1)  |  1:13.02 (T2)
+
+  POSITION SIZE (CAUTION regime):
+    Qty            : 37 shares
+    Capital needed : Rs 61,426  (margin)
+    Max loss       : Rs 263  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Below VWAP — distribution confirmed
+    [~] Within 0.5% of ORB low (Rs 1660.199951171875) — set alert
+
+  WATCH SHORT — near breakdown  [50% probability]
+  JSWSTEEL
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1345.0
+  Gap from prev  : +0.2%  (prev Rs 1344.0 | opened Rs 1346.6)
+  Opening Range  : Rs 1342.0 — Rs 1349.8  (0.58% wide)
+  VWAP           : Rs 1348.53  (BELOW, sloping DOWN)
+  Volume         : EXPANDING
+  RSI (daily)    : 61.9
+  ATR (daily)    : Rs 29.34
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 1341.95  (break BELOW ORB low)
+    Target 1 (50%) : Rs 1297.94  (-3.3%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 1268.6  (-5.5%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1349.85  (+0.6%)  [above ORB high]
+    Risk/Reward    : 1:5.56 (T1)  |  1:9.27 (T2)
+
+  POSITION SIZE (CAUTION regime):
+    Qty            : 46 shares
+    Capital needed : Rs 61,730  (margin)
+    Max loss       : Rs 363  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Below VWAP — distribution confirmed
+    [~] Within 0.5% of ORB low (Rs 1342.0) — set alert
+
+=================================================================
+  SKIP — No Valid Short Setup
+=================================================================
+  HEROMOTOCO  [30%]  |  Rs 5549.0
+    [-] Stock holding above ORB low — no breakdown yet
+    [-] Above VWAP — no institutional selling confirmed
+  TITAN  [20%]  |  Rs 4817.0
+    [-] Stock holding above ORB low — no breakdown yet
+    [-] Above VWAP — no institutional selling confirmed
+  DRREDDY  [20%]  |  Rs 1446.0
+    [-] Stock holding above ORB low — no breakdown yet
+    [-] Above VWAP — no institutional selling confirmed
+
+=================================================================
+  SHORT TRADE MANAGEMENT RULES:
+  1. Short only on SHORT NOW — price must cross BELOW entry trigger
+  2. Confirm with volume expansion on breakdown candle
+  3. Cover 50% at Target 1 — move stop to entry (risk-free)
+  4. Trail stop above each new lower high for Target 2
+  5. Cover 100% if any 5-min candle CLOSES ABOVE VWAP
+  6. Cover 100% if Nifty breaks ABOVE its opening range HIGH
+  7. No new short entries after 1:30pm IST
+  8. Max 3 short trades per day
+  9. Never short a stock with RSI below 25 — bounce risk
+ 10. Need F&O/MIS margin — activate intraday short on Groww
+=================================================================
