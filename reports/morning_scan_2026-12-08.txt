@@ -1,0 +1,118 @@
+=================================================================
+  MOMENTUM SCANNER v2 (NSE) — Tuesday, December 08 2026 01:30 PM
+=================================================================
+
+MARKET REGIME: CAUTION [REDUCE SIZE]
+  Nifty 50:  Rs25935.35  | Today: +0.1%  | 1W: +0.2%
+  EMA20: ABOVE  | EMA50: ABOVE
+  India VIX: 14.43  (-3.5%)
+
+  Trade only A+ grade setups. Reduce position size by 50%.
+
+SECTOR PERFORMANCE (today avg):
+  Leading : Electricals (+2.1%) | Cement (+1.7%) | Finance (+1.6%)
+  Lagging : FMCG (-0.2%) | Banking (-0.3%) | Defence (-0.8%)
+
+Found 65 momentum stocks → 6 pass regime filter.
+
+#    Ticker           Price    Day%    RSI    Vol   52wH%     RS   Ext  Score  Grade
+--------------------------------------------------------------------------------
+1    TITAN        Rs  4828.7   +3.4%   58.4   1.9x   -6.6%   +3.4%  0.7x    9/10   A+
+2    HEROMOTOCO   Rs  5575.0   +3.0%   56.3   1.7x   -6.5%   +2.9%  0.6x    8/10   A+
+3    ICICIBANK    Rs  1666.5   +0.9%   64.4   1.1x   -1.1%   +0.8%  1.3x    8/10   A+
+4    DRREDDY      Rs  1446.8   +0.7%   68.1   1.4x   +0.0%   +0.6%  1.9x    8/10   A+
+5    JSWSTEEL     Rs  1353.3   +0.5%   60.7   0.7x   -0.3%   +0.4%  0.8x    8/10   A+
+6    MARICO       Rs   943.0   +0.1%   63.6   0.9x   +0.0%   +0.1%  1.1x    8/10   A+
+
+COLUMNS: Day% = today change | RSI | Vol = volume ratio vs 20d avg |
+         52wH% = distance from 52w high | RS = relative to Nifty today |
+         Ext = ATR extension (>2x = overstretched) | Grade: A+/A/B/C
+
+=================================================================
+  DETAIL — TOP 10
+=================================================================
+
+  TITAN (Consumer) — Rs4828.7 | Grade A+ | 9/10
+  52w: Rs3754.68 — Rs5169.2 | ATR: 2.53%/day | Ext: 0.68x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [+] Volume > 1.5x avg
+    [+] Near 52w High (5-10%)
+    [-] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+3.4%)
+    [+] Not ATR-extended (0.7x ATR from SMA20)
+    [+] In leading sector (Consumer)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  HEROMOTOCO (Auto) — Rs5575.0 | Grade A+ | 8/10
+  52w: Rs4706.27 — Rs5961.41 | ATR: 2.88%/day | Ext: 0.6x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [+] Volume > 1.5x avg
+    [+] Near 52w High (5-10%)
+    [-] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+2.9%)
+    [+] Not ATR-extended (0.6x ATR from SMA20)
+    [+] In leading sector (Auto)
+    [-] RS Accelerating (last 10d > prior 10d)
+
+  ICICIBANK (Banking) — Rs1666.5 | Grade A+ | 8/10
+  52w: Rs1195.82 — Rs1685.1 | ATR: 2.19%/day | Ext: 1.27x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.8%)
+    [+] Not ATR-extended (1.3x ATR from SMA20)
+    [-] In leading sector (Banking)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  DRREDDY (Pharma) — Rs1446.8 | Grade A+ | 8/10
+  52w: Rs1135.6 — Rs1446.8 | ATR: 2.07%/day | Ext: 1.86x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.6%)
+    [+] Not ATR-extended (1.9x ATR from SMA20)
+    [-] In leading sector (Pharma)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  JSWSTEEL (Metals) — Rs1353.3 | Grade A+ | 8/10
+  52w: Rs1073.14 — Rs1357.1 | ATR: 2.13%/day | Ext: 0.8x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [-] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.4%)
+    [+] Not ATR-extended (0.8x ATR from SMA20)
+    [+] In leading sector (Metals)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  MARICO (FMCG) — Rs943.0 | Grade A+ | 8/10
+  52w: Rs719.11 — Rs943.0 | ATR: 1.93%/day | Ext: 1.09x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.1%)
+    [+] Not ATR-extended (1.1x ATR from SMA20)
+    [-] In leading sector (FMCG)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+=================================================================
+  SCORING: 8-10=A+  6-7=A  5=B  <5=C
+  10 criteria (1pt each): RSI zone | MA stack | MACD |
+  Volume | 52w high | RS slope | RS today | Not extended |
+  Sector leader | RS accelerating
+=================================================================
