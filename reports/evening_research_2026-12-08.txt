@@ -1,0 +1,195 @@
+=================================================================
+  EVENING RESEARCH REPORT v2 (NSE) — December 08, 2026
+=================================================================
+
+MARKET REGIME: BULL
+  Nifty 50: Rs25921.2  1D: +0.9%  1W: -0.9%  1M: +8.2%  3M: +7.6%
+
+Ticker             Price      1D      1M    RS-1M    RSI   Ext Verdict       
+---------------------------------------------------------------------------
+MARICO         Rs   941.8   +1.3%   +5.8%    -2.4%   63.3  1.1x   WATCH NOW
+JSWSTEEL       Rs  1346.9   +3.3%   +0.3%    -7.9%   59.3  0.6x   WATCH NOW
+TECHM          Rs   963.0   +5.4%   +8.0%    -0.1%   64.7  2.1x   WATCH
+HCLTECH        Rs  1512.0   +5.1%   +7.6%    -0.6%   65.9  2.5x   WATCH
+DRREDDY        Rs  1437.0   +3.9%   +4.6%    -3.6%   66.6  1.7x   WATCH
+
+=================================================================
+  FULL DETAIL
+=================================================================
+
+  MARICO — Marico Limited
+  Consumer Defensive | Rs1.2T | P/E: 60.523777
+  Price: Rs941.75  |  52w range: Rs719.11 — Rs942.7
+
+  PERFORMANCE vs NIFTY:
+    1D:  +1.3%  vs Nifty +0.9%  -> RS: +0.4%
+    1W:  +2.8%  vs Nifty -0.9%
+    1M:  +5.8%  vs Nifty +8.2%  -> RS: -2.4% (UNDERPERFORMING)
+    3M:  +14.8%  vs Nifty +7.6%  -> RS: +7.2% (OUTPERFORMING)
+    6M:  +13.5%
+
+  TREND HEALTH:
+    RSI: 63.3  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 1.95%
+    ATR extension from SMA20: 1.14x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.71x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs914.15 (-2.9%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Within 0.1% of 52w high (breakout zone)
+
+
+-----------------------------------------------------------------
+
+  JSWSTEEL — JSW Steel Limited
+  Basic Materials | Rs3.3T | P/E: 11.581255
+  Price: Rs1346.9  |  52w range: Rs1073.14 — Rs1357.1
+
+  PERFORMANCE vs NIFTY:
+    1D:  +3.3%  vs Nifty +0.9%  -> RS: +2.5% (OUTPERFORMING)
+    1W:  +1.1%  vs Nifty -0.9%
+    1M:  +0.3%  vs Nifty +8.2%  -> RS: -7.9% (UNDERPERFORMING)
+    3M:  +3.0%  vs Nifty +7.6%  -> RS: -4.6% (UNDERPERFORMING)
+    6M:  +3.5%
+
+  TREND HEALTH:
+    RSI: 59.3  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.22%
+    ATR extension from SMA20: 0.55x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.62x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1301.99 (-3.3%)
+
+  VERDICT: WATCH NOW
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Within 0.8% of 52w high (breakout zone)
+
+
+-----------------------------------------------------------------
+
+  TECHM — Tech Mahindra Limited
+  Technology | Rs1.8T | P/E: 15.478142
+  Price: Rs963.05  |  52w range: Rs643.66 — Rs963.05
+
+  PERFORMANCE vs NIFTY:
+    1D:  +5.4%  vs Nifty +0.9%  -> RS: +4.5% (OUTPERFORMING)
+    1W:  +1.3%  vs Nifty -0.9%
+    1M:  +8.0%  vs Nifty +8.2%  -> RS: -0.1%
+    3M:  +19.3%  vs Nifty +7.6%  -> RS: +11.7% (OUTPERFORMING)
+    6M:  +36.9%
+
+  TREND HEALTH:
+    RSI: 64.7  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 3.0%
+    ATR extension from SMA20: 2.12x  (STRETCHED)
+    Volatility trend: EXPANDING
+    Volume today: 2.37x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs919.71 (-4.5%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Within 0.0% of 52w high (breakout zone)
+    [+] Heavy volume today (2.37x avg) = conviction
+    [~] Extended 2.12x from SMA20 — wait for pullback
+
+  RECENT NEWS:
+    * Missed Out On Tech Mahindra's Run? Here's The Bet Holders Made
+    * Missed Out On Tech Mahindra's Run? Here's The Bet Holders Made
+    * Mahindra & Mahindra Ltd (MAHMF) (Q2 2027) Earnings Call Highlights: Revenue and Profit Jump ...
+    * Rezolve AI Targets $500M ARR as Agentic Commerce Platform Scales
+    * Rezolve AI Highlights Agentic Commerce Strategy, 2026 Revenue Growth at Lytham Conference
+
+-----------------------------------------------------------------
+
+  HCLTECH — HCL Technologies Limited
+  Technology | Rs4.1T | P/E: 22.370174
+  Price: Rs1512.0  |  52w range: Rs1014.72 — Rs1665.13
+
+  PERFORMANCE vs NIFTY:
+    1D:  +5.1%  vs Nifty +0.9%  -> RS: +4.2% (OUTPERFORMING)
+    1W:  +5.4%  vs Nifty -0.9%
+    1M:  +7.6%  vs Nifty +8.2%  -> RS: -0.6% (UNDERPERFORMING)
+    3M:  +16.2%  vs Nifty +7.6%  -> RS: +8.6% (OUTPERFORMING)
+    6M:  +32.2%
+
+  TREND HEALTH:
+    RSI: 65.9  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 3.0%
+    ATR extension from SMA20: 2.48x  (STRETCHED)
+    Volatility trend: EXPANDING
+    Volume today: 1.9x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1443.95 (-4.5%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [~] Extended 2.48x from SMA20 — wait for pullback
+
+  RECENT NEWS:
+    * ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price
+    * CORPWATCH: India's IT giants turn captive tech centres into billion-dollar deals
+    * HCLTech introduces Nvidia-based automotive software testing suite
+    * HCLTech and Anthropic Partner on ‘Governed Agentic AI.’ The Labor It Automates Is the Work HCLTech Used to Sell.
+    * Satya Nadella went from H-1B worker to Microsoft CEO. The Trump administration just shut that path for his employees
+
+-----------------------------------------------------------------
+
+  DRREDDY — Dr. Reddy's Laboratories Limited
+  Healthcare | Rs1.2T | P/E: 42.78059
+  Price: Rs1437.0  |  52w range: Rs1135.6 — Rs1437.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  +3.9%  vs Nifty +0.9%  -> RS: +3.0% (OUTPERFORMING)
+    1W:  +5.1%  vs Nifty -0.9%
+    1M:  +4.6%  vs Nifty +8.2%  -> RS: -3.6% (UNDERPERFORMING)
+    3M:  +24.5%  vs Nifty +7.6%  -> RS: +16.8% (OUTPERFORMING)
+    6M:  +9.6%
+
+  TREND HEALTH:
+    RSI: 66.6  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.08%
+    ATR extension from SMA20: 1.66x  (EXTENDED)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 2.76x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1392.11 (-3.1%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Within 0.0% of 52w high (breakout zone)
+    [+] Heavy volume today (2.76x avg) = conviction
+    [~] Extended 1.66x from SMA20 — wait for pullback
+
+  RECENT NEWS:
+    * Alvotech Stock Gains 19.3% on Three FDA Biosimilar Approvals
+    * US FDA clears Dr. Reddy’s denosumab biosimilars
+    * US FDA clears Dr. Reddy’s denosumab biosimilars
+    * Asian Equities Traded in the US as American Depositary Receipts Decline in Thursday Trading
+    * Asian Equities Traded in the US as American Depositary Receipts Fall in Wednesday Trading
+
+-----------------------------------------------------------------
+
+=================================================================
+  VERDICT KEY:
+  WATCH NOW = strong setup, entry conditions met
+  WATCH     = good stock, monitor for entry trigger
+  WAIT      = momentum present but entry not ideal yet
+  AVOID     = overbought or breaking down
+=================================================================
