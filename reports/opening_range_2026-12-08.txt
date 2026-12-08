@@ -1,0 +1,122 @@
+=================================================================
+  OPENING RANGE REPORT v2 — Tuesday, December 08 2026 03:32 PM IST
+=================================================================
+
+NIFTY AT 9:45am: BEARISH
+  Price: 25932.25  |  Gap: +0.1%  |  VWAP: nan
+  ORB: 25876.4 — 25964.55
+
+REGIME: CAUTION  |  POSITION SIZE: QUARTER SIZE (Rs 12,500/trade)
+
+SUMMARY: 1 TRADE NOW | 2 WATCH | 2 WAIT | 1 SKIP
+
+=================================================================
+  *** TRADE NOW ***
+=================================================================
+  TRADE NOW  [80% probability]
+  HEROMOTOCO
+  ─────────────────────────────────────────────
+  Current Price  : Rs 5549.0
+  Gap from prev  : +0.9%  (prev Rs 5415.0 | opened Rs 5462.5)
+  Opening Range  : Rs 5437.0 — Rs 5467.0  (0.55% wide)
+  VWAP           : Rs 5543.67  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs 162.72
+
+  TRADE PLAN:
+    Entry trigger  : Rs 5467.05  (break above ORB high)
+    Target 1 (50%) : Rs 5711.13  (+4.5%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 5873.84  (+7.4%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 5436.95  (-0.6%)  [below ORB low]
+    Risk/Reward    : 1:8.11 (T1)  |  1:13.53 (T2)
+
+  POSITION SIZE (CAUTION regime):
+    Qty            : 2 shares
+    Capital needed : Rs 10,934
+    Max loss       : Rs 60  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] Making higher highs post-ORB
+    [+] VWAP sloping upward
+
+=================================================================
+  WATCH — Set Price Alert at Entry Trigger
+=================================================================
+  WATCH — near breakout  [70% probability]
+  TITAN
+  ─────────────────────────────────────────────
+  Current Price  : Rs 4817.0
+  Gap from prev  : +0.0%  (prev Rs 4668.4 | opened Rs 4670.0)
+  Opening Range  : Rs 4662.2 — Rs 4767.0  (2.25% wide)
+  VWAP           : Rs 4801.27  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 125.14
+
+  TRADE PLAN:
+    Entry trigger  : Rs 4767.05  (break above ORB high)
+    Target 1 (50%) : Rs 4954.76  (+3.9%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 5079.9  (+6.6%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 4662.15  (-2.2%)  [below ORB low]
+    Risk/Reward    : 1:1.79 (T1)  |  1:2.98 (T2)
+
+  POSITION SIZE (CAUTION regime):
+    Qty            : 2 shares
+    Capital needed : Rs 9,534
+    Max loss       : Rs 210  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+
+  WATCH — near breakout  [70% probability]
+  DRREDDY
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1446.0
+  Gap from prev  : +0.2%  (prev Rs 1437.0 | opened Rs 1439.9)
+  Opening Range  : Rs 1422.1 — Rs 1441.6  (1.37% wide)
+  VWAP           : Rs 1440.28  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 30.65
+
+  TRADE PLAN:
+    Entry trigger  : Rs 1441.65  (break above ORB high)
+    Target 1 (50%) : Rs 1487.63  (+3.2%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 1518.29  (+5.3%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1422.05  (-1.4%)  [below ORB low]
+    Risk/Reward    : 1:2.35 (T1)  |  1:3.91 (T2)
+
+  POSITION SIZE (CAUTION regime):
+    Qty            : 8 shares
+    Capital needed : Rs 11,533
+    Max loss       : Rs 157  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+
+=================================================================
+  WAIT — No Signal Yet
+=================================================================
+  ICICIBANK  [50%]  |  Rs 1665.2  |  ORB: 1660.2—1667.2  |  VWAP: 1666.87
+    [~] Inside opening range — direction not confirmed yet
+  JSWSTEEL  [40%]  |  Rs 1345.0  |  ORB: 1342.0—1349.8  |  VWAP: 1348.53
+    [~] Inside opening range — direction not confirmed yet
+
+=================================================================
+  SKIP — No Valid Setup
+=================================================================
+  MARICO  [40%]  |  Rs 939.0
+    [-] Stock broke below ORB low — setup invalidated
+    [-] Below VWAP with no breakout — no valid long
+
+=================================================================
+  TRADE MANAGEMENT RULES:
+  1. Enter only on TRADE NOW — price must cross entry trigger
+  2. Confirm with volume spike at breakout candle
+  3. Sell 50% at Target 1 — move stop to entry (risk-free)
+  4. Trail stop below each new higher low for Target 2
+  5. Exit 100% if any 5-min candle closes below VWAP
+  6. Exit 100% if Nifty breaks its opening range low
+  7. No new entries after 1:30pm IST
+  8. Max 3 trades per day
+=================================================================
