@@ -1,0 +1,46 @@
+=================================================================
+  MARKET INTELLIGENCE REPORT — Wednesday, December 09 2026
+  Layer 0 | Generated: 02:34 PM IST
+=================================================================
+
+MARKET REGIME    : NEUTRAL
+CONFIDENCE SCORE : 40/100
+TREND TYPE       : CHOPPY
+SIZE MULTIPLIER  : 0.75x
+
+INDIAN MARKET (prev close):
+  Nifty 50              :  25,963.35  (+0.11%)
+  Bank Nifty            :  64,295.95  (+0.22%)
+  India VIX             :      14.43  (+0.02%)
+
+GIFT NIFTY (pre-market indicator):
+  Open estimate  : 25947.77  [ESTIMATED]
+  Change vs prev : -0.06%
+  Bias           : NEUTRAL
+  Based on       : S&P 500 -0.12% overnight (GIFT Nifty unavailable)
+
+FII/DII FLOWS (prev session):
+  FII Net : Rs 0 cr
+  DII Net : Rs 0 cr
+
+GLOBAL MACRO (overnight impact):
+  S&P 500 (US)          :   7,248.06  (-0.12%)
+  Nasdaq (US)           :  23,979.00  (-0.20%)
+  US VIX                :      21.83  (+0.00%)
+  Crude Oil (WTI)       :      82.83  (+0.66%)
+  Gold                  :   3,808.70  (+0.31%)
+  Silver                :      46.01  (+2.43%)
+  USD/INR               :      92.43  (-0.32%)
+
+REGIME FACTORS:
+  * GIFT Nifty neutral
+  * India VIX 14.43 (calm)
+  * FII flows neutral (Rs 0 cr)
+
+SECTOR ROTATION POSTURE:
+  Prioritize : Metals, Banking, Infra
+  Avoid      : IT
+
+TRADING VERDICT: 75% position sizing. Trade only A+ setups. Stick to leading sectors.
+
+=================================================================
