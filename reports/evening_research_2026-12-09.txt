@@ -1,0 +1,224 @@
+=================================================================
+  EVENING RESEARCH REPORT v2 (NSE) — December 09, 2026
+=================================================================
+
+MARKET REGIME: BULL
+  Nifty 50: Rs25963.35  1D: +0.1%  1W: +1.1%  1M: +3.7%  3M: +8.6%
+
+Ticker             Price      1D      1M    RS-1M    RSI   Ext Verdict       
+---------------------------------------------------------------------------
+ICICIBANK      Rs  1665.3   -0.1%   +6.0%    +2.3%   64.1  1.2x   WATCH NOW
+JSWSTEEL       Rs  1358.6   +0.4%   +0.1%    -3.6%   61.8  1.0x   WATCH NOW
+DRREDDY        Rs  1444.0   -0.2%   +5.2%    +1.4%   67.2  1.7x   WATCH
+MARICO         Rs   928.0   -1.6%   +3.4%    -0.4%   57.8  0.2x   WATCH
+TITAN          Rs  4765.8   -1.3%   -4.7%    -8.4%   54.5  0.3x   WATCH
+HEROMOTOCO     Rs  5435.0   -2.5%   -1.4%    -5.1%   49.9 -0.3x   WAIT
+
+=================================================================
+  FULL DETAIL
+=================================================================
+
+  ICICIBANK — ICICI Bank Limited
+  Financial Services | Rs12.0T | P/E: 20.450695
+  Price: Rs1665.3  |  52w range: Rs1195.82 — Rs1685.1
+
+  PERFORMANCE vs NIFTY:
+    1D:  -0.1%  vs Nifty +0.1%  -> RS: -0.2%
+    1W:  +0.9%  vs Nifty +1.1%
+    1M:  +6.0%  vs Nifty +3.7%  -> RS: +2.3% (OUTPERFORMING)
+    3M:  +16.7%  vs Nifty +8.6%  -> RS: +8.2% (OUTPERFORMING)
+    6M:  +35.5%
+
+  TREND HEALTH:
+    RSI: 64.1  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.15%
+    ATR extension from SMA20: 1.16x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.89x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1611.69 (-3.2%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Within 1.2% of 52w high (breakout zone)
+
+  RECENT NEWS:
+    * Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Tuesday Trading
+    * The Zacks Analyst Blog Highlights ICICI Bank, ParkerHannifin and Quanta Services
+    * 9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who’s Right?
+    * Asian Equities Traded in the US as American Depositary Receipts Fall in Friday Trading
+    * 3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates
+
+-----------------------------------------------------------------
+
+  JSWSTEEL — JSW Steel Limited
+  Basic Materials | Rs3.3T | P/E: 11.626872
+  Price: Rs1358.6  |  52w range: Rs1073.14 — Rs1358.6
+
+  PERFORMANCE vs NIFTY:
+    1D:  +0.4%  vs Nifty +0.1%  -> RS: +0.3%
+    1W:  +2.7%  vs Nifty +1.1%
+    1M:  +0.1%  vs Nifty +3.7%  -> RS: -3.6% (UNDERPERFORMING)
+    3M:  +4.0%  vs Nifty +8.6%  -> RS: -4.5% (UNDERPERFORMING)
+    6M:  +5.2%
+
+  TREND HEALTH:
+    RSI: 61.8  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.06%
+    ATR extension from SMA20: 0.99x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 1.09x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1316.63 (-3.1%)
+
+  VERDICT: WATCH NOW
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Within 0.0% of 52w high (breakout zone)
+
+
+-----------------------------------------------------------------
+
+  DRREDDY — Dr. Reddy's Laboratories Limited
+  Healthcare | Rs1.2T | P/E: 42.988983
+  Price: Rs1444.0  |  52w range: Rs1135.6 — Rs1446.8
+
+  PERFORMANCE vs NIFTY:
+    1D:  -0.2%  vs Nifty +0.1%  -> RS: -0.3%
+    1W:  +5.7%  vs Nifty +1.1%
+    1M:  +5.2%  vs Nifty +3.7%  -> RS: +1.4% (OUTPERFORMING)
+    3M:  +24.9%  vs Nifty +8.6%  -> RS: +16.3% (OUTPERFORMING)
+    6M:  +12.6%
+
+  TREND HEALTH:
+    RSI: 67.2  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.04%
+    ATR extension from SMA20: 1.7x  (EXTENDED)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.96x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1399.9 (-3.1%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Within 0.2% of 52w high (breakout zone)
+    [~] Extended 1.7x from SMA20 — wait for pullback
+
+  RECENT NEWS:
+    * Alvotech Stock Gains 19.3% on Three FDA Biosimilar Approvals
+    * US FDA clears Dr. Reddy’s denosumab biosimilars
+    * US FDA clears Dr. Reddy’s denosumab biosimilars
+    * Asian Equities Traded in the US as American Depositary Receipts Decline in Thursday Trading
+    * Asian Equities Traded in the US as American Depositary Receipts Fall in Wednesday Trading
+
+-----------------------------------------------------------------
+
+  MARICO — Marico Limited
+  Consumer Defensive | Rs1.2T | P/E: 59.56354
+  Price: Rs928.0  |  52w range: Rs719.11 — Rs943.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  -1.6%  vs Nifty +0.1%  -> RS: -1.7% (UNDERPERFORMING)
+    1W:  +0.3%  vs Nifty +1.1%
+    1M:  +3.4%  vs Nifty +3.7%  -> RS: -0.4%
+    3M:  +11.9%  vs Nifty +8.6%  -> RS: +3.3% (OUTPERFORMING)
+    6M:  +15.7%
+
+  TREND HEALTH:
+    RSI: 57.8  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 1.98%
+    ATR extension from SMA20: 0.2x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.92x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs900.39 (-3.0%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Within 1.6% of 52w high (breakout zone)
+    [~] Underperforming Nifty today — wait for RS to recover
+
+
+-----------------------------------------------------------------
+
+  TITAN — Titan Company Limited
+  Consumer Cyclical | Rs4.2T | P/E: 60.15145
+  Price: Rs4765.8  |  52w range: Rs3832.23 — Rs5169.2
+
+  PERFORMANCE vs NIFTY:
+    1D:  -1.3%  vs Nifty +0.1%  -> RS: -1.4% (UNDERPERFORMING)
+    1W:  +3.6%  vs Nifty +1.1%
+    1M:  -4.7%  vs Nifty +3.7%  -> RS: -8.4% (UNDERPERFORMING)
+    3M:  -6.1%  vs Nifty +8.6%  -> RS: -14.6% (UNDERPERFORMING)
+    6M:  +18.8%
+
+  TREND HEALTH:
+    RSI: 54.5  |  Days above SMA50 (last 20): 14/20
+    Daily volatility (ATR%): 2.63%
+    ATR extension from SMA20: 0.26x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 1.35x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs4577.98 (-3.9%)
+
+  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
+    [~] Underperforming Nifty today — wait for RS to recover
+
+  RECENT NEWS:
+    * Titan Co Ltd (BOM:500114) (Q2 2027) Earnings Call Highlights: Duty Gains and Studded Jewelry ...
+    * Titan Co Ltd (BOM:500114) (Q1 FY27) Earnings Call Highlights: Strong Growth Amidst Customs Duty ...
+    * India Jewelry Stocks Lose 12% as Modi Targets $72 Billion In Gold Imports
+    * Titan Co Ltd (BOM:500114) Q3 2026 Earnings Call Highlights: Strategic Acquisitions and Market ...
+
+-----------------------------------------------------------------
+
+  HEROMOTOCO — Hero MotoCorp Limited
+  Consumer Cyclical | Rs1.1T | P/E: 18.137827
+  Price: Rs5435.0  |  52w range: Rs4706.27 — Rs5895.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  -2.5%  vs Nifty +0.1%  -> RS: -2.6% (UNDERPERFORMING)
+    1W:  +1.6%  vs Nifty +1.1%
+    1M:  -1.4%  vs Nifty +3.7%  -> RS: -5.1% (UNDERPERFORMING)
+    3M:  +2.5%  vs Nifty +8.6%  -> RS: -6.0% (UNDERPERFORMING)
+    6M:  +14.4%
+
+  TREND HEALTH:
+    RSI: 49.9  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.97%
+    ATR extension from SMA20: -0.28x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.67x 20-day avg
+    RS 55-day slope: NEGATIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs5193.01 (-4.5%)
+
+  VERDICT: WAIT
+    [~] Underperforming Nifty today — wait for RS to recover
+
+  RECENT NEWS:
+    * Hero MotoCorp Ltd (BOM:500182) (Q1 2027) Earnings Call Highlights: Revenue Surges 36% on Record ...
+    * TVS Isn’t Just Winning India, It’s Building A Global Motorcycle Empire
+    * Hero Just Swiped Left On Zero’s Latest Funding Round. Here’s Why
+    * Hero MotoCorp Ltd (BOM:500182) Q3 2026 Earnings Call Highlights: Record Revenue and Market ...
+
+-----------------------------------------------------------------
+
+=================================================================
+  VERDICT KEY:
+  WATCH NOW = strong setup, entry conditions met
+  WATCH     = good stock, monitor for entry trigger
+  WAIT      = momentum present but entry not ideal yet
+  AVOID     = overbought or breaking down
+=================================================================
