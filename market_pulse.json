@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-08T21:28:39.697487",
-  "date": "2026-12-08",
-  "status": "CAUTION",
-  "action": "TIGHTEN_STOPS \u2014 no new entries unless A+ setup",
-  "nifty_price": 25932.25,
+  "timestamp": "2026-12-09T18:14:41.579635",
+  "date": "2026-12-09",
+  "status": "DANGER",
+  "action": "STOP_NEW_ENTRIES \u2014 tighten stops on open positions",
+  "nifty_price": 25911.65,
   "nifty_vs_vwap": "BELOW",
-  "nifty_vs_orb_low": "ABOVE",
-  "vix_level": 14.44,
+  "nifty_vs_orb_low": "BELOW",
+  "vix_level": 14.46,
   "vix_spike": false,
   "alerts": [
-    "Nifty below VWAP \u2014 weakening"
+    "Nifty below VWAP AND ORB low \u2014 bearish structure"
   ],
   "nifty_vwap": NaN,
-  "nifty_orb_low": 25876.4,
-  "vix_chg": -3.49
+  "nifty_orb_low": 25913.3,
+  "vix_chg": 0.17
 }
