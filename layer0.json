@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-09",
-  "regime": "NEUTRAL",
-  "confidence": 40,
-  "trend_type": "CHOPPY",
-  "size_multiplier": 0.75,
+  "date": "2026-12-10",
+  "regime": "CAUTION",
+  "confidence": 0,
+  "trend_type": "MEAN_REVERSION",
+  "size_multiplier": 0.5,
   "prioritize_sectors": [
-    "Metals",
-    "Banking",
-    "Infra"
+    "Pharma"
   ],
   "avoid_sectors": [
-    "IT"
+    "IT",
+    "Banking",
+    "NewEconomy"
   ],
-  "gift_bias": "NEUTRAL",
-  "gift_estimated_chg": -0.06,
-  "india_vix": 14.43,
-  "india_vix_chg": 0.02,
+  "gift_bias": "BEARISH",
+  "gift_estimated_chg": -0.94,
+  "india_vix": 14.52,
+  "india_vix_chg": 0.48,
   "fii_net_cr": 0.0,
   "dii_net_cr": 0.0,
-  "sp500_chg": -0.12,
-  "crude_chg": 0.66,
-  "gold_chg": 0.31
+  "sp500_chg": -1.89,
+  "crude_chg": -0.46,
+  "gold_chg": -1.06
 }

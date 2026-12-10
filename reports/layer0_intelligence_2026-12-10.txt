@@ -1,0 +1,46 @@
+=================================================================
+  MARKET INTELLIGENCE REPORT — Thursday, December 10 2026
+  Layer 0 | Generated: 04:40 PM IST
+=================================================================
+
+MARKET REGIME    : CAUTION
+CONFIDENCE SCORE : 0/100
+TREND TYPE       : MEAN_REVERSION
+SIZE MULTIPLIER  : 0.5x
+
+INDIAN MARKET (prev close):
+  Nifty 50              :  25,719.45  (-0.94%)
+  Bank Nifty            :  63,869.55  (-0.66%)
+  India VIX             :      14.52  (+0.48%)
+
+GIFT NIFTY (pre-market indicator):
+  Open estimate  : 25477.69  [ESTIMATED]
+  Change vs prev : -0.94%
+  Bias           : BEARISH
+  Based on       : S&P 500 -1.89% overnight (GIFT Nifty unavailable)
+
+FII/DII FLOWS (prev session):
+  FII Net : Rs 0 cr
+  DII Net : Rs 0 cr
+
+GLOBAL MACRO (overnight impact):
+  S&P 500 (US)          :   7,121.20  (-1.89%)
+  Nasdaq (US)           :  23,631.56  (-1.79%)
+  US VIX                :      23.65  (+14.09%)
+  Crude Oil (WTI)       :      81.63  (-0.46%)
+  Gold                  :   3,761.40  (-1.06%)
+  Silver                :      44.63  (-1.84%)
+  USD/INR               :      92.66  (+0.12%)
+
+REGIME FACTORS:
+  * GIFT Nifty est. -0.9% (bearish)
+  * India VIX 14.52 (calm)
+  * FII flows neutral (Rs 0 cr)
+
+SECTOR ROTATION POSTURE:
+  Prioritize : Pharma
+  Avoid      : IT, Banking, NewEconomy
+
+TRADING VERDICT: 50% position sizing. Only highest conviction trades. Avoid weak sectors.
+
+=================================================================
