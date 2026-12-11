@@ -1,0 +1,258 @@
+=================================================================
+  OPENING RANGE REPORT v2 — Friday, December 11 2026 08:57 PM IST
+=================================================================
+
+NIFTY AT 9:45am: BEARISH
+  Price: 25942.55  |  Gap: -0.5%  |  VWAP: nan
+  ORB: 25551.55 — 25724.75
+
+REGIME: BULL  |  POSITION SIZE: FULL SIZE (Rs 40,000/trade)
+
+SUMMARY: 5 TRADE NOW | 3 WATCH | 7 WAIT | 0 SKIP
+
+=================================================================
+  *** TRADE NOW ***
+=================================================================
+  TRADE NOW  [60% probability]
+  AXISBANK
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1465.2
+  Gap from prev  : -0.5%  (prev Rs 1424.0 | opened Rs 1417.0)
+  Opening Range  : Rs 1416.4 — Rs 1434.3  (1.26% wide)
+  VWAP           : Rs 1453.07  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs nan
+
+  TRADE PLAN:
+    Entry trigger  : Rs 1434.35  (break above ORB high)
+    Target 1 (50%) : Rs nan  (+nan%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs nan  (+nan%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1416.35  (-1.2%)  [below ORB low]
+    Risk/Reward    : 1:nan (T1)  |  1:nan (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 27 shares
+    Capital needed : Rs 38,727
+    Max loss       : Rs 486  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] VWAP sloping upward
+
+  TRADE NOW  [60% probability]
+  MARICO
+  ─────────────────────────────────────────────
+  Current Price  : Rs 951.25
+  Gap from prev  : -0.7%  (prev Rs 938.5 | opened Rs 931.55)
+  Opening Range  : Rs 931.55 — Rs 945.0  (1.44% wide)
+  VWAP           : Rs 942.86  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs nan
+
+  TRADE PLAN:
+    Entry trigger  : Rs 945.05  (break above ORB high)
+    Target 1 (50%) : Rs nan  (+nan%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs nan  (+nan%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 931.5  (-1.4%)  [below ORB low]
+    Risk/Reward    : 1:nan (T1)  |  1:nan (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 42 shares
+    Capital needed : Rs 39,692
+    Max loss       : Rs 569  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] VWAP sloping upward
+
+  TRADE NOW  [60% probability]
+  BAJFINANCE
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1096.7
+  Gap from prev  : -0.3%  (prev Rs 1073.4 | opened Rs 1069.8)
+  Opening Range  : Rs 1064.1 — Rs 1080.7  (1.56% wide)
+  VWAP           : Rs 1086.7  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs nan
+
+  TRADE PLAN:
+    Entry trigger  : Rs 1080.75  (break above ORB high)
+    Target 1 (50%) : Rs nan  (+nan%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs nan  (+nan%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1064.05  (-1.6%)  [below ORB low]
+    Risk/Reward    : 1:nan (T1)  |  1:nan (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 37 shares
+    Capital needed : Rs 39,988
+    Max loss       : Rs 618  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] VWAP sloping upward
+
+  TRADE NOW  [60% probability]
+  NYKAA
+  ─────────────────────────────────────────────
+  Current Price  : Rs 375.75
+  Gap from prev  : -0.8%  (prev Rs 370.1 | opened Rs 367.15)
+  Opening Range  : Rs 366.1 — Rs 372.85  (1.84% wide)
+  VWAP           : Rs 373.39  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs nan
+
+  TRADE PLAN:
+    Entry trigger  : Rs 372.9  (break above ORB high)
+    Target 1 (50%) : Rs nan  (+nan%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs nan  (+nan%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 366.05  (-1.8%)  [below ORB low]
+    Risk/Reward    : 1:nan (T1)  |  1:nan (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 107 shares
+    Capital needed : Rs 39,900
+    Max loss       : Rs 733  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] VWAP sloping upward
+
+  TRADE NOW  [60% probability]
+  ASIANPAINT
+  ─────────────────────────────────────────────
+  Current Price  : Rs 2622.8
+  Gap from prev  : -0.5%  (prev Rs 2572.7 | opened Rs 2561.2)
+  Opening Range  : Rs 2560.6 — Rs 2594.0  (1.3% wide)
+  VWAP           : Rs 2610.27  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs nan
+
+  TRADE PLAN:
+    Entry trigger  : Rs 2594.05  (break above ORB high)
+    Target 1 (50%) : Rs nan  (+nan%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs nan  (+nan%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 2560.55  (-1.3%)  [below ORB low]
+    Risk/Reward    : 1:nan (T1)  |  1:nan (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 15 shares
+    Capital needed : Rs 38,911
+    Max loss       : Rs 502  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] VWAP sloping upward
+
+=================================================================
+  WATCH — Set Price Alert at Entry Trigger
+=================================================================
+  WATCH — near breakout  [60% probability]
+  M&M
+  ─────────────────────────────────────────────
+  Current Price  : Rs 3480.2
+  Gap from prev  : -0.5%  (prev Rs 3406.0 | opened Rs 3388.6)
+  Opening Range  : Rs 3368.8 — Rs 3452.8  (2.49% wide)
+  VWAP           : Rs 3454.66  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs nan
+
+  TRADE PLAN:
+    Entry trigger  : Rs 3452.85  (break above ORB high)
+    Target 1 (50%) : Rs nan  (+nan%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs nan  (+nan%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 3368.75  (-2.4%)  [below ORB low]
+    Risk/Reward    : 1:nan (T1)  |  1:nan (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 11 shares
+    Capital needed : Rs 37,981
+    Max loss       : Rs 925  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+
+  WATCH — near breakout  [60% probability]
+  HEROMOTOCO
+  ─────────────────────────────────────────────
+  Current Price  : Rs 5497.0
+  Gap from prev  : -0.2%  (prev Rs 5409.0 | opened Rs 5398.5)
+  Opening Range  : Rs 5381.0 — Rs 5436.5  (1.03% wide)
+  VWAP           : Rs 5453.17  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs nan
+
+  TRADE PLAN:
+    Entry trigger  : Rs 5436.55  (break above ORB high)
+    Target 1 (50%) : Rs nan  (+nan%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs nan  (+nan%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 5380.95  (-1.0%)  [below ORB low]
+    Risk/Reward    : 1:nan (T1)  |  1:nan (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 7 shares
+    Capital needed : Rs 38,056
+    Max loss       : Rs 389  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+
+  WATCH — near breakout  [50% probability]
+  TATACONSUM
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1144.7
+  Gap from prev  : -0.5%  (prev Rs 1132.0 | opened Rs 1126.2)
+  Opening Range  : Rs 1126.2 — Rs 1146.2  (1.78% wide)
+  VWAP           : Rs 1142.85  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs nan
+
+  TRADE PLAN:
+    Entry trigger  : Rs 1146.25  (break above ORB high)
+    Target 1 (50%) : Rs nan  (+nan%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs nan  (+nan%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1126.15  (-1.8%)  [below ORB low]
+    Risk/Reward    : 1:nan (T1)  |  1:nan (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 34 shares
+    Capital needed : Rs 38,972
+    Max loss       : Rs 683  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Above VWAP — institutional support intact
+    [~] Within 0.5% of ORB high (Rs1146.199951171875) — set alert
+
+=================================================================
+  WAIT — No Signal Yet
+=================================================================
+  ICICIBANK  [50%]  |  Rs 1677.2  |  ORB: 1646.9—1654.0  |  VWAP: 1663.25
+    [~] Inside opening range — direction not confirmed yet
+  KOTAKBANK  [50%]  |  Rs 520.7  |  ORB: 505.0—510.2  |  VWAP: 515.12
+    [~] Inside opening range — direction not confirmed yet
+  SBIN  [50%]  |  Rs 1139.0  |  ORB: 1119.3—1127.9  |  VWAP: 1130.41
+    [~] Inside opening range — direction not confirmed yet
+  RBLBANK  [50%]  |  Rs 416.3  |  ORB: 407.4—413.45  |  VWAP: 412.19
+    [~] Inside opening range — direction not confirmed yet
+  HDFCBANK  [50%]  |  Rs 871.35  |  ORB: 848.2—856.45  |  VWAP: 862.18
+    [~] Inside opening range — direction not confirmed yet
+  PIDILITIND  [50%]  |  Rs 1639.2  |  ORB: 1597.9—1615.9  |  VWAP: 1617.77
+    [~] Inside opening range — direction not confirmed yet
+  TECHM  [40%]  |  Rs 953.8  |  ORB: 941.3—957.45  |  VWAP: 949.89
+    [~] Inside opening range — direction not confirmed yet
+
+=================================================================
+  TRADE MANAGEMENT RULES:
+  1. Enter only on TRADE NOW — price must cross entry trigger
+  2. Confirm with volume spike at breakout candle
+  3. Sell 50% at Target 1 — move stop to entry (risk-free)
+  4. Trail stop below each new higher low for Target 2
+  5. Exit 100% if any 5-min candle closes below VWAP
+  6. Exit 100% if Nifty breaks its opening range low
+  7. No new entries after 1:30pm IST
+  8. Max 3 trades per day
+=================================================================
