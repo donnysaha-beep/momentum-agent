@@ -1,0 +1,118 @@
+=================================================================
+  EVENING RESEARCH REPORT v2 (NSE) — December 11, 2026
+=================================================================
+
+MARKET REGIME: BULL
+  Nifty 50: Rs25667.75  1D: -0.2%  1W: -0.1%  1M: +1.6%  3M: +7.4%
+
+Ticker             Price      1D      1M    RS-1M    RSI   Ext Verdict       
+---------------------------------------------------------------------------
+ICICIBANK      Rs  1649.7   -0.6%   +5.0%    +3.3%   60.6  0.6x   WATCH NOW
+MARICO         Rs   938.5   +0.0%   +1.5%    -0.2%   60.5  0.6x   WATCH NOW
+PIDILITIND     Rs  1590.6   -0.6%   +1.0%    -0.6%   55.0  0.4x   WATCH
+
+=================================================================
+  FULL DETAIL
+=================================================================
+
+  ICICIBANK — ICICI Bank Limited
+  Financial Services | Rs11.9T | P/E: 20.274055
+  Price: Rs1649.7  |  52w range: Rs1195.82 — Rs1685.1
+
+  PERFORMANCE vs NIFTY:
+    1D:  -0.6%  vs Nifty -0.2%  -> RS: -0.4%
+    1W:  -0.8%  vs Nifty -0.1%
+    1M:  +5.0%  vs Nifty +1.6%  -> RS: +3.3% (OUTPERFORMING)
+    3M:  +15.9%  vs Nifty +7.4%  -> RS: +8.5% (OUTPERFORMING)
+    6M:  +34.0%
+
+  TREND HEALTH:
+    RSI: 60.6  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.02%
+    ATR extension from SMA20: 0.55x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.2x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1599.63 (-3.0%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Within 2.1% of 52w high (breakout zone)
+
+  RECENT NEWS:
+    * Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading
+    * Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Tuesday Trading
+    * The Zacks Analyst Blog Highlights ICICI Bank, ParkerHannifin and Quanta Services
+    * 9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who’s Right?
+    * Asian Equities Traded in the US as American Depositary Receipts Fall in Friday Trading
+
+-----------------------------------------------------------------
+
+  MARICO — Marico Limited
+  Consumer Defensive | Rs1.2T | P/E: 60.237484
+  Price: Rs938.5  |  52w range: Rs719.11 — Rs943.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  +0.0%  vs Nifty -0.2%  -> RS: N/A
+    1W:  +0.9%  vs Nifty -0.1%
+    1M:  +1.5%  vs Nifty +1.6%  -> RS: -0.2%
+    3M:  +15.1%  vs Nifty +7.4%  -> RS: +7.7% (OUTPERFORMING)
+    6M:  +16.2%
+
+  TREND HEALTH:
+    RSI: 60.5  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 1.92%
+    ATR extension from SMA20: 0.64x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.27x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs911.48 (-2.9%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Within 0.5% of 52w high (breakout zone)
+
+
+-----------------------------------------------------------------
+
+  PIDILITIND — Pidilite Industries Limited
+  Basic Materials | Rs1.6T | P/E: 60.41018
+  Price: Rs1590.6  |  52w range: Rs1264.49 — Rs1701.5
+
+  PERFORMANCE vs NIFTY:
+    1D:  -0.6%  vs Nifty -0.2%  -> RS: -0.4%
+    1W:  +2.2%  vs Nifty -0.1%
+    1M:  +1.0%  vs Nifty +1.6%  -> RS: -0.6% (UNDERPERFORMING)
+    3M:  -2.4%  vs Nifty +7.4%  -> RS: -9.8% (UNDERPERFORMING)
+    6M:  +9.0%
+
+  TREND HEALTH:
+    RSI: 55.0  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.38%
+    ATR extension from SMA20: 0.37x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.28x 20-day avg
+    RS 55-day slope: NEGATIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1533.72 (-3.6%)
+
+  VERDICT: WATCH
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Pidilite Industries Ltd (BOM:500331) (Q1 2027) Earnings Call Highlights: Robust Revenue Growth ...
+
+-----------------------------------------------------------------
+
+=================================================================
+  VERDICT KEY:
+  WATCH NOW = strong setup, entry conditions met
+  WATCH     = good stock, monitor for entry trigger
+  WAIT      = momentum present but entry not ideal yet
+  AVOID     = overbought or breaking down
+=================================================================
