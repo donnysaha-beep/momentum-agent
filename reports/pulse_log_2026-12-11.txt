@@ -4,3 +4,6 @@
 [01:47] NORMAL | CONTINUE — market structure intact
 
 [02:46] NORMAL | CONTINUE — market structure intact
+
+[21:13] CAUTION | TIGHTEN_STOPS — no new entries unless A+ setup
+  ! Nifty below VWAP — weakening

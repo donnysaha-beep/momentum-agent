@@ -1,12 +1,17 @@
 {
-  "timestamp": "2026-12-11T02:46:09.842159",
+  "timestamp": "2026-12-11T21:13:46.283098",
   "date": "2026-12-11",
-  "status": "NORMAL",
-  "action": "CONTINUE \u2014 market structure intact",
-  "nifty_price": null,
-  "nifty_vs_vwap": null,
-  "nifty_vs_orb_low": null,
-  "vix_level": null,
+  "status": "CAUTION",
+  "action": "TIGHTEN_STOPS \u2014 no new entries unless A+ setup",
+  "nifty_price": 25942.55,
+  "nifty_vs_vwap": "BELOW",
+  "nifty_vs_orb_low": "ABOVE",
+  "vix_level": 14.85,
   "vix_spike": false,
-  "alerts": []
+  "alerts": [
+    "Nifty below VWAP \u2014 weakening"
+  ],
+  "nifty_vwap": NaN,
+  "nifty_orb_low": 25551.55,
+  "vix_chg": 2.26
 }
