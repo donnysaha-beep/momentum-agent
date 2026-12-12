@@ -7,112 +7,51 @@ MARKET REGIME: BULL
 
 Ticker             Price      1D      1M    RS-1M    RSI   Ext Verdict       
 ---------------------------------------------------------------------------
-MARICO         Rs     nan    nan%    nan%     nan%   60.5  0.0x   WATCH NOW
-AXISBANK       Rs     nan    nan%    nan%     nan%   60.9  0.0x   WATCH
-ICICIBANK      Rs     nan    nan%    nan%     nan%   62.9  0.0x   WATCH
-BAJFINANCE     Rs     nan    nan%    nan%     nan%   51.0  0.0x   WATCH
-KOTAKBANK      Rs     nan    nan%    nan%     nan%   57.5  0.0x   WATCH
-SBIN           Rs     nan    nan%    nan%     nan%   59.8  0.0x   WATCH
-RBLBANK        Rs     nan    nan%    nan%     nan%   62.9  0.0x   WATCH
-M&M            Rs     nan    nan%    nan%     nan%   57.0  0.0x   WATCH
-NYKAA          Rs     nan    nan%    nan%     nan%   57.2  0.0x   WATCH
-ASIANPAINT     Rs     nan    nan%    nan%     nan%   55.1  0.0x   WATCH
-HDFCBANK       Rs     nan    nan%    nan%     nan%   61.4  0.0x   WATCH
-TATACONSUM     Rs     nan    nan%    nan%     nan%   55.2  0.0x   WATCH
-TECHM          Rs     nan    nan%    nan%     nan%   59.9  0.0x   WATCH
-PIDILITIND     Rs     nan    nan%    nan%     nan%   56.9  0.0x   WATCH
-HEROMOTOCO     Rs     nan    nan%    nan%     nan%   48.8  0.0x   WAIT
+ICICIBANK      Rs  1674.0   +0.8%   +6.5%    +3.9%   64.8  1.2x   WATCH NOW
+NYKAA          Rs   376.5   +1.7%   +5.5%    +2.9%   60.3  1.4x   WATCH NOW
+MARICO         Rs   952.8   +1.5%   +3.0%    +0.4%   63.9  1.4x   WATCH NOW
+AXISBANK       Rs  1467.5   +3.0%   +9.8%    +7.2%   67.0  1.9x   WATCH
+HDFCBANK       Rs   867.6   +1.6%   +7.6%    +4.9%   65.1  1.1x   WATCH
+SBIN           Rs  1141.0   +0.9%   +7.5%    +4.9%   62.2  0.5x   WATCH
+RBLBANK        Rs   416.0   +0.9%   +7.3%    +4.6%   64.7  1.5x   WATCH
+TECHM          Rs   955.5   +0.8%   +6.8%    +4.2%   61.3  1.5x   WATCH
+KOTAKBANK      Rs   520.5   +2.1%   +6.7%    +4.1%   62.5  0.9x   WATCH
+TATACONSUM     Rs  1146.1   +1.2%   +4.9%    +2.2%   57.9  0.4x   WATCH
+PIDILITIND     Rs  1638.0   +2.4%   +4.0%    +1.4%   62.3  1.5x   WATCH
+ASIANPAINT     Rs  2616.6   +1.7%   +2.6%    -0.0%   60.1  0.6x   WATCH
+BAJFINANCE     Rs  1096.0   +2.1%   +1.6%    -1.1%   55.4  0.0x   WATCH
+M&M            Rs  3480.0   +2.2%   +0.4%    -2.2%   62.1  0.6x   WATCH
+HEROMOTOCO     Rs  5502.5   +1.7%   +3.0%    +0.3%   52.9  0.1x   WAIT
 
 =================================================================
   FULL DETAIL
 =================================================================
 
-  MARICO — Marico Limited
-  Consumer Defensive | Rs1.2T | P/E: 61.155327
-  Price: Rsnan  |  52w range: Rs719.11 — Rs943.0
+  ICICIBANK — ICICI Bank Limited
+  Financial Services | Rs12.0T | P/E: 20.572693
+  Price: Rs1674.0  |  52w range: Rs1195.82 — Rs1685.1
 
   PERFORMANCE vs NIFTY:
-    1D:  nan%  vs Nifty +0.8%  -> RS: nan%
-    1W:  nan%  vs Nifty +0.9%
-    1M:  nan%  vs Nifty +2.6%  -> RS: nan%
-    3M:  nan%  vs Nifty +8.5%  -> RS: nan%
-    6M:  nan%
+    1D:  +0.8%  vs Nifty +0.8%  -> RS: +0.1%
+    1W:  +0.7%  vs Nifty +0.9%
+    1M:  +6.5%  vs Nifty +2.6%  -> RS: +3.9% (OUTPERFORMING)
+    3M:  +17.6%  vs Nifty +8.5%  -> RS: +9.2% (OUTPERFORMING)
+    6M:  +35.9%
 
   TREND HEALTH:
-    RSI: 60.5  |  Days above SMA50 (last 20): 19/20
-    Daily volatility (ATR%): nan%
-    ATR extension from SMA20: 0x  (HEALTHY)
-    Volatility trend: CONTRACTING (base forming)
-    Volume today: 1.03x 20-day avg
+    RSI: 64.8  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.07%
+    ATR extension from SMA20: 1.19x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.56x 20-day avg
     RS 55-day slope: POSITIVE | RS ACCELERATING
 
-  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1621.99 (-3.1%)
 
   VERDICT: WATCH NOW
     [+] RS slope positive (institutional accumulation)
     [+] RS accelerating (momentum building)
-    [+] Volatility contracting (base forming, potential breakout)
-
-
------------------------------------------------------------------
-
-  AXISBANK — Axis Bank Limited
-  Financial Services | Rs4.6T | P/E: 15.313576
-  Price: Rsnan  |  52w range: Rs1160.41 — Rs1454.0
-
-  PERFORMANCE vs NIFTY:
-    1D:  nan%  vs Nifty +0.8%  -> RS: nan%
-    1W:  nan%  vs Nifty +0.9%
-    1M:  nan%  vs Nifty +2.6%  -> RS: nan%
-    3M:  nan%  vs Nifty +8.5%  -> RS: nan%
-    6M:  nan%
-
-  TREND HEALTH:
-    RSI: 60.9  |  Days above SMA50 (last 20): 19/20
-    Daily volatility (ATR%): nan%
-    ATR extension from SMA20: 0x  (HEALTHY)
-    Volatility trend: EXPANDING
-    Volume today: 1.15x 20-day avg
-    RS 55-day slope: POSITIVE
-
-  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
-
-  VERDICT: WATCH
-    [+] RS slope positive (institutional accumulation)
-
-  RECENT NEWS:
-    * Walmart-owned Flipkart names Rohit Bhagat as CEO
-    * Jindal Power secures $470m funding for Botswana power project
-    * Here's Where Investors Turned To As They Fled AI Stocks
-    * Indian bank stocks rise as RBI rate-hike bets build, Nifty Private Bank up 1%
-    * Apple Pay launches in India with Axis Bank partnership
-
------------------------------------------------------------------
-
-  ICICIBANK — ICICI Bank Limited
-  Financial Services | Rs12.0T | P/E: 20.572693
-  Price: Rsnan  |  52w range: Rs1195.82 — Rs1685.1
-
-  PERFORMANCE vs NIFTY:
-    1D:  nan%  vs Nifty +0.8%  -> RS: nan%
-    1W:  nan%  vs Nifty +0.9%
-    1M:  nan%  vs Nifty +2.6%  -> RS: nan%
-    3M:  nan%  vs Nifty +8.5%  -> RS: nan%
-    6M:  nan%
-
-  TREND HEALTH:
-    RSI: 62.9  |  Days above SMA50 (last 20): 19/20
-    Daily volatility (ATR%): nan%
-    ATR extension from SMA20: 0x  (HEALTHY)
-    Volatility trend: EXPANDING
-    Volume today: 0.59x 20-day avg
-    RS 55-day slope: POSITIVE | RS ACCELERATING
-
-  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
-
-  VERDICT: WATCH
-    [+] RS slope positive (institutional accumulation)
-    [+] RS accelerating (momentum building)
+    [+] Within 0.7% of 52w high (breakout zone)
 
   RECENT NEWS:
     * Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading
@@ -123,26 +62,392 @@ HEROMOTOCO     Rs     nan    nan%    nan%     nan%   48.8  0.0x   WAIT
 
 -----------------------------------------------------------------
 
-  BAJFINANCE — Bajaj Finance Limited
-  Financial Services | Rs6.9T | P/E: 31.512365
-  Price: Rsnan  |  52w range: Rs796.65 — Rs1158.8
+  NYKAA — FSN E-Commerce Ventures Limited
+  Consumer Cyclical | Rs1.1T | P/E: 336.1607
+  Price: Rs376.5  |  52w range: Rs234.7 — Rs381.4
 
   PERFORMANCE vs NIFTY:
-    1D:  nan%  vs Nifty +0.8%  -> RS: nan%
-    1W:  nan%  vs Nifty +0.9%
-    1M:  nan%  vs Nifty +2.6%  -> RS: nan%
-    3M:  nan%  vs Nifty +8.5%  -> RS: nan%
-    6M:  nan%
+    1D:  +1.7%  vs Nifty +0.8%  -> RS: +0.9% (OUTPERFORMING)
+    1W:  +6.0%  vs Nifty +0.9%
+    1M:  +5.5%  vs Nifty +2.6%  -> RS: +2.9% (OUTPERFORMING)
+    3M:  +13.2%  vs Nifty +8.5%  -> RS: +4.8% (OUTPERFORMING)
+    6M:  +39.8%
 
   TREND HEALTH:
-    RSI: 51.0  |  Days above SMA50 (last 20): 19/20
-    Daily volatility (ATR%): nan%
-    ATR extension from SMA20: 0x  (HEALTHY)
+    RSI: 60.3  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.74%
+    ATR extension from SMA20: 1.41x  (HEALTHY)
     Volatility trend: CONTRACTING (base forming)
-    Volume today: 0.76x 20-day avg
+    Volume today: 0.83x 20-day avg
     RS 55-day slope: NEGATIVE | RS ACCELERATING
 
-  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+  SUGGESTED STOP LOSS (1.5x ATR): Rs361.01 (-4.1%)
+
+  VERDICT: WATCH NOW
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Within 1.3% of 52w high (breakout zone)
+
+  RECENT NEWS:
+    * 3 Indian Founder Led Stocks To Own In December 2026
+    * 3 Indian Founder Led Stocks With Revenue Growth Up To 30%
+    * FSN E-Commerce Ventures Ltd (BOM:543384) (Q2 2027) Earnings Call Highlights: PAT Surges 207% as ...
+    * FSN E-Commerce Ventures Ltd (BOM:543384) (Q1 2027) Earnings Call Highlights: GMV Surges 34% and ...
+    * FSN E-Commerce Ventures Ltd (BOM:543384) Full Year 2026 Earnings Call Highlights: Record ...
+
+-----------------------------------------------------------------
+
+  MARICO — Marico Limited
+  Consumer Defensive | Rs1.2T | P/E: 61.155327
+  Price: Rs952.8  |  52w range: Rs719.11 — Rs952.8
+
+  PERFORMANCE vs NIFTY:
+    1D:  +1.5%  vs Nifty +0.8%  -> RS: +0.7% (OUTPERFORMING)
+    1W:  +2.5%  vs Nifty +0.9%
+    1M:  +3.0%  vs Nifty +2.6%  -> RS: +0.4%
+    3M:  +16.9%  vs Nifty +8.5%  -> RS: +8.4% (OUTPERFORMING)
+    6M:  +18.0%
+
+  TREND HEALTH:
+    RSI: 63.9  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 1.93%
+    ATR extension from SMA20: 1.37x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 1.03x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs925.17 (-2.9%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Within 0.0% of 52w high (breakout zone)
+
+
+-----------------------------------------------------------------
+
+  AXISBANK — Axis Bank Limited
+  Financial Services | Rs4.6T | P/E: 15.313576
+  Price: Rs1467.5  |  52w range: Rs1160.41 — Rs1467.5
+
+  PERFORMANCE vs NIFTY:
+    1D:  +3.0%  vs Nifty +0.8%  -> RS: +2.3% (OUTPERFORMING)
+    1W:  +1.7%  vs Nifty +0.9%
+    1M:  +9.8%  vs Nifty +2.6%  -> RS: +7.2% (OUTPERFORMING)
+    3M:  +15.3%  vs Nifty +8.5%  -> RS: +6.8% (OUTPERFORMING)
+    6M:  +17.0%
+
+  TREND HEALTH:
+    RSI: 67.0  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.33%
+    ATR extension from SMA20: 1.86x  (EXTENDED)
+    Volatility trend: EXPANDING
+    Volume today: 1.14x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1416.24 (-3.5%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Within 0.0% of 52w high (breakout zone)
+    [~] Extended 1.86x from SMA20 — wait for pullback
+
+  RECENT NEWS:
+    * Walmart-owned Flipkart names Rohit Bhagat as CEO
+    * Jindal Power secures $470m funding for Botswana power project
+    * Here's Where Investors Turned To As They Fled AI Stocks
+    * Indian bank stocks rise as RBI rate-hike bets build, Nifty Private Bank up 1%
+    * Apple Pay launches in India with Axis Bank partnership
+
+-----------------------------------------------------------------
+
+  HDFCBANK — HDFC Bank Limited
+  Financial Services | Rs13.4T | P/E: 18.965029
+  Price: Rs867.65  |  52w range: Rs680.2 — Rs985.3
+
+  PERFORMANCE vs NIFTY:
+    1D:  +1.6%  vs Nifty +0.8%  -> RS: +0.8% (OUTPERFORMING)
+    1W:  +0.6%  vs Nifty +0.9%
+    1M:  +7.6%  vs Nifty +2.6%  -> RS: +4.9% (OUTPERFORMING)
+    3M:  +21.8%  vs Nifty +8.5%  -> RS: +13.4% (OUTPERFORMING)
+    6M:  +17.0%
+
+  TREND HEALTH:
+    RSI: 65.1  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.14%
+    ATR extension from SMA20: 1.09x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.76x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs839.84 (-3.2%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+
+  RECENT NEWS:
+    * Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading
+    * HDFC Bank (HDB) Just Flashed Golden Cross Signal: Do You Buy?
+    * HDFC Bank Limited (HDB) Faces Margin and Leadership Challenges: Can India’s Banking Giant Regain Investor Confidence?
+    * 9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who’s Right?
+    * 3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates
+
+-----------------------------------------------------------------
+
+  SBIN — State Bank of India
+  Financial Services | Rs10.5T | P/E: 11.716986
+  Price: Rs1141.0  |  52w range: Rs939.4 — Rs1206.06
+
+  PERFORMANCE vs NIFTY:
+    1D:  +0.9%  vs Nifty +0.8%  -> RS: +0.1%
+    1W:  +1.2%  vs Nifty +0.9%
+    1M:  +7.5%  vs Nifty +2.6%  -> RS: +4.9% (OUTPERFORMING)
+    3M:  +12.3%  vs Nifty +8.5%  -> RS: +3.8% (OUTPERFORMING)
+    6M:  +17.6%
+
+  TREND HEALTH:
+    RSI: 62.2  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.06%
+    ATR extension from SMA20: 0.47x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.48x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1105.71 (-3.1%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+
+  RECENT NEWS:
+    * What SBI Card Holders Got Wrong Before The Slide
+    * Ripple Partner SBI Is Down $111 Million on an XRP Stock. What Went Wrong?
+    * 3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates
+    * India’s Central Bank Rolls Back Special Dollar Support for Oil Refiners
+    * European Stock Indexes Rise as Tech Rally Extends
+
+-----------------------------------------------------------------
+
+  RBLBANK — RBL Bank Limited
+  Financial Services | Rs646.2B | P/E: 30.0361
+  Price: Rs416.0  |  52w range: Rs287.85 — Rs428.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  +0.9%  vs Nifty +0.8%  -> RS: +0.1%
+    1W:  +1.7%  vs Nifty +0.9%
+    1M:  +7.3%  vs Nifty +2.6%  -> RS: +4.6% (OUTPERFORMING)
+    3M:  +0.4%  vs Nifty +8.5%  -> RS: -8.1% (UNDERPERFORMING)
+    6M:  +19.8%
+
+  TREND HEALTH:
+    RSI: 64.7  |  Days above SMA50 (last 20): 15/20
+    Daily volatility (ATR%): 2.89%
+    ATR extension from SMA20: 1.54x  (EXTENDED)
+    Volatility trend: EXPANDING
+    Volume today: 1.68x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs397.97 (-4.3%)
+
+  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
+    [+] Within 2.8% of 52w high (breakout zone)
+    [~] Extended 1.54x from SMA20 — wait for pullback
+
+  RECENT NEWS:
+    * RBI sanctions amalgamation of Emirates NBD India branches with RBL Bank
+    * BofA to take 49.9% stake in Jio Credit for $1.9 billion in India push
+    * Emirates NBD receives all approvals for majority stake acquisition in RBL Bank
+    * RBL Bank Ltd (BOM:540065) Q4 2026 Earnings Call Highlights: Strong Growth in Advances and ...
+    * Reserve Bank of India clears Emirates NBD’s stake purchase in RBL Bank
+
+-----------------------------------------------------------------
+
+  TECHM — Tech Mahindra Limited
+  Technology | Rs1.8T | P/E: 30.713596
+  Price: Rs955.5  |  52w range: Rs643.66 — Rs963.05
+
+  PERFORMANCE vs NIFTY:
+    1D:  +0.8%  vs Nifty +0.8%  -> RS: +0.0%
+    1W:  +4.5%  vs Nifty +0.9%
+    1M:  +6.8%  vs Nifty +2.6%  -> RS: +4.2% (OUTPERFORMING)
+    3M:  +20.7%  vs Nifty +8.5%  -> RS: +12.2% (OUTPERFORMING)
+    6M:  +34.3%
+
+  TREND HEALTH:
+    RSI: 61.3  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.93%
+    ATR extension from SMA20: 1.51x  (EXTENDED)
+    Volatility trend: EXPANDING
+    Volume today: 0.95x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs913.51 (-4.4%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Within 0.8% of 52w high (breakout zone)
+    [~] Extended 1.51x from SMA20 — wait for pullback
+
+  RECENT NEWS:
+    * Hewlett Packard Enterprise (HPE) Targets Agentic AI Rollouts Beyond Pilot Projects
+    * Missed Out On Tech Mahindra's Run? Here's The Bet Holders Made
+    * Missed Out On Tech Mahindra's Run? Here's The Bet Holders Made
+    * Mahindra & Mahindra Ltd (MAHMF) (Q2 2027) Earnings Call Highlights: Revenue and Profit Jump ...
+    * Rezolve AI Targets $500M ARR as Agentic Commerce Platform Scales
+
+-----------------------------------------------------------------
+
+  KOTAKBANK — Kotak Mahindra Bank Limited
+  Financial Services | Rs5.2T | P/E: 24.119555
+  Price: Rs520.5  |  52w range: Rs352.79 — Rs529.95
+
+  PERFORMANCE vs NIFTY:
+    1D:  +2.1%  vs Nifty +0.8%  -> RS: +1.3% (OUTPERFORMING)
+    1W:  -1.8%  vs Nifty +0.9%
+    1M:  +6.7%  vs Nifty +2.6%  -> RS: +4.1% (OUTPERFORMING)
+    3M:  +22.6%  vs Nifty +8.5%  -> RS: +14.1% (OUTPERFORMING)
+    6M:  +36.9%
+
+  TREND HEALTH:
+    RSI: 62.5  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.25%
+    ATR extension from SMA20: 0.88x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.83x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs502.92 (-3.4%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] Within 1.8% of 52w high (breakout zone)
+
+  RECENT NEWS:
+    * European Stock Indexes Rise as Tech Rally Extends
+    * CORPWATCH: India clears SBI Mutual Fund for near-10% South Indian Bank stake
+    * Is Deutsche Bank (XTRA:DBK) Reasonable Or Stretched After A 239% Run?
+    * CCI approves Kotak’s purchase of Deutsche Bank’s India retail operations
+    * Indian bank stocks rise as RBI rate-hike bets build, Nifty Private Bank up 1%
+
+-----------------------------------------------------------------
+
+  TATACONSUM — Tata Consumer Products Limited
+  Consumer Defensive | Rs1.1T | P/E: 66.750145
+  Price: Rs1146.1  |  52w range: Rs936.5 — Rs1260.34
+
+  PERFORMANCE vs NIFTY:
+    1D:  +1.2%  vs Nifty +0.8%  -> RS: +0.5%
+    1W:  +2.5%  vs Nifty +0.9%
+    1M:  +4.9%  vs Nifty +2.6%  -> RS: +2.2% (OUTPERFORMING)
+    3M:  +13.5%  vs Nifty +8.5%  -> RS: +5.0% (OUTPERFORMING)
+    6M:  +0.2%
+
+  TREND HEALTH:
+    RSI: 57.9  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.36%
+    ATR extension from SMA20: 0.42x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.67x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1105.52 (-3.5%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+
+  RECENT NEWS:
+    * 3 Indian Consumer Staples Stocks With Pricing Power as Food Inflation Stays High
+    * Indian Consumer Staples Stocks With Pricing Power As Inflation Heats Up
+    * Starbucks Plans Global Capability Centre in India, Reuters Reports
+    * Tata Consumer Products Ltd (BOM:500800) Q1 2027 Earnings Call Highlights: Strong Revenue Growth ...
+    * India's Tata Consumer warns of more price hikes if costs stay volatile
+
+-----------------------------------------------------------------
+
+  PIDILITIND — Pidilite Industries Limited
+  Basic Materials | Rs1.7T | P/E: 62.210407
+  Price: Rs1638.0  |  52w range: Rs1264.49 — Rs1701.5
+
+  PERFORMANCE vs NIFTY:
+    1D:  +2.4%  vs Nifty +0.8%  -> RS: +1.6% (OUTPERFORMING)
+    1W:  +5.2%  vs Nifty +0.9%
+    1M:  +4.0%  vs Nifty +2.6%  -> RS: +1.4% (OUTPERFORMING)
+    3M:  +0.5%  vs Nifty +8.5%  -> RS: -8.0% (UNDERPERFORMING)
+    6M:  +12.3%
+
+  TREND HEALTH:
+    RSI: 62.3  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.44%
+    ATR extension from SMA20: 1.47x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 1.13x 20-day avg
+    RS 55-day slope: NEGATIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1577.98 (-3.7%)
+
+  VERDICT: WATCH
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Pidilite Industries Ltd (BOM:500331) (Q1 2027) Earnings Call Highlights: Robust Revenue Growth ...
+
+-----------------------------------------------------------------
+
+  ASIANPAINT — Asian Paints Limited
+  Basic Materials | Rs2.5T | P/E: 51.85494
+  Price: Rs2616.6  |  52w range: Rs2098.09 — Rs2864.71
+
+  PERFORMANCE vs NIFTY:
+    1D:  +1.7%  vs Nifty +0.8%  -> RS: +0.9% (OUTPERFORMING)
+    1W:  +1.6%  vs Nifty +0.9%
+    1M:  +2.6%  vs Nifty +2.6%  -> RS: -0.0%
+    3M:  +3.8%  vs Nifty +8.5%  -> RS: -4.7% (UNDERPERFORMING)
+    6M:  -0.6%
+
+  TREND HEALTH:
+    RSI: 60.1  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.27%
+    ATR extension from SMA20: 0.62x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.81x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs2527.49 (-3.4%)
+
+  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Asian Paints Ltd (BOM:500820) (Q1 2027) Earnings Call Highlights: Strong Volume Growth Amidst ...
+    * India's Asian Paints maintains FY27 growth target, sees no immediate price hikes 
+    * Asian Paints Ltd (BOM:500820) (Q4 FY26) Earnings Call Highlights: Strong Volume Growth and ...
+
+-----------------------------------------------------------------
+
+  BAJFINANCE — Bajaj Finance Limited
+  Financial Services | Rs6.9T | P/E: 31.512365
+  Price: Rs1096.0  |  52w range: Rs796.65 — Rs1158.8
+
+  PERFORMANCE vs NIFTY:
+    1D:  +2.1%  vs Nifty +0.8%  -> RS: +1.3% (OUTPERFORMING)
+    1W:  +3.4%  vs Nifty +0.9%
+    1M:  +1.6%  vs Nifty +2.6%  -> RS: -1.1% (UNDERPERFORMING)
+    3M:  +3.4%  vs Nifty +8.5%  -> RS: -5.1% (UNDERPERFORMING)
+    6M:  +25.8%
+
+  TREND HEALTH:
+    RSI: 55.4  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.74%
+    ATR extension from SMA20: 0.02x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.74x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1051.02 (-4.1%)
 
   VERDICT: WATCH
     [+] RS accelerating (momentum building)
@@ -157,125 +462,26 @@ HEROMOTOCO     Rs     nan    nan%    nan%     nan%   48.8  0.0x   WAIT
 
 -----------------------------------------------------------------
 
-  KOTAKBANK — Kotak Mahindra Bank Limited
-  Financial Services | Rs5.2T | P/E: 24.62157
-  Price: Rsnan  |  52w range: Rs352.79 — Rs529.95
-
-  PERFORMANCE vs NIFTY:
-    1D:  nan%  vs Nifty +0.8%  -> RS: nan%
-    1W:  nan%  vs Nifty +0.9%
-    1M:  nan%  vs Nifty +2.6%  -> RS: nan%
-    3M:  nan%  vs Nifty +8.5%  -> RS: nan%
-    6M:  nan%
-
-  TREND HEALTH:
-    RSI: 57.5  |  Days above SMA50 (last 20): 19/20
-    Daily volatility (ATR%): nan%
-    ATR extension from SMA20: 0x  (HEALTHY)
-    Volatility trend: EXPANDING
-    Volume today: 0.85x 20-day avg
-    RS 55-day slope: POSITIVE
-
-  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
-
-  VERDICT: WATCH
-    [+] RS slope positive (institutional accumulation)
-
-  RECENT NEWS:
-    * European Stock Indexes Rise as Tech Rally Extends
-    * CORPWATCH: India clears SBI Mutual Fund for near-10% South Indian Bank stake
-    * Is Deutsche Bank (XTRA:DBK) Reasonable Or Stretched After A 239% Run?
-    * CCI approves Kotak’s purchase of Deutsche Bank’s India retail operations
-    * Indian bank stocks rise as RBI rate-hike bets build, Nifty Private Bank up 1%
-
------------------------------------------------------------------
-
-  SBIN — State Bank of India
-  Financial Services | Rs10.5T | P/E: 11.716986
-  Price: Rsnan  |  52w range: Rs939.4 — Rs1206.06
-
-  PERFORMANCE vs NIFTY:
-    1D:  nan%  vs Nifty +0.8%  -> RS: nan%
-    1W:  nan%  vs Nifty +0.9%
-    1M:  nan%  vs Nifty +2.6%  -> RS: nan%
-    3M:  nan%  vs Nifty +8.5%  -> RS: nan%
-    6M:  nan%
-
-  TREND HEALTH:
-    RSI: 59.8  |  Days above SMA50 (last 20): 19/20
-    Daily volatility (ATR%): nan%
-    ATR extension from SMA20: 0x  (HEALTHY)
-    Volatility trend: EXPANDING
-    Volume today: 0.49x 20-day avg
-    RS 55-day slope: POSITIVE
-
-  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
-
-  VERDICT: WATCH
-    [+] RS slope positive (institutional accumulation)
-
-  RECENT NEWS:
-    * Ripple Partner SBI Is Down $111 Million on an XRP Stock. What Went Wrong?
-    * 3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates
-    * India’s Central Bank Rolls Back Special Dollar Support for Oil Refiners
-    * European Stock Indexes Rise as Tech Rally Extends
-    * CORPWATCH: India clears SBI Mutual Fund for near-10% South Indian Bank stake
-
------------------------------------------------------------------
-
-  RBLBANK — RBL Bank Limited
-  Financial Services | Rs646.2B | P/E: 30.298616
-  Price: Rsnan  |  52w range: Rs287.85 — Rs428.0
-
-  PERFORMANCE vs NIFTY:
-    1D:  nan%  vs Nifty +0.8%  -> RS: nan%
-    1W:  nan%  vs Nifty +0.9%
-    1M:  nan%  vs Nifty +2.6%  -> RS: nan%
-    3M:  nan%  vs Nifty +8.5%  -> RS: nan%
-    6M:  nan%
-
-  TREND HEALTH:
-    RSI: 62.9  |  Days above SMA50 (last 20): 14/20
-    Daily volatility (ATR%): nan%
-    ATR extension from SMA20: 0x  (HEALTHY)
-    Volatility trend: EXPANDING
-    Volume today: 1.69x 20-day avg
-    RS 55-day slope: NEGATIVE | RS ACCELERATING
-
-  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
-
-  VERDICT: WATCH
-    [+] RS accelerating (momentum building)
-
-  RECENT NEWS:
-    * RBI sanctions amalgamation of Emirates NBD India branches with RBL Bank
-    * BofA to take 49.9% stake in Jio Credit for $1.9 billion in India push
-    * Emirates NBD receives all approvals for majority stake acquisition in RBL Bank
-    * RBL Bank Ltd (BOM:540065) Q4 2026 Earnings Call Highlights: Strong Growth in Advances and ...
-    * Reserve Bank of India clears Emirates NBD’s stake purchase in RBL Bank
-
------------------------------------------------------------------
-
   M&M — Mahindra & Mahindra Limited
   Consumer Cyclical | Rs4.2T | P/E: 20.156387
-  Price: Rsnan  |  52w range: Rs2751.2 — Rs3762.88
+  Price: Rs3480.0  |  52w range: Rs2751.2 — Rs3762.88
 
   PERFORMANCE vs NIFTY:
-    1D:  nan%  vs Nifty +0.8%  -> RS: nan%
-    1W:  nan%  vs Nifty +0.9%
-    1M:  nan%  vs Nifty +2.6%  -> RS: nan%
-    3M:  nan%  vs Nifty +8.5%  -> RS: nan%
-    6M:  nan%
+    1D:  +2.2%  vs Nifty +0.8%  -> RS: +1.4% (OUTPERFORMING)
+    1W:  +2.8%  vs Nifty +0.9%
+    1M:  +0.4%  vs Nifty +2.6%  -> RS: -2.2% (UNDERPERFORMING)
+    3M:  +9.8%  vs Nifty +8.5%  -> RS: +1.3% (OUTPERFORMING)
+    6M:  +16.8%
 
   TREND HEALTH:
-    RSI: 57.0  |  Days above SMA50 (last 20): 19/20
-    Daily volatility (ATR%): nan%
-    ATR extension from SMA20: 0x  (HEALTHY)
+    RSI: 62.1  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.51%
+    ATR extension from SMA20: 0.59x  (HEALTHY)
     Volatility trend: EXPANDING
-    Volume today: 0.99x 20-day avg
+    Volume today: 0.97x 20-day avg
     RS 55-day slope: POSITIVE
 
-  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+  SUGGESTED STOP LOSS (1.5x ATR): Rs3349.02 (-3.8%)
 
   VERDICT: WATCH
     [+] RS slope positive (institutional accumulation)
@@ -289,221 +495,26 @@ HEROMOTOCO     Rs     nan    nan%    nan%     nan%   48.8  0.0x   WAIT
 
 -----------------------------------------------------------------
 
-  NYKAA — FSN E-Commerce Ventures Limited
-  Consumer Cyclical | Rs1.1T | P/E: 336.1607
-  Price: Rsnan  |  52w range: Rs234.7 — Rs381.4
-
-  PERFORMANCE vs NIFTY:
-    1D:  nan%  vs Nifty +0.8%  -> RS: nan%
-    1W:  nan%  vs Nifty +0.9%
-    1M:  nan%  vs Nifty +2.6%  -> RS: nan%
-    3M:  nan%  vs Nifty +8.5%  -> RS: nan%
-    6M:  nan%
-
-  TREND HEALTH:
-    RSI: 57.2  |  Days above SMA50 (last 20): 19/20
-    Daily volatility (ATR%): nan%
-    ATR extension from SMA20: 0x  (HEALTHY)
-    Volatility trend: CONTRACTING (base forming)
-    Volume today: 0.86x 20-day avg
-    RS 55-day slope: NEGATIVE | RS ACCELERATING
-
-  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
-
-  VERDICT: WATCH
-    [+] RS accelerating (momentum building)
-    [+] Volatility contracting (base forming, potential breakout)
-
-  RECENT NEWS:
-    * 3 Indian Founder Led Stocks To Own In December 2026
-    * 3 Indian Founder Led Stocks With Revenue Growth Up To 30%
-    * FSN E-Commerce Ventures Ltd (BOM:543384) (Q2 2027) Earnings Call Highlights: PAT Surges 207% as ...
-    * FSN E-Commerce Ventures Ltd (BOM:543384) (Q1 2027) Earnings Call Highlights: GMV Surges 34% and ...
-    * FSN E-Commerce Ventures Ltd (BOM:543384) Full Year 2026 Earnings Call Highlights: Record ...
-
------------------------------------------------------------------
-
-  ASIANPAINT — Asian Paints Limited
-  Basic Materials | Rs2.5T | P/E: 51.85494
-  Price: Rsnan  |  52w range: Rs2098.09 — Rs2864.71
-
-  PERFORMANCE vs NIFTY:
-    1D:  nan%  vs Nifty +0.8%  -> RS: nan%
-    1W:  nan%  vs Nifty +0.9%
-    1M:  nan%  vs Nifty +2.6%  -> RS: nan%
-    3M:  nan%  vs Nifty +8.5%  -> RS: nan%
-    6M:  nan%
-
-  TREND HEALTH:
-    RSI: 55.1  |  Days above SMA50 (last 20): 19/20
-    Daily volatility (ATR%): nan%
-    ATR extension from SMA20: 0x  (HEALTHY)
-    Volatility trend: CONTRACTING (base forming)
-    Volume today: 0.86x 20-day avg
-    RS 55-day slope: NEGATIVE | RS ACCELERATING
-
-  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
-
-  VERDICT: WATCH
-    [+] RS accelerating (momentum building)
-    [+] Volatility contracting (base forming, potential breakout)
-
-  RECENT NEWS:
-    * Asian Paints Ltd (BOM:500820) (Q1 2027) Earnings Call Highlights: Strong Volume Growth Amidst ...
-    * India's Asian Paints maintains FY27 growth target, sees no immediate price hikes 
-    * Asian Paints Ltd (BOM:500820) (Q4 FY26) Earnings Call Highlights: Strong Volume Growth and ...
-
------------------------------------------------------------------
-
-  HDFCBANK — HDFC Bank Limited
-  Financial Services | Rs13.4T | P/E: 19.268267
-  Price: Rsnan  |  52w range: Rs680.2 — Rs985.3
-
-  PERFORMANCE vs NIFTY:
-    1D:  nan%  vs Nifty +0.8%  -> RS: nan%
-    1W:  nan%  vs Nifty +0.9%
-    1M:  nan%  vs Nifty +2.6%  -> RS: nan%
-    3M:  nan%  vs Nifty +8.5%  -> RS: nan%
-    6M:  nan%
-
-  TREND HEALTH:
-    RSI: 61.4  |  Days above SMA50 (last 20): 19/20
-    Daily volatility (ATR%): nan%
-    ATR extension from SMA20: 0x  (HEALTHY)
-    Volatility trend: EXPANDING
-    Volume today: 0.76x 20-day avg
-    RS 55-day slope: POSITIVE
-
-  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
-
-  VERDICT: WATCH
-    [+] RS slope positive (institutional accumulation)
-
-  RECENT NEWS:
-    * Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading
-    * HDFC Bank (HDB) Just Flashed Golden Cross Signal: Do You Buy?
-    * HDFC Bank Limited (HDB) Faces Margin and Leadership Challenges: Can India’s Banking Giant Regain Investor Confidence?
-    * 9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who’s Right?
-    * 3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates
-
------------------------------------------------------------------
-
-  TATACONSUM — Tata Consumer Products Limited
-  Consumer Defensive | Rs1.1T | P/E: 66.750145
-  Price: Rsnan  |  52w range: Rs936.5 — Rs1260.34
-
-  PERFORMANCE vs NIFTY:
-    1D:  nan%  vs Nifty +0.8%  -> RS: nan%
-    1W:  nan%  vs Nifty +0.9%
-    1M:  nan%  vs Nifty +2.6%  -> RS: nan%
-    3M:  nan%  vs Nifty +8.5%  -> RS: nan%
-    6M:  nan%
-
-  TREND HEALTH:
-    RSI: 55.2  |  Days above SMA50 (last 20): 19/20
-    Daily volatility (ATR%): nan%
-    ATR extension from SMA20: 0x  (HEALTHY)
-    Volatility trend: EXPANDING
-    Volume today: 0.69x 20-day avg
-    RS 55-day slope: POSITIVE
-
-  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
-
-  VERDICT: WATCH
-    [+] RS slope positive (institutional accumulation)
-
-  RECENT NEWS:
-    * 3 Indian Consumer Staples Stocks With Pricing Power as Food Inflation Stays High
-    * Indian Consumer Staples Stocks With Pricing Power As Inflation Heats Up
-    * Starbucks Plans Global Capability Centre in India, Reuters Reports
-    * Tata Consumer Products Ltd (BOM:500800) Q1 2027 Earnings Call Highlights: Strong Revenue Growth ...
-    * India's Tata Consumer warns of more price hikes if costs stay volatile
-
------------------------------------------------------------------
-
-  TECHM — Tech Mahindra Limited
-  Technology | Rs1.8T | P/E: 30.713596
-  Price: Rsnan  |  52w range: Rs643.66 — Rs963.05
-
-  PERFORMANCE vs NIFTY:
-    1D:  nan%  vs Nifty +0.8%  -> RS: nan%
-    1W:  nan%  vs Nifty +0.9%
-    1M:  nan%  vs Nifty +2.6%  -> RS: nan%
-    3M:  nan%  vs Nifty +8.5%  -> RS: nan%
-    6M:  nan%
-
-  TREND HEALTH:
-    RSI: 59.9  |  Days above SMA50 (last 20): 19/20
-    Daily volatility (ATR%): nan%
-    ATR extension from SMA20: 0x  (HEALTHY)
-    Volatility trend: EXPANDING
-    Volume today: 0.99x 20-day avg
-    RS 55-day slope: POSITIVE | RS ACCELERATING
-
-  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
-
-  VERDICT: WATCH
-    [+] RS slope positive (institutional accumulation)
-    [+] RS accelerating (momentum building)
-
-  RECENT NEWS:
-    * Hewlett Packard Enterprise (HPE) Targets Agentic AI Rollouts Beyond Pilot Projects
-    * Missed Out On Tech Mahindra's Run? Here's The Bet Holders Made
-    * Missed Out On Tech Mahindra's Run? Here's The Bet Holders Made
-    * Mahindra & Mahindra Ltd (MAHMF) (Q2 2027) Earnings Call Highlights: Revenue and Profit Jump ...
-    * Rezolve AI Targets $500M ARR as Agentic Commerce Platform Scales
-
------------------------------------------------------------------
-
-  PIDILITIND — Pidilite Industries Limited
-  Basic Materials | Rs1.7T | P/E: 62.210407
-  Price: Rsnan  |  52w range: Rs1264.49 — Rs1701.5
-
-  PERFORMANCE vs NIFTY:
-    1D:  nan%  vs Nifty +0.8%  -> RS: nan%
-    1W:  nan%  vs Nifty +0.9%
-    1M:  nan%  vs Nifty +2.6%  -> RS: nan%
-    3M:  nan%  vs Nifty +8.5%  -> RS: nan%
-    6M:  nan%
-
-  TREND HEALTH:
-    RSI: 56.9  |  Days above SMA50 (last 20): 19/20
-    Daily volatility (ATR%): nan%
-    ATR extension from SMA20: 0x  (HEALTHY)
-    Volatility trend: CONTRACTING (base forming)
-    Volume today: 1.15x 20-day avg
-    RS 55-day slope: NEGATIVE
-
-  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
-
-  VERDICT: WATCH
-    [+] Volatility contracting (base forming, potential breakout)
-
-  RECENT NEWS:
-    * Pidilite Industries Ltd (BOM:500331) (Q1 2027) Earnings Call Highlights: Robust Revenue Growth ...
-
------------------------------------------------------------------
-
   HEROMOTOCO — Hero MotoCorp Limited
   Consumer Cyclical | Rs1.1T | P/E: 18.36309
-  Price: Rsnan  |  52w range: Rs4706.27 — Rs5895.0
+  Price: Rs5502.5  |  52w range: Rs4706.27 — Rs5895.0
 
   PERFORMANCE vs NIFTY:
-    1D:  nan%  vs Nifty +0.8%  -> RS: nan%
-    1W:  nan%  vs Nifty +0.9%
-    1M:  nan%  vs Nifty +2.6%  -> RS: nan%
-    3M:  nan%  vs Nifty +8.5%  -> RS: nan%
-    6M:  nan%
+    1D:  +1.7%  vs Nifty +0.8%  -> RS: +0.9% (OUTPERFORMING)
+    1W:  +1.6%  vs Nifty +0.9%
+    1M:  +3.0%  vs Nifty +2.6%  -> RS: +0.3%
+    3M:  +3.8%  vs Nifty +8.5%  -> RS: -4.7% (UNDERPERFORMING)
+    6M:  +15.3%
 
   TREND HEALTH:
-    RSI: 48.8  |  Days above SMA50 (last 20): 19/20
-    Daily volatility (ATR%): nan%
-    ATR extension from SMA20: 0x  (HEALTHY)
+    RSI: 52.9  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.85%
+    ATR extension from SMA20: 0.07x  (HEALTHY)
     Volatility trend: EXPANDING
-    Volume today: 0.73x 20-day avg
+    Volume today: 0.72x 20-day avg
     RS 55-day slope: NEGATIVE
 
-  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+  SUGGESTED STOP LOSS (1.5x ATR): Rs5267.09 (-4.3%)
 
   VERDICT: WAIT
 
