@@ -1,0 +1,69 @@
+=================================================================
+  OPENING RANGE REPORT v2 — Monday, December 14 2026 08:58 PM IST
+=================================================================
+
+NIFTY AT 9:45am: BEARISH
+  Price: 25885.85  |  Gap: +0.2%  |  VWAP: nan
+  ORB: 25897.15 — 26045.05
+  *** WARNING ***
+    [-] Nifty broke below opening range low — avoid longs
+
+REGIME: NEUTRAL  |  POSITION SIZE: HALF SIZE (Rs 25,000/trade)
+
+SUMMARY: 0 TRADE NOW | 0 WATCH | 0 WAIT | 15 SKIP
+
+=================================================================
+  SKIP — No Valid Setup
+=================================================================
+  LT  [60%]  |  Rs 4176.2
+    [-] Nifty broke its own ORB low — avoid all longs
+  ICICIBANK  [50%]  |  Rs 1676.1
+    [-] Nifty broke its own ORB low — avoid all longs
+  BAJFINANCE  [50%]  |  Rs 1102.0
+    [-] Nifty broke its own ORB low — avoid all longs
+  KOTAKBANK  [50%]  |  Rs 520.6
+    [-] Nifty broke its own ORB low — avoid all longs
+  SUNPHARMA  [50%]  |  Rs 1987.6
+    [-] Nifty broke its own ORB low — avoid all longs
+  VOLTAS  [50%]  |  Rs 1234.1
+    [-] Nifty broke its own ORB low — avoid all longs
+  M&M  [40%]  |  Rs 3517.1
+    [-] Nifty broke its own ORB low — avoid all longs
+  HDFCBANK  [40%]  |  Rs 873.9
+    [-] Nifty broke its own ORB low — avoid all longs
+  AXISBANK  [40%]  |  Rs 1460.5
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Stock broke below ORB low — setup invalidated
+    [-] Below VWAP with no breakout — no valid long
+  APOLLOHOSP  [30%]  |  Rs 9414.0
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Below VWAP with no breakout — no valid long
+  CIPLA  [30%]  |  Rs 1505.0
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Stock broke below ORB low — setup invalidated
+    [-] Below VWAP with no breakout — no valid long
+  DRREDDY  [30%]  |  Rs 1370.0
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Stock broke below ORB low — setup invalidated
+    [-] Below VWAP with no breakout — no valid long
+  EICHERMOT  [30%]  |  Rs 8285.0
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Below VWAP with no breakout — no valid long
+  MARICO  [30%]  |  Rs 938.5
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Stock broke below ORB low — setup invalidated
+    [-] Below VWAP with no breakout — no valid long
+  BAJAJFINSV  [30%]  |  Rs 1889.5
+    [-] Nifty broke its own ORB low — avoid all longs
+
+=================================================================
+  TRADE MANAGEMENT RULES:
+  1. Enter only on TRADE NOW — price must cross entry trigger
+  2. Confirm with volume spike at breakout candle
+  3. Sell 50% at Target 1 — move stop to entry (risk-free)
+  4. Trail stop below each new higher low for Target 2
+  5. Exit 100% if any 5-min candle closes below VWAP
+  6. Exit 100% if Nifty breaks its opening range low
+  7. No new entries after 1:30pm IST
+  8. Max 3 trades per day
+=================================================================
