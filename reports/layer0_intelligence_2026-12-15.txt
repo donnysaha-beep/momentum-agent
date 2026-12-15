@@ -1,0 +1,46 @@
+=================================================================
+  MARKET INTELLIGENCE REPORT — Tuesday, December 15 2026
+  Layer 0 | Generated: 09:27 PM IST
+=================================================================
+
+MARKET REGIME    : CAUTION
+CONFIDENCE SCORE : 0/100
+TREND TYPE       : MEAN_REVERSION
+SIZE MULTIPLIER  : 0.5x
+
+INDIAN MARKET (prev close):
+  Nifty 50              :  25,931.50  (+0.04%)
+  Bank Nifty            :  64,391.65  (-0.25%)
+  India VIX             :      14.97  (+0.81%)
+
+GIFT NIFTY (pre-market indicator):
+  Open estimate  : 25762.95  [ESTIMATED]
+  Change vs prev : -0.65%
+  Bias           : BEARISH
+  Based on       : S&P 500 -1.30% overnight (GIFT Nifty unavailable)
+
+FII/DII FLOWS (prev session):
+  FII Net : Rs 0 cr
+  DII Net : Rs 0 cr
+
+GLOBAL MACRO (overnight impact):
+  S&P 500 (US)          :   6,893.46  (-1.30%)
+  Nasdaq (US)           :  23,106.43  (-0.87%)
+  US VIX                :      25.35  (+3.01%)
+  Crude Oil (WTI)       :      75.93  (-2.05%)
+  Gold                  :   3,727.80  (+1.04%)
+  Silver                :      43.00  (+3.04%)
+  USD/INR               :      91.98  (-0.43%)
+
+REGIME FACTORS:
+  * GIFT Nifty est. -0.7% (bearish)
+  * India VIX 14.97 (calm)
+  * FII flows neutral (Rs 0 cr)
+
+SECTOR ROTATION POSTURE:
+  Prioritize : Aviation, Consumer, Metals, Pharma
+  Avoid      : Energy, IT, Banking, NewEconomy
+
+TRADING VERDICT: 50% position sizing. Only highest conviction trades. Avoid weak sectors.
+
+=================================================================
