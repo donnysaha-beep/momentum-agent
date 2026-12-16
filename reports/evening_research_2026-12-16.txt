@@ -1,0 +1,198 @@
+=================================================================
+  EVENING RESEARCH REPORT v2 (NSE) — December 16, 2026
+=================================================================
+
+MARKET REGIME: BULL
+  Nifty 50: Rs25793.6  1D: -0.5%  1W: -0.6%  1M: +2.6%  3M: +9.1%
+
+Ticker             Price      1D      1M    RS-1M    RSI   Ext Verdict       
+---------------------------------------------------------------------------
+TCS            Rs  2587.3   -1.6%   +7.6%    +5.0%   53.9  0.3x   WATCH
+HDFCBANK       Rs   872.6   -0.2%   +6.9%    +4.3%   65.7  0.9x   WATCH
+INFY           Rs  1128.6   -3.0%   -1.4%    -4.0%   44.0 -1.1x   WATCH
+RELIANCE       Rs  1263.6   -0.6%   -6.0%    -8.6%   35.3 -2.8x   WATCH
+LT             Rs  4354.3   +2.2%   +5.2%    +2.6%   70.9  2.6x   AVOID
+
+=================================================================
+  FULL DETAIL
+=================================================================
+
+  TCS — Tata Consultancy Services Limited
+  Technology | N/A | P/E: 18.139633
+  Price: Rs2587.3  |  52w range: Rs1961.36 — Rs3187.34
+
+  PERFORMANCE vs NIFTY:
+    1D:  -1.6%  vs Nifty -0.5%  -> RS: -1.1% (UNDERPERFORMING)
+    1W:  -3.9%  vs Nifty -0.6%
+    1M:  +7.6%  vs Nifty +2.6%  -> RS: +5.0% (OUTPERFORMING)
+    3M:  +17.8%  vs Nifty +9.1%  -> RS: +8.7% (OUTPERFORMING)
+    6M:  +21.6%
+
+  TREND HEALTH:
+    RSI: 53.9  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.86%
+    ATR extension from SMA20: 0.33x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.65x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs2476.39 (-4.3%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [~] Underperforming Nifty today — wait for RS to recover
+
+  RECENT NEWS:
+    * Indian IT Stocks Gaining Attention as AI Trade Crowding Starts to Crack
+    * Can Best Buy (BBY) Stay Reasonable On Future Cash Flow?
+    * CORPWATCH: India's IT giants turn captive tech centres into billion-dollar deals
+    * From pilot to fleet: Automa 2026 on scaling digital offshore
+    * Satya Nadella went from H-1B worker to Microsoft CEO. The Trump administration just shut that path for his employees
+
+-----------------------------------------------------------------
+
+  HDFCBANK — HDFC Bank Limited
+  Financial Services | Rs13.5T | P/E: 19.073223
+  Price: Rs872.6  |  52w range: Rs680.2 — Rs985.3
+
+  PERFORMANCE vs NIFTY:
+    1D:  -0.2%  vs Nifty -0.5%  -> RS: +0.3%
+    1W:  +0.7%  vs Nifty -0.6%
+    1M:  +6.9%  vs Nifty +2.6%  -> RS: +4.3% (OUTPERFORMING)
+    3M:  +27.0%  vs Nifty +9.1%  -> RS: +17.9% (OUTPERFORMING)
+    6M:  +20.1%
+
+  TREND HEALTH:
+    RSI: 65.7  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 1.97%
+    ATR extension from SMA20: 0.92x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.17x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs846.75 (-3.0%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+
+  RECENT NEWS:
+    * Asian Equities Traded in the US as American Depositary Receipts Decline Sharply in Tuesday Trading
+    * Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading
+    * HDFC Bank (HDB) Just Flashed Golden Cross Signal: Do You Buy?
+    * HDFC Bank Limited (HDB) Faces Margin and Leadership Challenges: Can India’s Banking Giant Regain Investor Confidence?
+    * 9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who’s Right?
+
+-----------------------------------------------------------------
+
+  INFY — Infosys Limited
+  Technology | Rs4.6T | P/E: 15.027963
+  Price: Rs1128.6  |  52w range: Rs963.23 — Rs1616.97
+
+  PERFORMANCE vs NIFTY:
+    1D:  -3.0%  vs Nifty -0.5%  -> RS: -2.5% (UNDERPERFORMING)
+    1W:  -9.9%  vs Nifty -0.6%
+    1M:  -1.4%  vs Nifty +2.6%  -> RS: -4.0% (UNDERPERFORMING)
+    3M:  +11.5%  vs Nifty +9.1%  -> RS: +2.4% (OUTPERFORMING)
+    6M:  -0.7%
+
+  TREND HEALTH:
+    RSI: 44.0  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 3.09%
+    ATR extension from SMA20: -1.08x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.35x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1076.34 (-4.6%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] Volatility contracting (base forming, potential breakout)
+    [~] Underperforming Nifty today — wait for RS to recover
+
+  RECENT NEWS:
+    * Indian IT Stocks Gaining Attention as AI Trade Crowding Starts to Crack
+    * Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading
+    * Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Tuesday Trading
+    * Infosys and TITAN Group Sign Long-Term AI and Digital Transformation Agreement
+    * Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading
+
+-----------------------------------------------------------------
+
+  RELIANCE — Reliance Industries Limited
+  Energy | N/A | P/E: 20.823994
+  Price: Rs1263.6  |  52w range: Rs1158.0 — Rs1584.97
+
+  PERFORMANCE vs NIFTY:
+    1D:  -0.6%  vs Nifty -0.5%  -> RS: -0.1%
+    1W:  -4.6%  vs Nifty -0.6%
+    1M:  -6.0%  vs Nifty +2.6%  -> RS: -8.6% (UNDERPERFORMING)
+    3M:  -1.2%  vs Nifty +9.1%  -> RS: -10.3% (UNDERPERFORMING)
+    6M:  +0.0%
+
+  TREND HEALTH:
+    RSI: 35.3  |  Days above SMA50 (last 20): 18/20
+    Daily volatility (ATR%): 2.15%
+    ATR extension from SMA20: -2.76x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.21x 20-day avg
+    RS 55-day slope: NEGATIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1222.82 (-3.2%)
+
+  VERDICT: WATCH
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Reliance Industries Stock And 2 Oil Producers Facing China Demand Peak
+    * Reliance to pay India $1.8bn in KG-D6 gas dispute
+    * Reliance settles KG-D6 gas migration dispute for $1.8bn
+    * Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute
+    * Accenture and India’s Jio to set up $480m enterprise autonomy venture
+
+-----------------------------------------------------------------
+
+  LT — Larsen & Toubro Limited
+  Industrials | Rs6.0T | P/E: 33.541054
+  Price: Rs4354.3  |  52w range: Rs3310.07 — Rs4375.36
+
+  PERFORMANCE vs NIFTY:
+    1D:  +2.2%  vs Nifty -0.5%  -> RS: +2.7% (OUTPERFORMING)
+    1W:  +5.2%  vs Nifty -0.6%
+    1M:  +5.2%  vs Nifty +2.6%  -> RS: +2.6% (OUTPERFORMING)
+    3M:  +11.0%  vs Nifty +9.1%  -> RS: +1.9% (OUTPERFORMING)
+    6M:  +12.3%
+
+  TREND HEALTH:
+    RSI: 70.9  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 1.7%
+    ATR extension from SMA20: 2.58x  (STRETCHED)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 1.21x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs4243.56 (-2.5%)
+
+  VERDICT: AVOID
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Within 0.5% of 52w high (breakout zone)
+    [~] Extended 2.58x from SMA20 — wait for pullback
+    [-] Severely extended (2.58x ATR from SMA20)
+
+  RECENT NEWS:
+    * India raises policy rate by a surprise 50 bps as inflation risks grow
+    * L&T secures order for Noida Metro Aqua Line extension project
+    * Larsen & Toubro Ltd (LTOUF) (Q2 2027) Earnings Call Highlights: Record INR1. ...
+    * L&T wins contracts for Bangladesh’s first underground metro
+    * India Infrastructure Stocks Riding The Supply Chain Shift
+
+-----------------------------------------------------------------
+
+=================================================================
+  VERDICT KEY:
+  WATCH NOW = strong setup, entry conditions met
+  WATCH     = good stock, monitor for entry trigger
+  WAIT      = momentum present but entry not ideal yet
+  AVOID     = overbought or breaking down
+=================================================================
