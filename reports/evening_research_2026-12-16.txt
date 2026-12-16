@@ -2,183 +2,85 @@
   EVENING RESEARCH REPORT v2 (NSE) — December 16, 2026
 =================================================================
 
-MARKET REGIME: BULL
-  Nifty 50: Rs25793.6  1D: -0.5%  1W: -0.6%  1M: +2.6%  3M: +9.1%
+MARKET REGIME: NEUTRAL
+  Nifty 50: Rs25900.6  1D: -0.1%  1W: -0.1%  1M: +3.0%  3M: +9.6%
 
 Ticker             Price      1D      1M    RS-1M    RSI   Ext Verdict       
 ---------------------------------------------------------------------------
-TCS            Rs  2587.3   -1.6%   +7.6%    +5.0%   53.9  0.3x   WATCH
-HDFCBANK       Rs   872.6   -0.2%   +6.9%    +4.3%   65.7  0.9x   WATCH
-INFY           Rs  1128.6   -3.0%   -1.4%    -4.0%   44.0 -1.1x   WATCH
-RELIANCE       Rs  1263.6   -0.6%   -6.0%    -8.6%   35.3 -2.8x   WATCH
-LT             Rs  4354.3   +2.2%   +5.2%    +2.6%   70.9  2.6x   AVOID
+MARICO         Rs     nan    nan%    nan%     nan%   62.6  0.0x   WATCH NOW
+LT             Rs     nan    nan%    nan%     nan%   65.5  0.0x   WATCH NOW
+EICHERMOT      Rs     nan    nan%    nan%     nan%   71.1  0.0x   WATCH NOW
+TATACONSUM     Rs     nan    nan%    nan%     nan%   57.4  0.0x   WATCH
+APOLLOHOSP     Rs     nan    nan%    nan%     nan%   70.9  0.0x   WATCH
+BHEL           Rs     nan    nan%    nan%     nan%   52.8  0.0x   WATCH
+SUNPHARMA      Rs     nan    nan%    nan%     nan%   70.6  0.0x   WATCH
+KOTAKBANK      Rs     nan    nan%    nan%     nan%   58.7  0.0x   WATCH
+NYKAA          Rs     nan    nan%    nan%     nan%   59.2  0.0x   WATCH
+HINDUNILVR     Rs     nan    nan%    nan%     nan%   61.2  0.0x   WATCH
+GRASIM         Rs     nan    nan%    nan%     nan%   53.6  0.0x   WATCH
+M&M            Rs     nan    nan%    nan%     nan%   64.6  0.0x   WATCH
+AXISBANK       Rs     nan    nan%    nan%     nan%   65.6  0.0x   WATCH
+DIVISLAB       Rs     nan    nan%    nan%     nan%   77.0  0.0x   WATCH
+NESTLEIND      Rs     nan    nan%    nan%     nan%   48.8  0.0x   WATCH
 
 =================================================================
   FULL DETAIL
 =================================================================
 
-  TCS — Tata Consultancy Services Limited
-  Technology | N/A | P/E: 18.139633
-  Price: Rs2587.3  |  52w range: Rs1961.36 — Rs3187.34
+  MARICO — Marico Limited
+  Consumer Defensive | Rs1.2T | P/E: 60.982025
+  Price: Rsnan  |  52w range: Rs719.11 — Rs955.0
 
   PERFORMANCE vs NIFTY:
-    1D:  -1.6%  vs Nifty -0.5%  -> RS: -1.1% (UNDERPERFORMING)
-    1W:  -3.9%  vs Nifty -0.6%
-    1M:  +7.6%  vs Nifty +2.6%  -> RS: +5.0% (OUTPERFORMING)
-    3M:  +17.8%  vs Nifty +9.1%  -> RS: +8.7% (OUTPERFORMING)
-    6M:  +21.6%
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.1%
+    1M:  nan%  vs Nifty +3.0%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.6%  -> RS: nan%
+    6M:  nan%
 
   TREND HEALTH:
-    RSI: 53.9  |  Days above SMA50 (last 20): 20/20
-    Daily volatility (ATR%): 2.86%
-    ATR extension from SMA20: 0.33x  (HEALTHY)
-    Volatility trend: EXPANDING
-    Volume today: 0.65x 20-day avg
-    RS 55-day slope: POSITIVE
-
-  SUGGESTED STOP LOSS (1.5x ATR): Rs2476.39 (-4.3%)
-
-  VERDICT: WATCH
-    [+] RS slope positive (institutional accumulation)
-    [~] Underperforming Nifty today — wait for RS to recover
-
-  RECENT NEWS:
-    * Indian IT Stocks Gaining Attention as AI Trade Crowding Starts to Crack
-    * Can Best Buy (BBY) Stay Reasonable On Future Cash Flow?
-    * CORPWATCH: India's IT giants turn captive tech centres into billion-dollar deals
-    * From pilot to fleet: Automa 2026 on scaling digital offshore
-    * Satya Nadella went from H-1B worker to Microsoft CEO. The Trump administration just shut that path for his employees
-
------------------------------------------------------------------
-
-  HDFCBANK — HDFC Bank Limited
-  Financial Services | Rs13.5T | P/E: 19.073223
-  Price: Rs872.6  |  52w range: Rs680.2 — Rs985.3
-
-  PERFORMANCE vs NIFTY:
-    1D:  -0.2%  vs Nifty -0.5%  -> RS: +0.3%
-    1W:  +0.7%  vs Nifty -0.6%
-    1M:  +6.9%  vs Nifty +2.6%  -> RS: +4.3% (OUTPERFORMING)
-    3M:  +27.0%  vs Nifty +9.1%  -> RS: +17.9% (OUTPERFORMING)
-    6M:  +20.1%
-
-  TREND HEALTH:
-    RSI: 65.7  |  Days above SMA50 (last 20): 20/20
-    Daily volatility (ATR%): 1.97%
-    ATR extension from SMA20: 0.92x  (HEALTHY)
-    Volatility trend: EXPANDING
-    Volume today: 0.17x 20-day avg
-    RS 55-day slope: POSITIVE
-
-  SUGGESTED STOP LOSS (1.5x ATR): Rs846.75 (-3.0%)
-
-  VERDICT: WATCH
-    [+] RS slope positive (institutional accumulation)
-
-  RECENT NEWS:
-    * Asian Equities Traded in the US as American Depositary Receipts Decline Sharply in Tuesday Trading
-    * Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading
-    * HDFC Bank (HDB) Just Flashed Golden Cross Signal: Do You Buy?
-    * HDFC Bank Limited (HDB) Faces Margin and Leadership Challenges: Can India’s Banking Giant Regain Investor Confidence?
-    * 9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who’s Right?
-
------------------------------------------------------------------
-
-  INFY — Infosys Limited
-  Technology | Rs4.6T | P/E: 15.027963
-  Price: Rs1128.6  |  52w range: Rs963.23 — Rs1616.97
-
-  PERFORMANCE vs NIFTY:
-    1D:  -3.0%  vs Nifty -0.5%  -> RS: -2.5% (UNDERPERFORMING)
-    1W:  -9.9%  vs Nifty -0.6%
-    1M:  -1.4%  vs Nifty +2.6%  -> RS: -4.0% (UNDERPERFORMING)
-    3M:  +11.5%  vs Nifty +9.1%  -> RS: +2.4% (OUTPERFORMING)
-    6M:  -0.7%
-
-  TREND HEALTH:
-    RSI: 44.0  |  Days above SMA50 (last 20): 20/20
-    Daily volatility (ATR%): 3.09%
-    ATR extension from SMA20: -1.08x  (HEALTHY)
+    RSI: 62.6  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
     Volatility trend: CONTRACTING (base forming)
-    Volume today: 0.35x 20-day avg
-    RS 55-day slope: POSITIVE
+    Volume today: 0.42x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
 
-  SUGGESTED STOP LOSS (1.5x ATR): Rs1076.34 (-4.6%)
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
 
-  VERDICT: WATCH
+  VERDICT: WATCH NOW
     [+] RS slope positive (institutional accumulation)
-    [+] Volatility contracting (base forming, potential breakout)
-    [~] Underperforming Nifty today — wait for RS to recover
-
-  RECENT NEWS:
-    * Indian IT Stocks Gaining Attention as AI Trade Crowding Starts to Crack
-    * Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading
-    * Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Tuesday Trading
-    * Infosys and TITAN Group Sign Long-Term AI and Digital Transformation Agreement
-    * Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading
-
------------------------------------------------------------------
-
-  RELIANCE — Reliance Industries Limited
-  Energy | N/A | P/E: 20.823994
-  Price: Rs1263.6  |  52w range: Rs1158.0 — Rs1584.97
-
-  PERFORMANCE vs NIFTY:
-    1D:  -0.6%  vs Nifty -0.5%  -> RS: -0.1%
-    1W:  -4.6%  vs Nifty -0.6%
-    1M:  -6.0%  vs Nifty +2.6%  -> RS: -8.6% (UNDERPERFORMING)
-    3M:  -1.2%  vs Nifty +9.1%  -> RS: -10.3% (UNDERPERFORMING)
-    6M:  +0.0%
-
-  TREND HEALTH:
-    RSI: 35.3  |  Days above SMA50 (last 20): 18/20
-    Daily volatility (ATR%): 2.15%
-    ATR extension from SMA20: -2.76x  (HEALTHY)
-    Volatility trend: CONTRACTING (base forming)
-    Volume today: 0.21x 20-day avg
-    RS 55-day slope: NEGATIVE
-
-  SUGGESTED STOP LOSS (1.5x ATR): Rs1222.82 (-3.2%)
-
-  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
     [+] Volatility contracting (base forming, potential breakout)
 
-  RECENT NEWS:
-    * Reliance Industries Stock And 2 Oil Producers Facing China Demand Peak
-    * Reliance to pay India $1.8bn in KG-D6 gas dispute
-    * Reliance settles KG-D6 gas migration dispute for $1.8bn
-    * Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute
-    * Accenture and India’s Jio to set up $480m enterprise autonomy venture
 
 -----------------------------------------------------------------
 
   LT — Larsen & Toubro Limited
-  Industrials | Rs6.0T | P/E: 33.541054
-  Price: Rs4354.3  |  52w range: Rs3310.07 — Rs4375.36
+  Industrials | Rs5.9T | P/E: 33.045753
+  Price: Rsnan  |  52w range: Rs3310.07 — Rs4375.36
 
   PERFORMANCE vs NIFTY:
-    1D:  +2.2%  vs Nifty -0.5%  -> RS: +2.7% (OUTPERFORMING)
-    1W:  +5.2%  vs Nifty -0.6%
-    1M:  +5.2%  vs Nifty +2.6%  -> RS: +2.6% (OUTPERFORMING)
-    3M:  +11.0%  vs Nifty +9.1%  -> RS: +1.9% (OUTPERFORMING)
-    6M:  +12.3%
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.1%
+    1M:  nan%  vs Nifty +3.0%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.6%  -> RS: nan%
+    6M:  nan%
 
   TREND HEALTH:
-    RSI: 70.9  |  Days above SMA50 (last 20): 20/20
-    Daily volatility (ATR%): 1.7%
-    ATR extension from SMA20: 2.58x  (STRETCHED)
+    RSI: 65.5  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
     Volatility trend: CONTRACTING (base forming)
-    Volume today: 1.21x 20-day avg
+    Volume today: 2.22x 20-day avg
     RS 55-day slope: NEGATIVE | RS ACCELERATING
 
-  SUGGESTED STOP LOSS (1.5x ATR): Rs4243.56 (-2.5%)
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
 
-  VERDICT: AVOID
+  VERDICT: WATCH NOW
     [+] RS accelerating (momentum building)
     [+] Volatility contracting (base forming, potential breakout)
-    [+] Within 0.5% of 52w high (breakout zone)
-    [~] Extended 2.58x from SMA20 — wait for pullback
-    [-] Severely extended (2.58x ATR from SMA20)
+    [+] Heavy volume today (2.22x avg) = conviction
 
   RECENT NEWS:
     * India raises policy rate by a surprise 50 bps as inflation risks grow
@@ -186,6 +88,439 @@ LT             Rs  4354.3   +2.2%   +5.2%    +2.6%   70.9  2.6x   AVOID
     * Larsen & Toubro Ltd (LTOUF) (Q2 2027) Earnings Call Highlights: Record INR1. ...
     * L&T wins contracts for Bangladesh’s first underground metro
     * India Infrastructure Stocks Riding The Supply Chain Shift
+
+-----------------------------------------------------------------
+
+  EICHERMOT — Eicher Motors Limited
+  Consumer Cyclical | Rs2.3T | P/E: 38.767532
+  Price: Rsnan  |  52w range: Rs6517.75 — Rs8460.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.1%
+    1M:  nan%  vs Nifty +3.0%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.6%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 71.1  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.59x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Eicher Motors Ltd (BOM:505200) Q1 2027 Earnings Call Highlights: Record Revenue and Strategic ...
+    * This Motorcycle Company Just Sold More Bikes Than Harley And Indian Combined. In Just Three Months
+    * Eicher Motors Ltd (BOM:505200) Q4 2026 Earnings Call Highlights: Record Sales and Strategic ...
+    * Eicher Motors Ltd (BOM:505200) Q3 2026 Earnings Call Highlights: Robust Revenue Growth and ...
+
+-----------------------------------------------------------------
+
+  TATACONSUM — Tata Consumer Products Limited
+  Consumer Defensive | Rs1.1T | P/E: 67.14619
+  Price: Rsnan  |  52w range: Rs936.5 — Rs1260.34
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.1%
+    1M:  nan%  vs Nifty +3.0%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.6%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 57.4  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.45x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+
+  RECENT NEWS:
+    * Tata Consumer Products Stock And The Canada India Tariff Shift
+    * 3 Indian Consumer Staples Stocks With Pricing Power as Food Inflation Stays High
+    * Indian Consumer Staples Stocks With Pricing Power As Inflation Heats Up
+    * Starbucks Plans Global Capability Centre in India, Reuters Reports
+    * Tata Consumer Products Ltd (BOM:500800) Q1 2027 Earnings Call Highlights: Strong Revenue Growth ...
+
+-----------------------------------------------------------------
+
+  APOLLOHOSP — Apollo Hospitals Enterprise Limited
+  Healthcare | Rs1.4T | P/E: 61.167595
+  Price: Rsnan  |  52w range: Rs6776.6 — Rs9576.5
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.1%
+    1M:  nan%  vs Nifty +3.0%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.6%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 70.9  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.77x 20-day avg
+    RS 55-day slope: NEGATIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Nvidia Stock Rises on Dip-Buying: 3 Reasons to Be Optimistic
+    * Quantinuum’s Revenue Triples. What It Really Wants Is Quantum for the Masses.
+    * Apollo Hospitals Enterprise Ltd (BOM:508869) (Q1 2027) Earnings Call Highlights: Revenue Surges ...
+    * Personalised gummies firm Rem3dy Health raises funds for global push
+    * Hijos de Rivera invests in gummies firm Rem3dy Health
+
+-----------------------------------------------------------------
+
+  BHEL — Bharat Heavy Electricals Limited
+  Industrials | Rs1.6T | P/E: 54.056828
+  Price: Rsnan  |  52w range: Rs241.72 — Rs464.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.1%
+    1M:  nan%  vs Nifty +3.0%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.6%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 52.8  |  Days above SMA50 (last 20): 15/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 1.74x 20-day avg
+    RS 55-day slope: NEGATIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Azad Engineering Ltd (NSE:AZAD) (Q2 2027) Earnings Call Highlights: Record Revenue of Rs 187. ...
+    * thyssenkrupp nucera AG & Co (THYKF) (Q3 2026) Earnings Call Highlights: Strategic Pivot to ...
+    * GE Power India Ltd (BOM:532309) Q3 2026 Earnings Call Highlights: Strong Profit Growth Amid ...
+    * Synergy Green Industries Ltd (BOM:541929) Q3 2026 Earnings Call Highlights: Expansion Plans and ...
+    * Adani secures Japanese funding for India’s green energy corridor
+
+-----------------------------------------------------------------
+
+  SUNPHARMA — Sun Pharmaceutical Industries Limited
+  Healthcare | Rs5.0T | P/E: 45.608315
+  Price: Rsnan  |  52w range: Rs1574.92 — Rs2042.6
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.1%
+    1M:  nan%  vs Nifty +3.0%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.6%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 70.6  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 2.0x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
+
+  RECENT NEWS:
+    * 3 Indian Pharma Stocks Investors Are Watching After The India US Trade Deal
+    * Perimeter Group Soars 13% on S&P SmallCap 600 Inclusion
+    * FDA Decision Watch: What Investors Need To Know About Four Upcoming Drug Rulings
+    * Trump Expands Drug Pricing Deals With 9 Pharma Companies, Bringing Total to 26 — RFK Jr. Details 'Very, Very Emotional' Conversations With President
+    * Mid-cap biotechs join Trump’s latest round of drug pricing deals
+
+-----------------------------------------------------------------
+
+  KOTAKBANK — Kotak Mahindra Bank Limited
+  Financial Services | Rs5.1T | P/E: 23.957369
+  Price: Rsnan  |  52w range: Rs352.79 — Rs529.95
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.1%
+    1M:  nan%  vs Nifty +3.0%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.6%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 58.7  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.93x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+
+  RECENT NEWS:
+    * Kotak Mahindra Bank restores digital services after cloud security alert
+    * European Stock Indexes Rise as Tech Rally Extends
+    * CORPWATCH: India clears SBI Mutual Fund for near-10% South Indian Bank stake
+    * Is Deutsche Bank (XTRA:DBK) Reasonable Or Stretched After A 239% Run?
+    * CCI approves Kotak’s purchase of Deutsche Bank’s India retail operations
+
+-----------------------------------------------------------------
+
+  NYKAA — FSN E-Commerce Ventures Limited
+  Consumer Cyclical | Rs1.1T | P/E: 335.8036
+  Price: Rsnan  |  52w range: Rs234.7 — Rs381.4
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.1%
+    1M:  nan%  vs Nifty +3.0%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.6%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 59.2  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.59x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * 3 Indian Founder Led Stocks To Own In December 2026
+    * 3 Indian Founder Led Stocks With Revenue Growth Up To 30%
+    * FSN E-Commerce Ventures Ltd (BOM:543384) (Q2 2027) Earnings Call Highlights: PAT Surges 207% as ...
+    * FSN E-Commerce Ventures Ltd (BOM:543384) (Q1 2027) Earnings Call Highlights: GMV Surges 34% and ...
+    * FSN E-Commerce Ventures Ltd (BOM:543384) Full Year 2026 Earnings Call Highlights: Record ...
+
+-----------------------------------------------------------------
+
+  HINDUNILVR — Hindustan Unilever Limited
+  Consumer Defensive | Rs5.1T | P/E: 48.29041
+  Price: Rsnan  |  52w range: Rs1797.65 — Rs2415.2
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.1%
+    1M:  nan%  vs Nifty +3.0%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.6%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 61.2  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.43x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+
+  RECENT NEWS:
+    * Tata Consumer Products Stock And The Canada India Tariff Shift
+    * 3 Indian Consumer Staples Stocks With Pricing Power When Inflation Stays High
+    * Hindustan Unilever Q2 profit rises 6% on strong demand offsets rising costs
+    * India regulator accuses Nestlé, Unilever of misleading health claims
+    * India regulator accuses Nestlé, Unilever of misleading health claims
+
+-----------------------------------------------------------------
+
+  GRASIM — Grasim Industries Limited
+  Basic Materials | Rs2.1T | P/E: 43.42007
+  Price: Rsnan  |  52w range: Rs2523.24 — Rs3380.5
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.1%
+    1M:  nan%  vs Nifty +3.0%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.6%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 53.6  |  Days above SMA50 (last 20): 16/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.69x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
+
+  RECENT NEWS:
+    * BlackRock fund invests $163mn in India's Aditya Birla Renewables
+    * Aditya Birla Renewables secures $1.6bn MUFG loan for Sprng Energy deal
+    * Grasim Industries Ltd (BOM:500300) (Q1 2027) Earnings Call Highlights: Record Revenue and ...
+    * India's Grasim Industries swings to first-quarter profit as core business improves
+    * Shell agrees $1.8bn sale of Sprng Energy to Aditya Birla Renewables
+
+-----------------------------------------------------------------
+
+  M&M — Mahindra & Mahindra Limited
+  Consumer Cyclical | Rs4.2T | P/E: 20.209673
+  Price: Rsnan  |  52w range: Rs2751.2 — Rs3762.88
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.1%
+    1M:  nan%  vs Nifty +3.0%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.6%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 64.6  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.6x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+
+  RECENT NEWS:
+    * Mars, Danone partner on regenerative dairy for ice cream and yogurt
+    * Mars Finds Surprising Value in Personalized M&M’s
+    * How Mars Is Innovating With and For Consumers | WSJLI
+    * Mars Bought Pringles And Cheez-It in a $36B Deal. Now Plans To Open 4 Pet Hospitals As Part Of $1.4B U.S. Expansion
+    * Mahindra & Mahindra Ltd (MAHMF) (Q2 2027) Earnings Call Highlights: Revenue and Profit Jump ...
+
+-----------------------------------------------------------------
+
+  AXISBANK — Axis Bank Limited
+  Financial Services | Rs4.5T | P/E: 15.026609
+  Price: Rsnan  |  52w range: Rs1160.41 — Rs1467.5
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.1%
+    1M:  nan%  vs Nifty +3.0%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.6%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 65.6  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.69x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+
+  RECENT NEWS:
+    * Walmart-owned Flipkart names Rohit Bhagat as CEO
+    * Jindal Power secures $470m funding for Botswana power project
+    * Here's Where Investors Turned To As They Fled AI Stocks
+    * Indian bank stocks rise as RBI rate-hike bets build, Nifty Private Bank up 1%
+    * Apple Pay launches in India with Axis Bank partnership
+
+-----------------------------------------------------------------
+
+  DIVISLAB — Divi's Laboratories Limited
+  Healthcare | Rs3.3T | P/E: 99.43975
+  Price: Rsnan  |  52w range: Rs5797.09 — Rs12920.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.1%
+    1M:  nan%  vs Nifty +3.0%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.6%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 77.0  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.86x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+
+  RECENT NEWS:
+    * What Divi's Laboratories Holders Bought Into Before A 103% Run
+    * Divi's Laboratories Is Up 82%, But The Story Isn't Finished
+    * Divi's Laboratories Ltd (BOM:532488) (Q2 2027) Earnings Call Highlights: Profit Surges 64% as ...
+    * Missed Divi's Laboratories' Rally? Here's What Holders Saw
+    * 3 Indian Export Stocks Retail Investors Are Watching For Dollar Earnings
+
+-----------------------------------------------------------------
+
+  NESTLEIND — Nestlé India Limited
+  Consumer Defensive | Rs2.5T | P/E: 62.174942
+  Price: Rsnan  |  52w range: Rs1161.22 — Rs1540.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty -0.1%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.1%
+    1M:  nan%  vs Nifty +3.0%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.6%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 48.8  |  Days above SMA50 (last 20): 17/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 1.45x 20-day avg
+    RS 55-day slope: NEGATIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Nestle, Unilever face regulatory action in India over misleading health claims
+    * India's Tata Consumer warns of more price hikes if costs stay volatile
+    * Nestle India jumps after strong demand lifts first-quarter profit
+    * India's FMCG sector faces margin squeeze as costs spike amid strong demand, price hikes
 
 -----------------------------------------------------------------
 
