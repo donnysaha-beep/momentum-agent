@@ -1,0 +1,295 @@
+=================================================================
+  BEAR SCANNER — Wednesday, December 16 2026 03:34 PM IST
+  Short-side signals for NSE India
+=================================================================
+
+NIFTY AT 10:00am: BEARISH
+  Price: 25651.25  |  Gap: -0.6%  |  VWAP: nan
+  ORB: 25791.15 — 25880.4
+  *** Nifty broke ORB low — bearish breadth confirmed ***
+
+REGIME: NEUTRAL  |  SHORT SIZE: REDUCED SHORT SIZE (Rs 25,000/trade)
+
+SUMMARY: 4 SHORT NOW | 5 WATCH SHORT | 0 WAIT | 6 SKIP
+
+=================================================================
+  *** SHORT NOW ***
+=================================================================
+  SHORT NOW  [70% probability]
+  M&M
+  ─────────────────────────────────────────────
+  Current Price  : Rs 3478.2
+  Gap from prev  : -0.2%  (prev Rs 3534.0 | opened Rs 3528.5)
+  Opening Range  : Rs 3501.6 — Rs 3542.0  (1.14% wide)
+  VWAP           : Rs 3494.03  (BELOW, sloping DOWN)
+  Volume         : WEAK
+  RSI (daily)    : 61.8
+  ATR (daily)    : Rs 87.6
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 3501.55  (break BELOW ORB low)
+    Target 1 (50%) : Rs 3370.15  (-3.8%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 3282.55  (-6.2%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 3542.05  (+1.2%)  [above ORB high]
+    Risk/Reward    : 1:3.23 (T1)  |  1:5.39 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 7 shares
+    Capital needed : Rs 24,511  (margin)
+    Max loss       : Rs 284  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Broke ORB low with VWAP rejection
+    [~] Volume weak — keep position size at minimum
+
+  SHORT NOW  [70% probability]
+  AXISBANK
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1439.9
+  Gap from prev  : -0.9%  (prev Rs 1469.7 | opened Rs 1456.0)
+  Opening Range  : Rs 1445.6 — Rs 1459.6  (0.96% wide)
+  VWAP           : Rs 1446.26  (BELOW, sloping DOWN)
+  Volume         : WEAK
+  RSI (daily)    : 60.7
+  ATR (daily)    : Rs 33.44
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 1445.55  (break BELOW ORB low)
+    Target 1 (50%) : Rs 1395.39  (-3.5%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 1361.95  (-5.8%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1459.65  (+1.0%)  [above ORB high]
+    Risk/Reward    : 1:3.54 (T1)  |  1:5.9 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 17 shares
+    Capital needed : Rs 24,574  (margin)
+    Max loss       : Rs 240  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Broke ORB low with VWAP rejection
+    [~] Volume weak — keep position size at minimum
+
+  SHORT NOW  [70% probability]
+  DIVISLAB
+  ─────────────────────────────────────────────
+  Current Price  : Rs 12579.0
+  Gap from prev  : -0.2%  (prev Rs 12900.0 | opened Rs 12872.0)
+  Opening Range  : Rs 12872.0 — Rs 13016.0  (1.11% wide)
+  VWAP           : Rs 12750.57  (BELOW, sloping DOWN)
+  Volume         : WEAK
+  RSI (daily)    : 65.9
+  ATR (daily)    : Rs 336.25
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 12871.95  (break BELOW ORB low)
+    Target 1 (50%) : Rs 12367.58  (-3.9%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 12031.33  (-6.5%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 13016.05  (+1.1%)  [above ORB high]
+    Risk/Reward    : 1:3.5 (T1)  |  1:5.83 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 1 shares
+    Capital needed : Rs 12,872  (margin)
+    Max loss       : Rs 144  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Broke ORB low with VWAP rejection
+    [~] Volume weak — keep position size at minimum
+
+  SHORT NOW  [60% probability]
+  NYKAA
+  ─────────────────────────────────────────────
+  Current Price  : Rs 374.4
+  Gap from prev  : +0.4%  (prev Rs 376.5 | opened Rs 377.95)
+  Opening Range  : Rs 375.1 — Rs 378.2  (0.82% wide)
+  VWAP           : Rs 375.35  (BELOW, sloping DOWN)
+  Volume         : WEAK
+  RSI (daily)    : 58.5
+  ATR (daily)    : Rs 9.9
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 375.05  (break BELOW ORB low)
+    Target 1 (50%) : Rs 360.2  (-4.0%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 350.3  (-6.6%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 378.25  (+0.8%)  [above ORB high]
+    Risk/Reward    : 1:4.66 (T1)  |  1:7.76 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 66 shares
+    Capital needed : Rs 24,753  (margin)
+    Max loss       : Rs 211  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Broke ORB low with VWAP rejection
+    [~] Volume weak — keep position size at minimum
+
+=================================================================
+  WATCH SHORT — Set Price Alert at Entry Trigger
+=================================================================
+  WATCH SHORT — near breakdown  [70% probability]
+  APOLLOHOSP
+  ─────────────────────────────────────────────
+  Current Price  : Rs 9545.0
+  Gap from prev  : -0.2%  (prev Rs 9549.0 | opened Rs 9528.5)
+  Opening Range  : Rs 9528.5 — Rs 9601.5  (0.76% wide)
+  VWAP           : Rs 9571.15  (BELOW, sloping DOWN)
+  Volume         : WEAK
+  RSI (daily)    : 72.3
+  ATR (daily)    : Rs 177.92
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 9528.45  (break BELOW ORB low)
+    Target 1 (50%) : Rs 9261.57  (-2.8%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 9083.65  (-4.7%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 9601.55  (+0.8%)  [above ORB high]
+    Risk/Reward    : 1:3.64 (T1)  |  1:6.06 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 2 shares
+    Capital needed : Rs 19,057  (margin)
+    Max loss       : Rs 146  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Below VWAP — distribution confirmed
+    [~] Within 0.5% of ORB low (Rs 9528.5) — set alert
+
+  WATCH SHORT — near breakdown  [70% probability]
+  HINDUNILVR
+  ─────────────────────────────────────────────
+  Current Price  : Rs 2175.0
+  Gap from prev  : -0.1%  (prev Rs 2174.3 | opened Rs 2172.0)
+  Opening Range  : Rs 2166.5 — Rs 2187.2  (0.95% wide)
+  VWAP           : Rs 2180.66  (BELOW, sloping DOWN)
+  Volume         : EXPANDING
+  RSI (daily)    : 59.7
+  ATR (daily)    : Rs 45.85
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 2166.45  (break BELOW ORB low)
+    Target 1 (50%) : Rs 2097.67  (-3.2%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 2051.82  (-5.3%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 2187.25  (+1.0%)  [above ORB high]
+    Risk/Reward    : 1:3.3 (T1)  |  1:5.51 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 11 shares
+    Capital needed : Rs 23,831  (margin)
+    Max loss       : Rs 229  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Below VWAP — distribution confirmed
+    [~] Within 0.5% of ORB low (Rs 2166.5) — set alert
+
+  WATCH SHORT — near breakdown  [60% probability]
+  EICHERMOT
+  ─────────────────────────────────────────────
+  Current Price  : Rs 8415.0
+  Gap from prev  : -0.4%  (prev Rs 8506.0 | opened Rs 8471.0)
+  Opening Range  : Rs 8385.5 — Rs 8508.5  (1.45% wide)
+  VWAP           : Rs 8421.37  (BELOW, sloping DOWN)
+  Volume         : WEAK
+  RSI (daily)    : 70.8
+  ATR (daily)    : Rs 191.33
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 8385.45  (break BELOW ORB low)
+    Target 1 (50%) : Rs 8098.46  (-3.4%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 7907.13  (-5.7%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 8508.55  (+1.5%)  [above ORB high]
+    Risk/Reward    : 1:2.33 (T1)  |  1:3.88 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 2 shares
+    Capital needed : Rs 16,771  (margin)
+    Max loss       : Rs 246  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Below VWAP — distribution confirmed
+    [~] Within 0.5% of ORB low (Rs 8385.5) — set alert
+
+  WATCH SHORT — near breakdown  [50% probability]
+  LT
+  ─────────────────────────────────────────────
+  Current Price  : Rs 4279.9
+  Gap from prev  : -0.1%  (prev Rs 4267.0 | opened Rs 4265.0)
+  Opening Range  : Rs 4265.0 — Rs 4349.8  (1.95% wide)
+  VWAP           : Rs 4320.55  (BELOW, sloping DOWN)
+  Volume         : WEAK
+  RSI (daily)    : 67.5
+  ATR (daily)    : Rs 73.72
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 4264.95  (break BELOW ORB low)
+    Target 1 (50%) : Rs 4154.37  (-2.6%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 4080.65  (-4.3%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 4349.85  (+2.0%)  [above ORB high]
+    Risk/Reward    : 1:1.3 (T1)  |  1:2.17 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 5 shares
+    Capital needed : Rs 21,325  (margin)
+    Max loss       : Rs 424  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Below VWAP — distribution confirmed
+    [~] Within 0.5% of ORB low (Rs 4265.0) — set alert
+
+  WATCH SHORT — near breakdown  [50% probability]
+  KOTAKBANK
+  ─────────────────────────────────────────────
+  Current Price  : Rs 517.5
+  Gap from prev  : +0.6%  (prev Rs 514.8 | opened Rs 517.7)
+  Opening Range  : Rs 515.8 — Rs 519.35  (0.68% wide)
+  VWAP           : Rs 517.73  (BELOW, sloping DOWN)
+  Volume         : WEAK
+  RSI (daily)    : 58.0
+  ATR (daily)    : Rs 11.64
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 515.75  (break BELOW ORB low)
+    Target 1 (50%) : Rs 498.29  (-3.4%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 486.65  (-5.6%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 519.4  (+0.7%)  [above ORB high]
+    Risk/Reward    : 1:4.77 (T1)  |  1:7.94 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 48 shares
+    Capital needed : Rs 24,756  (margin)
+    Max loss       : Rs 175  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Below VWAP — distribution confirmed
+    [~] Within 0.5% of ORB low (Rs 515.7999877929688) — set alert
+
+=================================================================
+  SKIP — No Valid Short Setup
+=================================================================
+  GRASIM  [60%]  |  Rs 3145.6
+    [-] Above VWAP — no institutional selling confirmed
+  MARICO  [50%]  |  Rs 952.5
+    [-] Stock holding above ORB low — no breakdown yet
+  TATACONSUM  [50%]  |  Rs 1151.0
+    [-] Stock holding above ORB low — no breakdown yet
+  SUNPHARMA  [50%]  |  Rs 2078.7
+    [-] Stock holding above ORB low — no breakdown yet
+    [-] Above VWAP — no institutional selling confirmed
+  NESTLEIND  [50%]  |  Rs 1313.7
+    [-] Stock holding above ORB low — no breakdown yet
+    [-] Above VWAP — no institutional selling confirmed
+  BHEL  [40%]  |  Rs 448.05
+    [-] Stock holding above ORB low — no breakdown yet
+    [-] Above VWAP — no institutional selling confirmed
+
+=================================================================
+  SHORT TRADE MANAGEMENT RULES:
+  1. Short only on SHORT NOW — price must cross BELOW entry trigger
+  2. Confirm with volume expansion on breakdown candle
+  3. Cover 50% at Target 1 — move stop to entry (risk-free)
+  4. Trail stop above each new lower high for Target 2
+  5. Cover 100% if any 5-min candle CLOSES ABOVE VWAP
+  6. Cover 100% if Nifty breaks ABOVE its opening range HIGH
+  7. No new short entries after 1:30pm IST
+  8. Max 3 short trades per day
+  9. Never short a stock with RSI below 25 — bounce risk
+ 10. Need F&O/MIS margin — activate intraday short on Groww
+=================================================================
