@@ -9234,5 +9234,130 @@
       "missed_trades": 0,
       "false_negatives": 0
     }
+  },
+  {
+    "date": "2026-12-17",
+    "trades": [
+      {
+        "ticker": "ICICIBANK",
+        "entry": 1643.95,
+        "target1": 1696.06,
+        "target2": 1730.8,
+        "stop": 1630.85,
+        "verdict": "TRADE NOW",
+        "eod_open": 1634.0999755859375,
+        "eod_high": 1661.5999755859375,
+        "eod_low": 1630.0999755859375,
+        "eod_close": 1660.0,
+        "outcome": "GOOD_LOSS",
+        "outcome_detail": "Hit stop loss (Rs 1630.85) \u2014 -0.8% (clean stop, system worked)"
+      },
+      {
+        "ticker": "NYKAA",
+        "entry": 377.0,
+        "target1": 392.21,
+        "target2": 402.36,
+        "stop": 371.75,
+        "verdict": "TRADE NOW",
+        "eod_open": 376.95001220703125,
+        "eod_high": 382.5,
+        "eod_low": 370.29998779296875,
+        "eod_close": 381.5,
+        "outcome": "GOOD_LOSS",
+        "outcome_detail": "Hit stop loss (Rs 371.75) \u2014 -1.39% (clean stop, system worked)"
+      },
+      {
+        "ticker": "LT",
+        "entry": 4288.35,
+        "target1": 4398.24,
+        "target2": 4471.5,
+        "stop": 4242.95,
+        "verdict": "WATCH",
+        "eod_open": 4288.2998046875,
+        "eod_high": 4295.0,
+        "eod_low": 4237.39990234375,
+        "eod_close": 4290.0,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "DIVISLAB",
+        "entry": 12654.05,
+        "target1": 13156.69,
+        "target2": 13491.78,
+        "stop": 12532.95,
+        "verdict": "WATCH",
+        "eod_open": 12615.0,
+        "eod_high": 12785.0,
+        "eod_low": 12526.0,
+        "eod_close": 12742.0,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "KOTAKBANK",
+        "entry": 520.05,
+        "target1": 537.17,
+        "target2": 548.58,
+        "stop": 517.05,
+        "verdict": "WATCH",
+        "eod_open": 517.9500122070312,
+        "eod_high": 522.5,
+        "eod_low": 514.7999877929688,
+        "eod_close": 519.7000122070312,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "RBLBANK",
+        "entry": 409.65,
+        "target1": 428.05,
+        "target2": 440.32,
+        "stop": 404.2,
+        "verdict": "WATCH",
+        "eod_open": 406.45001220703125,
+        "eod_high": 417.25,
+        "eod_low": 404.25,
+        "eod_close": 415.25,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "BHEL",
+        "entry": 454.4,
+        "target1": 473.75,
+        "target2": 486.66,
+        "stop": 447.95,
+        "verdict": "WATCH",
+        "eod_open": 449.75,
+        "eod_high": 457.3999938964844,
+        "eod_low": 448.0,
+        "eod_close": 455.3500061035156,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "M&M",
+        "entry": 3497.15,
+        "target1": 3630.99,
+        "target2": 3720.22,
+        "stop": 3445.55,
+        "verdict": "TRADE NOW",
+        "eod_open": 3465.699951171875,
+        "eod_high": 3497.10009765625,
+        "eod_low": 3405.0,
+        "eod_close": 3481.0,
+        "outcome": "VALID_SKIP",
+        "outcome_detail": "Entry never triggered \u2014 stock went down, skip was correct"
+      }
+    ],
+    "summary": {
+      "good_wins": 0,
+      "good_losses": 2,
+      "false_positives": 0,
+      "valid_skips": 1,
+      "missed_trades": 5,
+      "false_negatives": 0
+    }
   }
 ]
