@@ -261,11 +261,11 @@ CIPLA          Rs  1589.5   +4.5%  +12.2%   +10.2%   78.4  3.4x   AVOID
     [+] Volatility contracting (base forming, potential breakout)
 
   RECENT NEWS:
+    * Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Friday Trading
     * Asian Equities Traded in the US as American Depositary Receipts Decline Sharply in Tuesday Trading
     * Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading
     * HDFC Bank (HDB) Just Flashed Golden Cross Signal: Do You Buy?
     * HDFC Bank Limited (HDB) Faces Margin and Leadership Challenges: Can India’s Banking Giant Regain Investor Confidence?
-    * 9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who’s Right?
 
 -----------------------------------------------------------------
 
@@ -438,7 +438,7 @@ CIPLA          Rs  1589.5   +4.5%  +12.2%   +10.2%   78.4  3.4x   AVOID
 -----------------------------------------------------------------
 
   SBIN — State Bank of India
-  Financial Services | Rs10.3T | P/E: 11.419183
+  Financial Services | Rs10.3T | P/E: 11.350413
   Price: Rs1112.0  |  52w range: Rs939.4 — Rs1206.06
 
   PERFORMANCE vs NIFTY:
@@ -463,11 +463,11 @@ CIPLA          Rs  1589.5   +4.5%  +12.2%   +10.2%   78.4  3.4x   AVOID
     [+] Volatility contracting (base forming, potential breakout)
 
   RECENT NEWS:
+    * India plans to widen foreign investment access to public sector banks – report
     * South Korea’s K Bank Taps Japan’s SBI for Yen Stablecoin Transfer Tests
     * What SBI Card Holders Got Wrong Before The Slide
     * Ripple Partner SBI Is Down $111 Million on an XRP Stock. What Went Wrong?
     * 3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates
-    * India’s Central Bank Rolls Back Special Dollar Support for Oil Refiners
 
 -----------------------------------------------------------------
 
