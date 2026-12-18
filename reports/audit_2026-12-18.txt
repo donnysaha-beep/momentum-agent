@@ -1,0 +1,109 @@
+=================================================================
+  PERFORMANCE AUDIT — Friday, December 18 2026
+  Layer 3 | 05:58 PM IST
+=================================================================
+
+TODAY'S SUMMARY:
+  Good Wins       : 2
+  Good Losses     : 3
+  False Positives : 6
+  Valid Skips     : 0
+  Missed Trades   : 3
+
+TRADE-BY-TRADE BREAKDOWN:
+-----------------------------------------------------------------
+  [FP]         APOLLOHOSP   | Verdict: TRADE NOW
+               Entry: Rs 9616.55 | Stop: Rs 9526.95 | T1: Rs 9887.41
+               EOD: O:9616.5 H:9719.5 L:9527.0 C:9719.5
+               Triggered but no target/stop hit — closed at Rs 9719.5 (+1.1%)
+
+  [WIN]        SUNPHARMA    | Verdict: TRADE NOW
+               Entry: Rs 2086.25 | Stop: Rs 2070.15 | T1: Rs 2161.3
+               EOD: O:2077.699951171875 H:2175.89990234375 L:2070.199951171875 C:2160.5
+               Hit Target 1 (Rs 2161.3) — +3.6%
+
+  [LOSS]       KOTAKBANK    | Verdict: TRADE NOW
+               Entry: Rs 520.05 | Stop: Rs 517.4 | T1: Rs 537.16
+               EOD: O:520.0 H:527.0 L:517.25 C:523.9500122070312
+               Hit stop loss (Rs 517.4) — -0.51% (clean stop, system worked)
+
+  [FP]         HAL          | Verdict: TRADE NOW
+               Entry: Rs 5413.05 | Stop: Rs 5353.95 | T1: Rs 5617.6
+               EOD: O:5413.0 H:5549.5 L:5354.0 C:5542.0
+               Triggered but no target/stop hit — closed at Rs 5542.0 (+2.4%)
+
+  [FP]         TATACONSUM   | Verdict: TRADE NOW
+               Entry: Rs 1150.75 | Stop: Rs 1139.75 | T1: Rs 1188.44
+               EOD: O:1148.199951171875 H:1169.5999755859375 L:1139.800048828125 C:1169.199951171875
+               Triggered but no target/stop hit — closed at Rs 1169.199951171875 (+1.6%)
+
+  [FP]         BAJFINANCE   | Verdict: TRADE NOW
+               Entry: Rs 1085.55 | Stop: Rs 1069.25 | T1: Rs 1129.38
+               EOD: O:1069.300048828125 H:1087.0999755859375 L:1069.300048828125 C:1087.0
+               Triggered but no target/stop hit — closed at Rs 1087.0 (+0.1%)
+
+  [WIN]        CIPLA        | Verdict: TRADE NOW
+               Entry: Rs 1526.85 | Stop: Rs 1517.35 | T1: Rs 1575.95
+               EOD: O:1519.699951171875 H:1593.800048828125 L:1517.4000244140625 C:1584.0
+               Hit Target 1 (Rs 1575.95) — +3.22%
+
+  [LOSS]       SBIN         | Verdict: TRADE NOW
+               Entry: Rs 1088.45 | Stop: Rs 1076.35 | T1: Rs 1127.58
+               EOD: O:1084.0999755859375 H:1108.699951171875 L:1075.9000244140625 C:1107.4000244140625
+               Hit stop loss (Rs 1076.35) — -1.11% (clean stop, system worked)
+
+  [LOSS]       RBLBANK      | Verdict: TRADE NOW
+               Entry: Rs 417.8 | Stop: Rs 413.2 | T1: Rs 435.86
+               EOD: O:417.75 H:424.45001220703125 L:413.0 C:423.5
+               Hit stop loss (Rs 413.2) — -1.1% (clean stop, system worked)
+
+  [FP]         HDFCBANK     | Verdict: TRADE NOW
+               Entry: Rs 876.05 | Stop: Rs 867.0 | T1: Rs 902.87
+               EOD: O:876.0 H:882.8499755859375 L:867.0499877929688 C:881.5
+               Triggered but no target/stop hit — closed at Rs 881.5 (+0.6%)
+
+  [MISSED]     MARICO       | Verdict: WATCH
+               Entry: Rs 957.4 | Stop: Rs 940.35 | T1: Rs 985.06
+               EOD: O:957.3499755859375 H:964.6500244140625 L:940.4000244140625 C:963.0499877929688
+               Entry triggered but no target set — monitor
+
+  [MISSED]     NYKAA        | Verdict: WATCH
+               Entry: Rs 383.05 | Stop: Rs 377.5 | T1: Rs 398.08
+               EOD: O:380.45001220703125 H:387.0 L:377.54998779296875 C:386.95001220703125
+               Entry triggered but no target set — monitor
+
+  [MISSED]     DIVISLAB     | Verdict: WATCH
+               Entry: Rs 12765.05 | Stop: Rs 12680.95 | T1: Rs 13256.68
+               EOD: O:12765.0 H:12807.0 L:12681.0 C:12775.0
+               Entry triggered but no target set — monitor
+
+  [FP]         TECHM        | Verdict: TRADE NOW
+               Entry: Rs 948.75 | Stop: Rs 932.95 | T1: Rs 989.55
+               EOD: O:944.4000244140625 H:954.0 L:933.0 C:952.5499877929688
+               Triggered but no target/stop hit — closed at Rs 952.5499877929688 (+0.4%)
+
+=================================================================
+  RUNNING PERFORMANCE (104 days tracked)
+=================================================================
+  Total Trades    : 208
+  Win Rate        : 6.2%
+  Good Wins       : 13
+  Good Losses     : 60
+  False Positives : 135
+  Valid Skips     : 27
+  Missed Trades   : 352
+
+SYSTEM CALIBRATION NOTES:
+  Win rate low. Review regime filter — may be trading in wrong conditions.
+  High false positives — add VWAP reclaim confirmation before entry.
+  Many missed trades — entry trigger may be set too high above ORB.
+
+=================================================================
+  OUTCOME KEY:
+  GOOD_WIN      = Signal triggered, hit Target 1 or better
+  GOOD_LOSS     = Signal triggered, stop hit cleanly — system worked
+  FALSE_POSITIVE= Triggered but reversed without hitting SL
+  VALID_SKIP    = Correctly avoided a bad setup
+  MISSED_TRADE  = Did not trigger but setup would have worked
+  FALSE_NEGATIVE= Incorrectly skipped a winning setup
+=================================================================
