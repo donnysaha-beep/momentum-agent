@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-21T15:54:03.944630",
+  "timestamp": "2026-12-21T16:59:55.593203",
   "date": "2026-12-21",
   "status": "DANGER",
   "action": "STOP_NEW_ENTRIES \u2014 tighten stops on open positions",
-  "nifty_price": 25553.4,
+  "nifty_price": 25553.7,
   "nifty_vs_vwap": "BELOW",
   "nifty_vs_orb_low": "BELOW",
   "vix_level": 13.6,
