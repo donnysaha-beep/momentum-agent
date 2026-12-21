@@ -1,0 +1,44 @@
+=================================================================
+  PERFORMANCE AUDIT — Monday, December 21 2026
+  Layer 3 | 09:27 PM IST
+=================================================================
+
+TODAY'S SUMMARY:
+  Good Wins       : 0
+  Good Losses     : 0
+  False Positives : 1
+  Valid Skips     : 0
+  Missed Trades   : 0
+
+TRADE-BY-TRADE BREAKDOWN:
+-----------------------------------------------------------------
+  [FP]         TITAN        | Verdict: TRADE NOW
+               Entry: Rs 4670.85 | Stop: Rs 4627.95 | T1: Rs 4851.38
+               EOD: O:4666.60009765625 H:4770.10009765625 L:4628.0 C:4753.0
+               Triggered but no target/stop hit — closed at Rs 4753.0 (+1.8%)
+
+=================================================================
+  RUNNING PERFORMANCE (105 days tracked)
+=================================================================
+  Total Trades    : 209
+  Win Rate        : 6.2%
+  Good Wins       : 13
+  Good Losses     : 60
+  False Positives : 136
+  Valid Skips     : 27
+  Missed Trades   : 352
+
+SYSTEM CALIBRATION NOTES:
+  Win rate low. Review regime filter — may be trading in wrong conditions.
+  High false positives — add VWAP reclaim confirmation before entry.
+  Many missed trades — entry trigger may be set too high above ORB.
+
+=================================================================
+  OUTCOME KEY:
+  GOOD_WIN      = Signal triggered, hit Target 1 or better
+  GOOD_LOSS     = Signal triggered, stop hit cleanly — system worked
+  FALSE_POSITIVE= Triggered but reversed without hitting SL
+  VALID_SKIP    = Correctly avoided a bad setup
+  MISSED_TRADE  = Did not trigger but setup would have worked
+  FALSE_NEGATIVE= Incorrectly skipped a winning setup
+=================================================================
