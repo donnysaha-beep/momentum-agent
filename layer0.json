@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "regime": "BULL",
   "confidence": 80,
   "trend_type": "TREND_DAY",
@@ -9,16 +9,14 @@
     "Banking",
     "Infra"
   ],
-  "avoid_sectors": [
-    "Energy"
-  ],
+  "avoid_sectors": [],
   "gift_bias": "BULLISH",
-  "gift_estimated_chg": 1.59,
+  "gift_estimated_chg": 0.73,
   "india_vix": 13.63,
-  "india_vix_chg": -3.74,
+  "india_vix_chg": 1.77,
   "fii_net_cr": 0.0,
   "dii_net_cr": 0.0,
-  "sp500_chg": 3.19,
-  "crude_chg": -1.1,
-  "gold_chg": -1.29
+  "sp500_chg": 1.46,
+  "crude_chg": -1.12,
+  "gold_chg": -0.44
 }
