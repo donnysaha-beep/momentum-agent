@@ -1,0 +1,187 @@
+=================================================================
+  MOMENTUM SCANNER v2 (NSE) — Monday, December 21 2026 09:19 AM
+=================================================================
+
+MARKET REGIME: BULL  [GO]
+  Nifty 50:  Rs25542.65  | Today: -0.7%  | 1W: -1.5%
+  EMA20: BELOW  | EMA50: ABOVE
+  India VIX: 13.66  (+2.0%)
+
+SECTOR PERFORMANCE (today avg):
+  Leading : Defence (+2.5%) | Consumer (+0.3%) | Electricals (-0.1%)
+  Lagging : Cement (-1.8%) | Pharma (-2.0%) | Finance (-3.4%)
+
+Found 58 momentum stocks → 37 pass regime filter.
+
+#    Ticker           Price    Day%    RSI    Vol   52wH%     RS   Ext  Score  Grade
+--------------------------------------------------------------------------------
+1    M&M          Rs  3470.9   +0.3%   58.3   0.4x   -7.8%   +1.0%  0.2x    9/10   A+
+2    EICHERMOT    Rs  8389.5   -0.3%   64.9   0.7x   -0.8%   +0.5%  0.9x    9/10   A+
+3    APOLLOHOSP   Rs  9570.0   -0.6%   68.1   1.0x   -0.6%   +0.1%  1.2x    8/10   A+
+4    TITAN        Rs  4750.1   +1.9%   52.5   0.8x   -8.1%   +2.6%  0.4x    7/10   A
+5    MARUTI       Rs 13560.0   -0.1%   56.1   0.4x  -20.8%   +0.6% -0.5x    7/10   A
+6    PIDILITIND   Rs  1600.2   -0.1%   53.2   0.4x   -6.0%   +0.6%  0.1x    7/10   A
+7    KOTAKBANK    Rs   518.7   -0.4%   59.3   0.8x   -2.1%   +0.3%  0.2x    7/10   A
+8    DIVISLAB     Rs 12580.0   -0.6%   63.3   0.3x   -2.6%   +0.1%  0.5x    7/10   A
+9    TECHM        Rs   949.0   -1.2%   56.3   0.4x   -1.5%   -0.5%  0.5x    7/10   A
+10   MARICO       Rs   950.6   -2.2%   57.7   0.4x   -2.2%   -1.5%  0.6x    7/10   A
+11   BEL          Rs   425.1   +1.4%   61.7   0.8x   -9.1%   +2.1%  1.0x    6/10   A
+12   NAUKRI       Rs  1243.8   +0.3%   52.0   0.3x   -9.5%   +1.0%  0.2x    6/10   A
+13   HDFCBANK     Rs   873.4   -0.3%   64.4   0.5x  -11.4%   +0.4%  0.5x    6/10   A
+14   BAJFINANCE   Rs  1083.8   -0.4%   51.9   0.5x   -6.5%   +0.3% -0.2x    6/10   A
+15   ITC          Rs   302.9   -0.7%   56.9   0.7x  -22.0%   +0.0% -0.1x    6/10   A
+16   NYKAA        Rs   381.3   -1.0%   60.2   0.8x   -1.0%   -0.2%  1.4x    6/10   A
+17   TATACONSUM   Rs  1144.9   -1.8%   55.2   0.3x   -9.2%   -1.1%  0.1x    6/10   A
+18   CROMPTON     Rs   225.4   +3.7%   63.3   2.5x  -24.4%   +4.5%  2.1x    5/10   B
+19   HAL          Rs  5764.0   +3.6%   75.9   3.1x   +0.0%   +4.4%  2.6x    5/10   B
+20   POLICYBZR    Rs  1255.3   +1.6%   63.2   0.9x  -34.5%   +2.3%  1.1x    5/10   B
+21   TRENT        Rs  3243.0   +1.5%   52.9   0.9x  -24.3%   +2.2% -0.3x    5/10   B
+22   SIEMENS      Rs  3790.0   +0.9%   60.2   0.7x   -7.9%   +1.6%  0.9x    5/10   B
+23   ASIANPAINT   Rs  2552.9   +0.6%   49.7   0.6x  -10.9%   +1.4% -0.5x    5/10   B
+24   ABB          Rs  7538.5   +0.4%   63.4   0.6x   -2.2%   +1.1%  1.1x    5/10   B
+25   HCLTECH      Rs  1447.7   +0.1%   49.6   0.4x  -13.1%   +0.8% -0.4x    5/10   B
+
+COLUMNS: Day% = today change | RSI | Vol = volume ratio vs 20d avg |
+         52wH% = distance from 52w high | RS = relative to Nifty today |
+         Ext = ATR extension (>2x = overstretched) | Grade: A+/A/B/C
+
+=================================================================
+  DETAIL — TOP 10
+=================================================================
+
+  M&M (Auto) — Rs3470.9 | Grade A+ | 9/10
+  52w: Rs2751.2 — Rs3762.88 | ATR: 2.25%/day | Ext: 0.24x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (5-10%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+1.0%)
+    [+] Not ATR-extended (0.2x ATR from SMA20)
+    [+] In leading sector (Auto)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  EICHERMOT (Auto) — Rs8389.5 | Grade A+ | 9/10
+  52w: Rs6517.75 — Rs8460.0 | ATR: 2.11%/day | Ext: 0.87x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.5%)
+    [+] Not ATR-extended (0.9x ATR from SMA20)
+    [+] In leading sector (Auto)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  APOLLOHOSP (Pharma) — Rs9570.0 | Grade A+ | 8/10
+  52w: Rs6776.6 — Rs9628.0 | ATR: 1.87%/day | Ext: 1.25x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.1%)
+    [+] Not ATR-extended (1.3x ATR from SMA20)
+    [-] In leading sector (Pharma)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  TITAN (Consumer) — Rs4750.1 | Grade A | 7/10
+  52w: Rs3840.5 — Rs5169.2 | ATR: 2.44%/day | Ext: 0.36x
+    [-] RSI < 55 (weak)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (5-10%)
+    [-] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+2.6%)
+    [+] Not ATR-extended (0.4x ATR from SMA20)
+    [+] In leading sector (Consumer)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  MARUTI (Auto) — Rs13560.0 | Grade A | 7/10
+  52w: Rs11170.0 — Rs17120.06 | ATR: 2.16%/day | Ext: -0.46x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [-] Far from 52w High (>10%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.6%)
+    [+] Not ATR-extended (-0.5x ATR from SMA20)
+    [+] In leading sector (Auto)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  PIDILITIND (Consumer) — Rs1600.2 | Grade A | 7/10
+  52w: Rs1264.49 — Rs1701.5 | ATR: 2.18%/day | Ext: 0.07x
+    [-] RSI < 55 (weak)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (5-10%)
+    [-] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.6%)
+    [+] Not ATR-extended (0.1x ATR from SMA20)
+    [+] In leading sector (Consumer)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  KOTAKBANK (Banking) — Rs518.7 | Grade A | 7/10
+  52w: Rs352.79 — Rs529.95 | ATR: 2.11%/day | Ext: 0.23x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.3%)
+    [+] Not ATR-extended (0.2x ATR from SMA20)
+    [-] In leading sector (Banking)
+    [-] RS Accelerating (last 10d > prior 10d)
+
+  DIVISLAB (Pharma) — Rs12580.0 | Grade A | 7/10
+  52w: Rs5797.09 — Rs12920.0 | ATR: 2.38%/day | Ext: 0.53x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.1%)
+    [+] Not ATR-extended (0.5x ATR from SMA20)
+    [-] In leading sector (Pharma)
+    [-] RS Accelerating (last 10d > prior 10d)
+
+  TECHM (IT) — Rs949.05 | Grade A | 7/10
+  52w: Rs643.66 — Rs963.05 | ATR: 2.85%/day | Ext: 0.53x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [-] Outperforming Nifty today (-0.5%)
+    [+] Not ATR-extended (0.5x ATR from SMA20)
+    [+] In leading sector (IT)
+    [-] RS Accelerating (last 10d > prior 10d)
+
+  MARICO (FMCG) — Rs950.6 | Grade A | 7/10
+  52w: Rs719.11 — Rs972.0 | ATR: 2.05%/day | Ext: 0.55x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [-] Outperforming Nifty today (-1.5%)
+    [+] Not ATR-extended (0.5x ATR from SMA20)
+    [-] In leading sector (FMCG)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+=================================================================
+  SCORING: 8-10=A+  6-7=A  5=B  <5=C
+  10 criteria (1pt each): RSI zone | MA stack | MACD |
+  Volume | 52w high | RS slope | RS today | Not extended |
+  Sector leader | RS accelerating
+=================================================================
