@@ -1,0 +1,69 @@
+=================================================================
+  PERFORMANCE AUDIT — Tuesday, December 22 2026
+  Layer 3 | 07:48 PM IST
+=================================================================
+
+TODAY'S SUMMARY:
+  Good Wins       : 0
+  Good Losses     : 0
+  False Positives : 0
+  Valid Skips     : 1
+  Missed Trades   : 5
+
+TRADE-BY-TRADE BREAKDOWN:
+-----------------------------------------------------------------
+  [MISSED]     IDFCFIRSTB   | Verdict: WATCH
+               Entry: Rs 80.63 | Stop: Rs 79.64 | T1: Rs 84.23
+               EOD: O:80.25 H:81.22000122070312 L:77.43000030517578 C:81.0
+               Entry triggered but no target set — monitor
+
+  [MISSED]     DIVISLAB     | Verdict: WATCH
+               Entry: Rs 12808.05 | Stop: Rs 12611.95 | T1: Rs 13275.78
+               EOD: O:12633.0 H:12953.0 L:12612.0 C:12891.0
+               Entry triggered but no target set — monitor
+
+  [MISSED]     AXISBANK     | Verdict: WATCH
+               Entry: Rs 1399.45 | Stop: Rs 1387.45 | T1: Rs 1445.28
+               EOD: O:1397.0999755859375 H:1400.0 L:1375.5999755859375 C:1399.0
+               Entry triggered but no target set — monitor
+
+  [MISSED]     APOLLOHOSP   | Verdict: WATCH
+               Entry: Rs 9640.05 | Stop: Rs 9567.95 | T1: Rs 9892.51
+               EOD: O:9610.0 H:9648.5 L:9552.5 C:9640.0
+               Entry triggered but no target set — monitor
+
+  [SKIP OK]    EICHERMOT    | Verdict: WATCH
+               Entry: Rs 8409.05 | Stop: Rs 8309.95 | T1: Rs 8679.24
+               EOD: O:8371.5 H:8409.0 L:8296.0 C:8382.0
+               Correctly watched — no valid entry formed
+
+  [MISSED]     BEL          | Verdict: TRADE NOW
+               Entry: Rs 426.95 | Stop: Rs 422.65 | T1: Rs 439.54
+               EOD: O:426.3999938964844 H:426.8999938964844 L:419.3500061035156 C:425.3999938964844
+               Entry never triggered — stock consolidated, no move
+
+=================================================================
+  RUNNING PERFORMANCE (106 days tracked)
+=================================================================
+  Total Trades    : 209
+  Win Rate        : 6.2%
+  Good Wins       : 13
+  Good Losses     : 60
+  False Positives : 136
+  Valid Skips     : 28
+  Missed Trades   : 357
+
+SYSTEM CALIBRATION NOTES:
+  Win rate low. Review regime filter — may be trading in wrong conditions.
+  High false positives — add VWAP reclaim confirmation before entry.
+  Many missed trades — entry trigger may be set too high above ORB.
+
+=================================================================
+  OUTCOME KEY:
+  GOOD_WIN      = Signal triggered, hit Target 1 or better
+  GOOD_LOSS     = Signal triggered, stop hit cleanly — system worked
+  FALSE_POSITIVE= Triggered but reversed without hitting SL
+  VALID_SKIP    = Correctly avoided a bad setup
+  MISSED_TRADE  = Did not trigger but setup would have worked
+  FALSE_NEGATIVE= Incorrectly skipped a winning setup
+=================================================================

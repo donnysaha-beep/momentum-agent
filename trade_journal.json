@@ -9595,5 +9595,102 @@
       "missed_trades": 0,
       "false_negatives": 0
     }
+  },
+  {
+    "date": "2026-12-22",
+    "trades": [
+      {
+        "ticker": "IDFCFIRSTB",
+        "entry": 80.63,
+        "target1": 84.23,
+        "target2": 86.64,
+        "stop": 79.64,
+        "verdict": "WATCH",
+        "eod_open": 80.25,
+        "eod_high": 81.22000122070312,
+        "eod_low": 77.43000030517578,
+        "eod_close": 81.0,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "DIVISLAB",
+        "entry": 12808.05,
+        "target1": 13275.78,
+        "target2": 13587.6,
+        "stop": 12611.95,
+        "verdict": "WATCH",
+        "eod_open": 12633.0,
+        "eod_high": 12953.0,
+        "eod_low": 12612.0,
+        "eod_close": 12891.0,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "AXISBANK",
+        "entry": 1399.45,
+        "target1": 1445.28,
+        "target2": 1475.83,
+        "stop": 1387.45,
+        "verdict": "WATCH",
+        "eod_open": 1397.0999755859375,
+        "eod_high": 1400.0,
+        "eod_low": 1375.5999755859375,
+        "eod_close": 1399.0,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "APOLLOHOSP",
+        "entry": 9640.05,
+        "target1": 9892.51,
+        "target2": 10060.82,
+        "stop": 9567.95,
+        "verdict": "WATCH",
+        "eod_open": 9610.0,
+        "eod_high": 9648.5,
+        "eod_low": 9552.5,
+        "eod_close": 9640.0,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "EICHERMOT",
+        "entry": 8409.05,
+        "target1": 8679.24,
+        "target2": 8859.36,
+        "stop": 8309.95,
+        "verdict": "WATCH",
+        "eod_open": 8371.5,
+        "eod_high": 8409.0,
+        "eod_low": 8296.0,
+        "eod_close": 8382.0,
+        "outcome": "VALID_SKIP",
+        "outcome_detail": "Correctly watched \u2014 no valid entry formed"
+      },
+      {
+        "ticker": "BEL",
+        "entry": 426.95,
+        "target1": 439.54,
+        "target2": 447.93,
+        "stop": 422.65,
+        "verdict": "TRADE NOW",
+        "eod_open": 426.3999938964844,
+        "eod_high": 426.8999938964844,
+        "eod_low": 419.3500061035156,
+        "eod_close": 425.3999938964844,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry never triggered \u2014 stock consolidated, no move"
+      }
+    ],
+    "summary": {
+      "good_wins": 0,
+      "good_losses": 0,
+      "false_positives": 0,
+      "valid_skips": 1,
+      "missed_trades": 5,
+      "false_negatives": 0
+    }
   }
 ]
