@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-22T11:57:08.860726",
+  "timestamp": "2026-12-22T12:53:54.755550",
   "date": "2026-12-22",
   "status": "CAUTION",
   "action": "TIGHTEN_STOPS \u2014 no new entries unless A+ setup",
-  "nifty_price": 25445.5,
+  "nifty_price": 25446.15,
   "nifty_vs_vwap": "BELOW",
   "nifty_vs_orb_low": "ABOVE",
   "vix_level": 13.33,
