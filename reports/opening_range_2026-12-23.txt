@@ -1,0 +1,307 @@
+=================================================================
+  OPENING RANGE REPORT v2 — Wednesday, December 23 2026 11:31 AM IST
+=================================================================
+
+NIFTY AT 9:45am: BEARISH
+  Price: 25459.95  |  Gap: -0.1%  |  VWAP: nan
+  ORB: 25354.9 — 25451.55
+
+REGIME: BULL  |  POSITION SIZE: FULL SIZE (Rs 40,000/trade)
+
+SUMMARY: 2 TRADE NOW | 8 WATCH | 1 WAIT | 4 SKIP
+
+=================================================================
+  *** TRADE NOW ***
+=================================================================
+  TRADE NOW  [90% probability]
+  CIPLA
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1557.7
+  Gap from prev  : +0.6%  (prev Rs 1513.4 | opened Rs 1522.0)
+  Opening Range  : Rs 1513.0 — Rs 1532.9  (1.32% wide)
+  VWAP           : Rs 1547.18  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs 36.03
+
+  TRADE PLAN:
+    Entry trigger  : Rs 1532.95  (break above ORB high)
+    Target 1 (50%) : Rs 1587.0  (+3.5%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 1623.03  (+5.9%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1512.95  (-1.3%)  [below ORB low]
+    Risk/Reward    : 1:2.72 (T1)  |  1:4.52 (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 26 shares
+    Capital needed : Rs 39,857
+    Max loss       : Rs 520  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] Making higher highs post-ORB
+    [+] VWAP sloping upward
+
+  TRADE NOW  [70% probability]
+  TATACONSUM
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1152.5
+  Gap from prev  : -0.3%  (prev Rs 1134.1 | opened Rs 1130.7)
+  Opening Range  : Rs 1121.0 — Rs 1131.2  (0.91% wide)
+  VWAP           : Rs 1144.51  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs 27.28
+
+  TRADE PLAN:
+    Entry trigger  : Rs 1131.25  (break above ORB high)
+    Target 1 (50%) : Rs 1172.18  (+3.6%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 1199.46  (+6.0%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1120.95  (-0.9%)  [below ORB low]
+    Risk/Reward    : 1:3.98 (T1)  |  1:6.63 (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 35 shares
+    Capital needed : Rs 39,594
+    Max loss       : Rs 360  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] VWAP sloping upward
+
+=================================================================
+  WATCH — Set Price Alert at Entry Trigger
+=================================================================
+  WATCH — near breakout  [70% probability]
+  MARICO
+  ─────────────────────────────────────────────
+  Current Price  : Rs 955.35
+  Gap from prev  : -0.6%  (prev Rs 948.45 | opened Rs 942.9)
+  Opening Range  : Rs 936.45 — Rs 945.65  (0.98% wide)
+  VWAP           : Rs 954.03  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 19.3
+
+  TRADE PLAN:
+    Entry trigger  : Rs 945.7  (break above ORB high)
+    Target 1 (50%) : Rs 974.65  (+3.1%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 993.95  (+5.1%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 936.4  (-1.0%)  [below ORB low]
+    Risk/Reward    : 1:3.12 (T1)  |  1:5.2 (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 42 shares
+    Capital needed : Rs 39,719
+    Max loss       : Rs 391  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+
+  WATCH — near breakout  [70% probability]
+  EICHERMOT
+  ─────────────────────────────────────────────
+  Current Price  : Rs 8350.5
+  Gap from prev  : -0.3%  (prev Rs 8362.5 | opened Rs 8340.0)
+  Opening Range  : Rs 8319.0 — Rs 8378.5  (0.72% wide)
+  VWAP           : Rs 8348.08  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs 176.18
+
+  TRADE PLAN:
+    Entry trigger  : Rs 8378.55  (break above ORB high)
+    Target 1 (50%) : Rs 8642.82  (+3.1%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 8818.99  (+5.3%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 8318.95  (-0.7%)  [below ORB low]
+    Risk/Reward    : 1:4.44 (T1)  |  1:7.41 (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 4 shares
+    Capital needed : Rs 33,514
+    Max loss       : Rs 238  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Above VWAP — institutional support intact
+    [~] Within 0.5% of ORB high (Rs8378.5) — set alert
+
+  WATCH — near breakout  [60% probability]
+  RBLBANK
+  ─────────────────────────────────────────────
+  Current Price  : Rs 409.05
+  Gap from prev  : -0.3%  (prev Rs 405.0 | opened Rs 403.9)
+  Opening Range  : Rs 403.0 — Rs 407.4  (1.09% wide)
+  VWAP           : Rs 407.83  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 12.11
+
+  TRADE PLAN:
+    Entry trigger  : Rs 407.45  (break above ORB high)
+    Target 1 (50%) : Rs 425.61  (+4.5%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 437.72  (+7.4%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 402.95  (-1.1%)  [below ORB low]
+    Risk/Reward    : 1:4.05 (T1)  |  1:6.75 (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 98 shares
+    Capital needed : Rs 39,930
+    Max loss       : Rs 441  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+
+  WATCH — near breakout  [60% probability]
+  BAJFINANCE
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1081.8
+  Gap from prev  : -0.9%  (prev Rs 1067.7 | opened Rs 1058.4)
+  Opening Range  : Rs 1057.0 — Rs 1072.9  (1.5% wide)
+  VWAP           : Rs 1075.32  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 28.74
+
+  TRADE PLAN:
+    Entry trigger  : Rs 1072.95  (break above ORB high)
+    Target 1 (50%) : Rs 1116.06  (+4.0%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 1144.8  (+6.7%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1056.95  (-1.5%)  [below ORB low]
+    Risk/Reward    : 1:2.7 (T1)  |  1:4.5 (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 37 shares
+    Capital needed : Rs 39,699
+    Max loss       : Rs 592  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+
+  WATCH — near breakout  [60% probability]
+  LT
+  ─────────────────────────────────────────────
+  Current Price  : Rs 4267.0
+  Gap from prev  : -0.1%  (prev Rs 4259.0 | opened Rs 4255.0)
+  Opening Range  : Rs 4241.7 — Rs 4264.7  (0.54% wide)
+  VWAP           : Rs 4263.45  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 71.65
+
+  TRADE PLAN:
+    Entry trigger  : Rs 4264.75  (break above ORB high)
+    Target 1 (50%) : Rs 4372.22  (+2.5%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 4443.87  (+4.2%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 4241.65  (-0.5%)  [below ORB low]
+    Risk/Reward    : 1:4.67 (T1)  |  1:7.78 (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 9 shares
+    Capital needed : Rs 38,383
+    Max loss       : Rs 208  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+
+  WATCH — near breakout  [60% probability]
+  TITAN
+  ─────────────────────────────────────────────
+  Current Price  : Rs 4841.8
+  Gap from prev  : -0.4%  (prev Rs 4800.0 | opened Rs 4780.1)
+  Opening Range  : Rs 4767.9 — Rs 4818.0  (1.05% wide)
+  VWAP           : Rs 4823.34  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 112.83
+
+  TRADE PLAN:
+    Entry trigger  : Rs 4818.05  (break above ORB high)
+    Target 1 (50%) : Rs 4987.29  (+3.5%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 5100.12  (+5.8%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 4767.85  (-1.0%)  [below ORB low]
+    Risk/Reward    : 1:3.37 (T1)  |  1:5.62 (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 8 shares
+    Capital needed : Rs 38,544
+    Max loss       : Rs 402  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+
+  WATCH — near breakout  [50% probability]
+  M&M
+  ─────────────────────────────────────────────
+  Current Price  : Rs 3487.5
+  Gap from prev  : -0.2%  (prev Rs 3478.2 | opened Rs 3470.0)
+  Opening Range  : Rs 3450.2 — Rs 3488.0  (1.1% wide)
+  VWAP           : Rs 3479.7  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 78.59
+
+  TRADE PLAN:
+    Entry trigger  : Rs 3488.05  (break above ORB high)
+    Target 1 (50%) : Rs 3605.94  (+3.4%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 3684.53  (+5.6%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 3450.15  (-1.1%)  [below ORB low]
+    Risk/Reward    : 1:3.1 (T1)  |  1:5.17 (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 11 shares
+    Capital needed : Rs 38,369
+    Max loss       : Rs 417  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Above VWAP — institutional support intact
+    [~] Within 0.5% of ORB high (Rs3488.0) — set alert
+
+  WATCH — near breakout  [50% probability]
+  ABB
+  ─────────────────────────────────────────────
+  Current Price  : Rs 7553.0
+  Gap from prev  : -0.4%  (prev Rs 7509.5 | opened Rs 7479.5)
+  Opening Range  : Rs 7479.5 — Rs 7554.0  (1.0% wide)
+  VWAP           : Rs 7519.13  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 177.43
+
+  TRADE PLAN:
+    Entry trigger  : Rs 7554.05  (break above ORB high)
+    Target 1 (50%) : Rs 7820.2  (+3.5%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 7997.63  (+5.9%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 7479.45  (-1.0%)  [below ORB low]
+    Risk/Reward    : 1:3.56 (T1)  |  1:5.93 (T2)
+
+  POSITION SIZE (BULL regime):
+    Qty            : 5 shares
+    Capital needed : Rs 37,770
+    Max loss       : Rs 373  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Above VWAP — institutional support intact
+    [~] Within 0.5% of ORB high (Rs7554.0) — set alert
+
+=================================================================
+  WAIT — No Signal Yet
+=================================================================
+  ITC  [40%]  |  Rs 302.7  |  ORB: 300.3—303.1  |  VWAP: 303.61
+    [~] Inside opening range — direction not confirmed yet
+
+=================================================================
+  SKIP — No Valid Setup
+=================================================================
+  DIVISLAB  [50%]  |  Rs 12833.0
+    [-] Stock broke below ORB low — setup invalidated
+    [-] Below VWAP with no breakout — no valid long
+  IIFL  [50%]  |  Rs 469.25
+    [-] GAP TRAP: Gapped up 2.1% but first candle closed red — institutions selling into gap, do not buy
+  APOLLOHOSP  [40%]  |  Rs 9494.0
+    [-] Stock broke below ORB low — setup invalidated
+    [-] Below VWAP with no breakout — no valid long
+  IRFC  [20%]  |  Rs 76.78
+    [-] Below VWAP with no breakout — no valid long
+
+=================================================================
+  TRADE MANAGEMENT RULES:
+  1. Enter only on TRADE NOW — price must cross entry trigger
+  2. Confirm with volume spike at breakout candle
+  3. Sell 50% at Target 1 — move stop to entry (risk-free)
+  4. Trail stop below each new higher low for Target 2
+  5. Exit 100% if any 5-min candle closes below VWAP
+  6. Exit 100% if Nifty breaks its opening range low
+  7. No new entries after 1:30pm IST
+  8. Max 3 trades per day
+=================================================================
