@@ -9692,5 +9692,158 @@
       "missed_trades": 5,
       "false_negatives": 0
     }
+  },
+  {
+    "date": "2026-12-23",
+    "trades": [
+      {
+        "ticker": "CIPLA",
+        "entry": 1532.95,
+        "target1": 1587.0,
+        "target2": 1623.03,
+        "stop": 1512.95,
+        "verdict": "TRADE NOW",
+        "eod_open": 1522.0,
+        "eod_high": 1558.800048828125,
+        "eod_low": 1513.0,
+        "eod_close": 1557.699951171875,
+        "outcome": "FALSE_POSITIVE",
+        "outcome_detail": "Triggered but no target/stop hit \u2014 closed at Rs 1557.699951171875 (+1.6%)"
+      },
+      {
+        "ticker": "TATACONSUM",
+        "entry": 1131.25,
+        "target1": 1172.18,
+        "target2": 1199.46,
+        "stop": 1120.95,
+        "verdict": "WATCH",
+        "eod_open": 1130.699951171875,
+        "eod_high": 1156.699951171875,
+        "eod_low": 1121.0,
+        "eod_close": 1152.5,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "MARICO",
+        "entry": 945.7,
+        "target1": 974.65,
+        "target2": 993.95,
+        "stop": 936.4,
+        "verdict": "WATCH",
+        "eod_open": 942.9000244140625,
+        "eod_high": 959.9000244140625,
+        "eod_low": 936.4500122070312,
+        "eod_close": 955.3499755859375,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "EICHERMOT",
+        "entry": 8378.55,
+        "target1": 8642.82,
+        "target2": 8818.99,
+        "stop": 8318.95,
+        "verdict": "WATCH",
+        "eod_open": 8340.0,
+        "eod_high": 8385.0,
+        "eod_low": 8319.0,
+        "eod_close": 8350.5,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "RBLBANK",
+        "entry": 407.45,
+        "target1": 425.61,
+        "target2": 437.72,
+        "stop": 402.95,
+        "verdict": "WATCH",
+        "eod_open": 403.8999938964844,
+        "eod_high": 412.04998779296875,
+        "eod_low": 403.0,
+        "eod_close": 409.04998779296875,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "BAJFINANCE",
+        "entry": 1072.95,
+        "target1": 1116.06,
+        "target2": 1144.8,
+        "stop": 1056.95,
+        "verdict": "WATCH",
+        "eod_open": 1058.4000244140625,
+        "eod_high": 1087.9000244140625,
+        "eod_low": 1057.0,
+        "eod_close": 1081.800048828125,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "LT",
+        "entry": 4264.75,
+        "target1": 4372.22,
+        "target2": 4443.87,
+        "stop": 4241.65,
+        "verdict": "WATCH",
+        "eod_open": 4255.0,
+        "eod_high": 4290.39990234375,
+        "eod_low": 4228.89990234375,
+        "eod_close": 4267.0,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "TITAN",
+        "entry": 4818.05,
+        "target1": 4987.29,
+        "target2": 5100.12,
+        "stop": 4767.85,
+        "verdict": "WATCH",
+        "eod_open": 4780.10009765625,
+        "eod_high": 4850.0,
+        "eod_low": 4767.89990234375,
+        "eod_close": 4841.7998046875,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "M&M",
+        "entry": 3488.05,
+        "target1": 3605.94,
+        "target2": 3684.53,
+        "stop": 3450.15,
+        "verdict": "WATCH",
+        "eod_open": 3470.0,
+        "eod_high": 3498.0,
+        "eod_low": 3450.199951171875,
+        "eod_close": 3487.5,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "ABB",
+        "entry": 7554.05,
+        "target1": 7820.2,
+        "target2": 7997.63,
+        "stop": 7479.45,
+        "verdict": "TRADE NOW",
+        "eod_open": 7479.5,
+        "eod_high": 7555.0,
+        "eod_low": 7472.0,
+        "eod_close": 7553.0,
+        "outcome": "GOOD_LOSS",
+        "outcome_detail": "Hit stop loss (Rs 7479.45) \u2014 -0.99% (clean stop, system worked)"
+      }
+    ],
+    "summary": {
+      "good_wins": 0,
+      "good_losses": 1,
+      "false_positives": 1,
+      "valid_skips": 0,
+      "missed_trades": 8,
+      "false_negatives": 0
+    }
   }
 ]
