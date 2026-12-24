@@ -1,26 +1,23 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "regime": "BULL",
   "confidence": 80,
   "trend_type": "TREND_DAY",
   "size_multiplier": 1.0,
   "prioritize_sectors": [
-    "Aviation",
-    "Consumer",
+    "Metals",
     "IT",
     "Banking",
     "Infra"
   ],
-  "avoid_sectors": [
-    "Energy"
-  ],
+  "avoid_sectors": [],
   "gift_bias": "BULLISH",
-  "gift_estimated_chg": 0.33,
-  "india_vix": 13.15,
-  "india_vix_chg": -3.49,
+  "gift_estimated_chg": 0.41,
+  "india_vix": 13.22,
+  "india_vix_chg": 1.13,
   "fii_net_cr": 0.0,
   "dii_net_cr": 0.0,
-  "sp500_chg": 0.66,
-  "crude_chg": -1.6,
-  "gold_chg": 0.31
+  "sp500_chg": 0.82,
+  "crude_chg": -0.65,
+  "gold_chg": 1.39
 }
