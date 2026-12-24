@@ -1,0 +1,54 @@
+=================================================================
+  PERFORMANCE AUDIT — Thursday, December 24 2026
+  Layer 3 | 07:24 PM IST
+=================================================================
+
+TODAY'S SUMMARY:
+  Good Wins       : 0
+  Good Losses     : 1
+  False Positives : 2
+  Valid Skips     : 0
+  Missed Trades   : 0
+
+TRADE-BY-TRADE BREAKDOWN:
+-----------------------------------------------------------------
+  [LOSS]       DIVISLAB     | Verdict: TRADE NOW
+               Entry: Rs 12941.05 | Stop: Rs 12842.95 | T1: Rs 13371.34
+               EOD: O:12857.0 H:12974.0 L:12787.0 C:12943.0
+               Hit stop loss (Rs 12842.95) — -0.76% (clean stop, system worked)
+
+  [FP]         RBLBANK      | Verdict: TRADE NOW
+               Entry: Rs 411.8 | Stop: Rs 407.4 | T1: Rs 429.74
+               EOD: O:407.45001220703125 H:418.1000061035156 L:407.45001220703125 C:416.1000061035156
+               Triggered but no target/stop hit — closed at Rs 416.1000061035156 (+1.0%)
+
+  [FP]         GRASIM       | Verdict: TRADE NOW
+               Entry: Rs 3103.05 | Stop: Rs 3082.65 | T1: Rs 3207.58
+               EOD: O:3096.5 H:3128.699951171875 L:3082.699951171875 C:3124.10009765625
+               Triggered but no target/stop hit — closed at Rs 3124.10009765625 (+0.7%)
+
+=================================================================
+  RUNNING PERFORMANCE (108 days tracked)
+=================================================================
+  Total Trades    : 214
+  Win Rate        : 6.1%
+  Good Wins       : 13
+  Good Losses     : 62
+  False Positives : 139
+  Valid Skips     : 28
+  Missed Trades   : 365
+
+SYSTEM CALIBRATION NOTES:
+  Win rate low. Review regime filter — may be trading in wrong conditions.
+  High false positives — add VWAP reclaim confirmation before entry.
+  Many missed trades — entry trigger may be set too high above ORB.
+
+=================================================================
+  OUTCOME KEY:
+  GOOD_WIN      = Signal triggered, hit Target 1 or better
+  GOOD_LOSS     = Signal triggered, stop hit cleanly — system worked
+  FALSE_POSITIVE= Triggered but reversed without hitting SL
+  VALID_SKIP    = Correctly avoided a bad setup
+  MISSED_TRADE  = Did not trigger but setup would have worked
+  FALSE_NEGATIVE= Incorrectly skipped a winning setup
+=================================================================

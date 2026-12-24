@@ -9845,5 +9845,60 @@
       "missed_trades": 8,
       "false_negatives": 0
     }
+  },
+  {
+    "date": "2026-12-24",
+    "trades": [
+      {
+        "ticker": "DIVISLAB",
+        "entry": 12941.05,
+        "target1": 13371.34,
+        "target2": 13658.19,
+        "stop": 12842.95,
+        "verdict": "TRADE NOW",
+        "eod_open": 12857.0,
+        "eod_high": 12974.0,
+        "eod_low": 12787.0,
+        "eod_close": 12943.0,
+        "outcome": "GOOD_LOSS",
+        "outcome_detail": "Hit stop loss (Rs 12842.95) \u2014 -0.76% (clean stop, system worked)"
+      },
+      {
+        "ticker": "RBLBANK",
+        "entry": 411.8,
+        "target1": 429.74,
+        "target2": 441.7,
+        "stop": 407.4,
+        "verdict": "TRADE NOW",
+        "eod_open": 407.45001220703125,
+        "eod_high": 418.1000061035156,
+        "eod_low": 407.45001220703125,
+        "eod_close": 416.1000061035156,
+        "outcome": "FALSE_POSITIVE",
+        "outcome_detail": "Triggered but no target/stop hit \u2014 closed at Rs 416.1000061035156 (+1.0%)"
+      },
+      {
+        "ticker": "GRASIM",
+        "entry": 3103.05,
+        "target1": 3207.58,
+        "target2": 3277.27,
+        "stop": 3082.65,
+        "verdict": "TRADE NOW",
+        "eod_open": 3096.5,
+        "eod_high": 3128.699951171875,
+        "eod_low": 3082.699951171875,
+        "eod_close": 3124.10009765625,
+        "outcome": "FALSE_POSITIVE",
+        "outcome_detail": "Triggered but no target/stop hit \u2014 closed at Rs 3124.10009765625 (+0.7%)"
+      }
+    ],
+    "summary": {
+      "good_wins": 0,
+      "good_losses": 1,
+      "false_positives": 2,
+      "valid_skips": 0,
+      "missed_trades": 0,
+      "false_negatives": 0
+    }
   }
 ]
