@@ -1,0 +1,15 @@
+=================================================================
+  BEAR SCANNER — Thursday, December 24 2026 11:51 AM IST
+  Short-side signals for NSE India
+=================================================================
+
+NIFTY AT 10:00am: BEARISH
+  Price: 25263.35  |  Gap: +0.1%  |  VWAP: nan
+  ORB: 25418.4 — 25496.1
+  *** Nifty broke ORB low — bearish breadth confirmed ***
+
+REGIME: BULL  |  SHORT SIZE: NO SHORTS (Bull market)
+
+  *** BULL REGIME — NO SHORTS TODAY ***
+  Wait for regime to weaken before shorting.
+=================================================================
