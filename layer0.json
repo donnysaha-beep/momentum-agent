@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "regime": "BULL",
   "confidence": 80,
   "trend_type": "TREND_DAY",
@@ -12,12 +12,12 @@
   ],
   "avoid_sectors": [],
   "gift_bias": "BULLISH",
-  "gift_estimated_chg": 0.41,
-  "india_vix": 13.22,
-  "india_vix_chg": 1.13,
+  "gift_estimated_chg": 0.35,
+  "india_vix": 12.66,
+  "india_vix_chg": -3.14,
   "fii_net_cr": 0.0,
   "dii_net_cr": 0.0,
-  "sp500_chg": 0.82,
-  "crude_chg": -0.65,
-  "gold_chg": 1.39
+  "sp500_chg": 0.71,
+  "crude_chg": -0.44,
+  "gold_chg": 0.78
 }
