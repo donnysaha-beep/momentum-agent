@@ -1,0 +1,537 @@
+=================================================================
+  EVENING RESEARCH REPORT v2 (NSE) — December 25, 2026
+=================================================================
+
+MARKET REGIME: BULL
+  Nifty 50: Rs25280.4  1D: -1.0%  1W: -1.5%  1M: -2.1%  3M: +8.3%
+
+Ticker             Price      1D      1M    RS-1M    RSI   Ext Verdict       
+---------------------------------------------------------------------------
+HAL            Rs  5678.0   -0.9%  +15.0%   +17.1%   68.6  1.3x   WATCH NOW
+DIVISLAB       Rs 12929.0   +0.3%  +10.3%   +12.4%   68.6  1.0x   WATCH NOW
+BHEL           Rs   451.6   -0.2%   +9.2%   +11.3%   59.4  0.9x   WATCH NOW
+ABB            Rs  7570.0   -0.0%   +7.7%    +9.8%   63.9  0.8x   WATCH NOW
+APOLLOHOSP     Rs  9457.5   -0.3%   +1.7%    +3.8%   60.3  0.4x   WATCH NOW
+HDFCBANK       Rs   859.8   -0.6%   +1.6%    +3.7%   56.4 -0.5x   WATCH NOW
+MARICO         Rs   950.0   -1.2%   +1.6%    +3.7%   56.2  0.4x   WATCH NOW
+LT             Rs  4220.0   -1.5%   +1.5%    +3.6%   54.7  0.3x   WATCH NOW
+EICHERMOT      Rs  8335.0   -0.8%   -0.0%    +2.1%   60.0  0.5x   WATCH NOW
+CIPLA          Rs  1536.6   -1.8%   +7.2%    +9.3%   58.9  1.1x   WATCH
+RBLBANK        Rs   415.5   +1.5%   +6.4%    +8.5%   58.3  0.7x   WATCH
+JSWSTEEL       Rs  1309.4   +0.2%   +0.5%    +2.6%   48.6 -0.4x   WATCH
+IOC            Rs   146.7   +0.4%   -0.7%    +1.4%   56.2  0.6x   WATCH
+GRASIM         Rs  3123.4   +0.7%   -1.2%    +0.9%   51.6  0.1x   WATCH
+SBIN           Rs  1092.0   +0.0%   -4.0%    -2.0%   48.4 -1.0x   WATCH
+
+=================================================================
+  FULL DETAIL
+=================================================================
+
+  HAL — Hindustan Aeronautics Limited
+  Industrials | Rs3.8T | P/E: 39.94934
+  Price: Rs5678.0  |  52w range: Rs3480.15 — Rs5762.5
+
+  PERFORMANCE vs NIFTY:
+    1D:  -0.9%  vs Nifty -1.0%  -> RS: +0.1%
+    1W:  +4.6%  vs Nifty -1.5%
+    1M:  +15.0%  vs Nifty -2.1%  -> RS: +17.1% (OUTPERFORMING)
+    3M:  +18.3%  vs Nifty +8.3%  -> RS: +10.0% (OUTPERFORMING)
+    6M:  +33.7%
+
+  TREND HEALTH:
+    RSI: 68.6  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.57%
+    ATR extension from SMA20: 1.26x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.53x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs5459.09 (-3.9%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Within 1.5% of 52w high (breakout zone)
+
+  RECENT NEWS:
+    * India awards HAL contract for coast guard aircraft sensors
+    * Astra Microwave Products Ltd (BOM:532493) (Q1 2027) Earnings Call Highlights: Record Rs 4,300 ...
+
+-----------------------------------------------------------------
+
+  DIVISLAB — Divi's Laboratories Limited
+  Healthcare | Rs3.4T | P/E: 102.02004
+  Price: Rs12929.0  |  52w range: Rs5797.09 — Rs12929.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  +0.3%  vs Nifty -1.0%  -> RS: +1.3% (OUTPERFORMING)
+    1W:  +1.5%  vs Nifty -1.5%
+    1M:  +10.3%  vs Nifty -2.1%  -> RS: +12.4% (OUTPERFORMING)
+    3M:  +37.9%  vs Nifty +8.3%  -> RS: +29.6% (OUTPERFORMING)
+    6M:  +93.4%
+
+  TREND HEALTH:
+    RSI: 68.6  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.27%
+    ATR extension from SMA20: 1.01x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.72x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs12488.92 (-3.4%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Within 0.0% of 52w high (breakout zone)
+
+  RECENT NEWS:
+    * What Divi's Laboratories Holders Bought Into Before A 103% Run
+    * Divi's Laboratories Is Up 82%, But The Story Isn't Finished
+    * Divi's Laboratories Ltd (BOM:532488) (Q2 2027) Earnings Call Highlights: Profit Surges 64% as ...
+    * Missed Divi's Laboratories' Rally? Here's What Holders Saw
+    * 3 Indian Export Stocks Retail Investors Are Watching For Dollar Earnings
+
+-----------------------------------------------------------------
+
+  BHEL — Bharat Heavy Electricals Limited
+  Industrials | Rs1.6T | P/E: 54.60701
+  Price: Rs451.6  |  52w range: Rs241.72 — Rs464.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  -0.2%  vs Nifty -1.0%  -> RS: +0.8% (OUTPERFORMING)
+    1W:  -0.9%  vs Nifty -1.5%
+    1M:  +9.2%  vs Nifty -2.1%  -> RS: +11.3% (OUTPERFORMING)
+    3M:  +2.7%  vs Nifty +8.3%  -> RS: -5.6% (UNDERPERFORMING)
+    6M:  +17.9%
+
+  TREND HEALTH:
+    RSI: 59.4  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.69%
+    ATR extension from SMA20: 0.87x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.95x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs433.37 (-4.0%)
+
+  VERDICT: WATCH NOW
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Within 2.7% of 52w high (breakout zone)
+
+  RECENT NEWS:
+    * Azad Engineering Ltd (NSE:AZAD) (Q2 2027) Earnings Call Highlights: Record Revenue of Rs 187. ...
+    * thyssenkrupp nucera AG & Co (THYKF) (Q3 2026) Earnings Call Highlights: Strategic Pivot to ...
+    * GE Power India Ltd (BOM:532309) Q3 2026 Earnings Call Highlights: Strong Profit Growth Amid ...
+    * Synergy Green Industries Ltd (BOM:541929) Q3 2026 Earnings Call Highlights: Expansion Plans and ...
+    * Adani secures Japanese funding for India’s green energy corridor
+
+-----------------------------------------------------------------
+
+  ABB — ABB India Limited
+  Industrials | Rs1.6T | P/E: 101.12209
+  Price: Rs7570.0  |  52w range: Rs4618.02 — Rs7710.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  -0.0%  vs Nifty -1.0%  -> RS: +0.9% (OUTPERFORMING)
+    1W:  +0.4%  vs Nifty -1.5%
+    1M:  +7.7%  vs Nifty -2.1%  -> RS: +9.8% (OUTPERFORMING)
+    3M:  +4.1%  vs Nifty +8.3%  -> RS: -4.2% (UNDERPERFORMING)
+    6M:  +9.1%
+
+  TREND HEALTH:
+    RSI: 63.9  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.32%
+    ATR extension from SMA20: 0.8x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.62x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs7306.71 (-3.5%)
+
+  VERDICT: WATCH NOW
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Within 1.8% of 52w high (breakout zone)
+
+  RECENT NEWS:
+    * ABB India Ltd (BOM:500002) (Q3 2026) Earnings Call Highlights: Orders Surge 56% to ?4,700 Crore ...
+
+-----------------------------------------------------------------
+
+  APOLLOHOSP — Apollo Hospitals Enterprise Limited
+  Healthcare | Rs1.4T | P/E: 60.473816
+  Price: Rs9457.5  |  52w range: Rs6776.6 — Rs9628.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  -0.3%  vs Nifty -1.0%  -> RS: +0.7% (OUTPERFORMING)
+    1W:  -1.2%  vs Nifty -1.5%
+    1M:  +1.7%  vs Nifty -2.1%  -> RS: +3.8% (OUTPERFORMING)
+    3M:  +5.7%  vs Nifty +8.3%  -> RS: -2.5% (UNDERPERFORMING)
+    6M:  +12.8%
+
+  TREND HEALTH:
+    RSI: 60.3  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 1.9%
+    ATR extension from SMA20: 0.39x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.78x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs9187.64 (-2.9%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Within 1.8% of 52w high (breakout zone)
+
+  RECENT NEWS:
+    * Nvidia Stock Rises on Dip-Buying: 3 Reasons to Be Optimistic
+    * Quantinuum’s Revenue Triples. What It Really Wants Is Quantum for the Masses.
+    * Apollo Hospitals Enterprise Ltd (BOM:508869) (Q1 2027) Earnings Call Highlights: Revenue Surges ...
+    * Personalised gummies firm Rem3dy Health raises funds for global push
+    * Hijos de Rivera invests in gummies firm Rem3dy Health
+
+-----------------------------------------------------------------
+
+  HDFCBANK — HDFC Bank Limited
+  Financial Services | Rs13.3T | P/E: 18.793442
+  Price: Rs859.8  |  52w range: Rs680.2 — Rs985.3
+
+  PERFORMANCE vs NIFTY:
+    1D:  -0.6%  vs Nifty -1.0%  -> RS: +0.4%
+    1W:  -2.0%  vs Nifty -1.5%
+    1M:  +1.6%  vs Nifty -2.1%  -> RS: +3.7% (OUTPERFORMING)
+    3M:  +17.6%  vs Nifty +8.3%  -> RS: +9.3% (OUTPERFORMING)
+    6M:  +11.3%
+
+  TREND HEALTH:
+    RSI: 56.4  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 1.9%
+    ATR extension from SMA20: -0.47x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.62x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs835.33 (-2.8%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Friday Trading
+    * Asian Equities Traded in the US as American Depositary Receipts Decline Sharply in Tuesday Trading
+    * Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading
+    * HDFC Bank (HDB) Just Flashed Golden Cross Signal: Do You Buy?
+    * HDFC Bank Limited (HDB) Faces Margin and Leadership Challenges: Can India’s Banking Giant Regain Investor Confidence?
+
+-----------------------------------------------------------------
+
+  MARICO — Marico Limited
+  Consumer Defensive | Rs1.2T | P/E: 60.97561
+  Price: Rs950.0  |  52w range: Rs719.11 — Rs972.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  -1.2%  vs Nifty -1.0%  -> RS: -0.2%
+    1W:  -0.8%  vs Nifty -1.5%
+    1M:  +1.6%  vs Nifty -2.1%  -> RS: +3.7% (OUTPERFORMING)
+    3M:  +18.2%  vs Nifty +8.3%  -> RS: +9.9% (OUTPERFORMING)
+    6M:  +18.1%
+
+  TREND HEALTH:
+    RSI: 56.2  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.02%
+    ATR extension from SMA20: 0.36x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.27x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs921.24 (-3.0%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Within 2.3% of 52w high (breakout zone)
+
+
+-----------------------------------------------------------------
+
+  LT — Larsen & Toubro Limited
+  Industrials | Rs5.8T | P/E: 32.506546
+  Price: Rs4220.0  |  52w range: Rs3310.07 — Rs4375.36
+
+  PERFORMANCE vs NIFTY:
+    1D:  -1.5%  vs Nifty -1.0%  -> RS: -0.6% (UNDERPERFORMING)
+    1W:  -1.6%  vs Nifty -1.5%
+    1M:  +1.5%  vs Nifty -2.1%  -> RS: +3.6% (OUTPERFORMING)
+    3M:  +8.6%  vs Nifty +8.3%  -> RS: +0.3%
+    6M:  +0.8%
+
+  TREND HEALTH:
+    RSI: 54.7  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 1.74%
+    ATR extension from SMA20: 0.33x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.58x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs4109.83 (-2.6%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * India raises policy rate by a surprise 50 bps as inflation risks grow
+    * L&T secures order for Noida Metro Aqua Line extension project
+    * Larsen & Toubro Ltd (LTOUF) (Q2 2027) Earnings Call Highlights: Record INR1. ...
+    * L&T wins contracts for Bangladesh’s first underground metro
+    * India Infrastructure Stocks Riding The Supply Chain Shift
+
+-----------------------------------------------------------------
+
+  EICHERMOT — Eicher Motors Limited
+  Consumer Cyclical | Rs2.3T | P/E: 38.33065
+  Price: Rs8335.0  |  52w range: Rs6517.75 — Rs8460.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  -0.8%  vs Nifty -1.0%  -> RS: +0.1%
+    1W:  -0.2%  vs Nifty -1.5%
+    1M:  -0.0%  vs Nifty -2.1%  -> RS: +2.1% (OUTPERFORMING)
+    3M:  +10.9%  vs Nifty +8.3%  -> RS: +2.6% (OUTPERFORMING)
+    6M:  +11.4%
+
+  TREND HEALTH:
+    RSI: 60.0  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 1.94%
+    ATR extension from SMA20: 0.49x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.4x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs8092.32 (-2.9%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Within 1.5% of 52w high (breakout zone)
+
+  RECENT NEWS:
+    * Eicher Motors Ltd (BOM:505200) Q1 2027 Earnings Call Highlights: Record Revenue and Strategic ...
+    * This Motorcycle Company Just Sold More Bikes Than Harley And Indian Combined. In Just Three Months
+    * Eicher Motors Ltd (BOM:505200) Q4 2026 Earnings Call Highlights: Record Sales and Strategic ...
+    * Eicher Motors Ltd (BOM:505200) Q3 2026 Earnings Call Highlights: Robust Revenue Growth and ...
+
+-----------------------------------------------------------------
+
+  CIPLA — Cipla Limited
+  Healthcare | Rs1.2T | P/E: 43.653408
+  Price: Rs1536.6  |  52w range: Rs1181.32 — Rs1589.5
+
+  PERFORMANCE vs NIFTY:
+    1D:  -1.8%  vs Nifty -1.0%  -> RS: -0.8% (UNDERPERFORMING)
+    1W:  +1.1%  vs Nifty -1.5%
+    1M:  +7.2%  vs Nifty -2.1%  -> RS: +9.3% (OUTPERFORMING)
+    3M:  +10.2%  vs Nifty +8.3%  -> RS: +1.9% (OUTPERFORMING)
+    6M:  +11.9%
+
+  TREND HEALTH:
+    RSI: 58.9  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.35%
+    ATR extension from SMA20: 1.06x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.93x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1482.48 (-3.5%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+
+  RECENT NEWS:
+    * 3 Indian Export Stocks That Could Benefit If The Rupee Hits 100 Against The Dollar
+    * Merck's $8.4 Billion Keytruda Fortress Gets a 2028 Warning
+    * Cipla Ltd (BOM:500087) Full Year 2026 Earnings Call Highlights: Strong India Growth and ...
+    * Pfizer Just Scored a Win That Wall Street Can't Ignore
+    * Pfizer (PFE) Reaches Settlement to Extend VYNDAMAX Patent Protection Until 2031
+
+-----------------------------------------------------------------
+
+  RBLBANK — RBL Bank Limited
+  Financial Services | Rs645.5B | P/E: 30.0
+  Price: Rs415.5  |  52w range: Rs287.85 — Rs428.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  +1.5%  vs Nifty -1.0%  -> RS: +2.5% (OUTPERFORMING)
+    1W:  +0.1%  vs Nifty -1.5%
+    1M:  +6.4%  vs Nifty -2.1%  -> RS: +8.5% (OUTPERFORMING)
+    3M:  -0.1%  vs Nifty +8.3%  -> RS: -8.4% (UNDERPERFORMING)
+    6M:  +12.7%
+
+  TREND HEALTH:
+    RSI: 58.3  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.92%
+    ATR extension from SMA20: 0.65x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.75x 20-day avg
+    RS 55-day slope: NEGATIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs397.33 (-4.4%)
+
+  VERDICT: WATCH
+    [+] Within 2.9% of 52w high (breakout zone)
+
+  RECENT NEWS:
+    * RBI sanctions amalgamation of Emirates NBD India branches with RBL Bank
+    * BofA to take 49.9% stake in Jio Credit for $1.9 billion in India push
+    * Emirates NBD receives all approvals for majority stake acquisition in RBL Bank
+    * RBL Bank Ltd (BOM:540065) Q4 2026 Earnings Call Highlights: Strong Growth in Advances and ...
+    * Reserve Bank of India clears Emirates NBD’s stake purchase in RBL Bank
+
+-----------------------------------------------------------------
+
+  JSWSTEEL — JSW Steel Limited
+  Basic Materials | Rs3.2T | P/E: 11.20582
+  Price: Rs1309.4  |  52w range: Rs1085.07 — Rs1358.6
+
+  PERFORMANCE vs NIFTY:
+    1D:  +0.2%  vs Nifty -1.0%  -> RS: +1.1% (OUTPERFORMING)
+    1W:  -0.2%  vs Nifty -1.5%
+    1M:  +0.5%  vs Nifty -2.1%  -> RS: +2.6% (OUTPERFORMING)
+    3M:  +2.6%  vs Nifty +8.3%  -> RS: -5.6% (UNDERPERFORMING)
+    6M:  +3.3%
+
+  TREND HEALTH:
+    RSI: 48.6  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 1.99%
+    ATR extension from SMA20: -0.42x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.54x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1270.33 (-3.0%)
+
+  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * What JSW Steel Doubters Got Wrong
+
+-----------------------------------------------------------------
+
+  IOC — Indian Oil Corporation Limited
+  Energy | N/A | P/E: 4.1983404
+  Price: Rs146.69  |  52w range: Rs125.35 — Rs183.5
+
+  PERFORMANCE vs NIFTY:
+    1D:  +0.4%  vs Nifty -1.0%  -> RS: +1.3% (OUTPERFORMING)
+    1W:  +3.0%  vs Nifty -1.5%
+    1M:  -0.7%  vs Nifty -2.1%  -> RS: +1.4% (OUTPERFORMING)
+    3M:  +7.1%  vs Nifty +8.3%  -> RS: -1.2% (UNDERPERFORMING)
+    6M:  +2.0%
+
+  TREND HEALTH:
+    RSI: 56.2  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 1.98%
+    ATR extension from SMA20: 0.64x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.83x 20-day avg
+    RS 55-day slope: NEGATIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs142.34 (-3.0%)
+
+  VERDICT: WATCH
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Repsol, Reliance, ONGC Target 210,000 Bpd at Venezuela's Carabobo
+    * India’s Reliance Joins $7.5 Billion Oil Project in Venezuela
+    * Reliance Industries Stock And 2 Oil Producers Facing China Demand Peak
+    * India Ramps Up Iraqi Oil Purchases as Hormuz Flows Recover
+    * Libya’s NOC and Algerian Sonatrach advance 2027 oil and gas exploration plans
+
+-----------------------------------------------------------------
+
+  GRASIM — Grasim Industries Limited
+  Basic Materials | Rs2.1T | P/E: 43.23045
+  Price: Rs3123.4  |  52w range: Rs2523.24 — Rs3380.5
+
+  PERFORMANCE vs NIFTY:
+    1D:  +0.7%  vs Nifty -1.0%  -> RS: +1.6% (OUTPERFORMING)
+    1W:  +0.5%  vs Nifty -1.5%
+    1M:  -1.2%  vs Nifty -2.1%  -> RS: +0.9% (OUTPERFORMING)
+    3M:  -2.7%  vs Nifty +8.3%  -> RS: -10.9% (UNDERPERFORMING)
+    6M:  -0.2%
+
+  TREND HEALTH:
+    RSI: 51.6  |  Days above SMA50 (last 20): 18/20
+    Daily volatility (ATR%): 2.23%
+    ATR extension from SMA20: 0.05x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 1.19x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs3018.76 (-3.4%)
+
+  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Shell to Exit Silicon Ranch, Completes Sprng Energy Sale
+    * BlackRock fund invests $163mn in India's Aditya Birla Renewables
+    * Aditya Birla Renewables secures $1.6bn MUFG loan for Sprng Energy deal
+    * Grasim Industries Ltd (BOM:500300) (Q1 2027) Earnings Call Highlights: Record Revenue and ...
+    * India's Grasim Industries swings to first-quarter profit as core business improves
+
+-----------------------------------------------------------------
+
+  SBIN — State Bank of India
+  Financial Services | Rs10.1T | P/E: 11.146269
+  Price: Rs1092.0  |  52w range: Rs939.4 — Rs1206.06
+
+  PERFORMANCE vs NIFTY:
+    1D:  +0.0%  vs Nifty -1.0%  -> RS: +1.0% (OUTPERFORMING)
+    1W:  +0.8%  vs Nifty -1.5%
+    1M:  -4.0%  vs Nifty -2.1%  -> RS: -2.0% (UNDERPERFORMING)
+    3M:  +9.6%  vs Nifty +8.3%  -> RS: +1.3% (OUTPERFORMING)
+    6M:  +7.5%
+
+  TREND HEALTH:
+    RSI: 48.4  |  Days above SMA50 (last 20): 20/20
+    Daily volatility (ATR%): 2.19%
+    ATR extension from SMA20: -1.01x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.6x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rs1056.07 (-3.3%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Indian government to table bank governance reforms
+    * India plans to widen foreign investment access to public sector banks – report
+    * South Korea’s K Bank Taps Japan’s SBI for Yen Stablecoin Transfer Tests
+    * What SBI Card Holders Got Wrong Before The Slide
+    * Ripple Partner SBI Is Down $111 Million on an XRP Stock. What Went Wrong?
+
+-----------------------------------------------------------------
+
+=================================================================
+  VERDICT KEY:
+  WATCH NOW = strong setup, entry conditions met
+  WATCH     = good stock, monitor for entry trigger
+  WAIT      = momentum present but entry not ideal yet
+  AVOID     = overbought or breaking down
+=================================================================
