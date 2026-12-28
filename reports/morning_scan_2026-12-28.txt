@@ -1,0 +1,187 @@
+=================================================================
+  MOMENTUM SCANNER v2 (NSE) — Monday, December 28 2026 10:03 AM
+=================================================================
+
+MARKET REGIME: BULL  [GO]
+  Nifty 50:  Rs25352.0  | Today: +0.3%  | 1W: -1.5%
+  EMA20: BELOW  | EMA50: ABOVE
+  India VIX: 12.98  (+2.5%)
+
+SECTOR PERFORMANCE (today avg):
+  Leading : Pharma (+0.7%) | Electricals (+0.4%) | NewEconomy (+0.3%)
+  Lagging : Metals (-0.3%) | Defence (-0.6%) | PSU (-0.6%)
+
+Found 53 momentum stocks → 34 pass regime filter.
+
+#    Ticker           Price    Day%    RSI    Vol   52wH%     RS   Ext  Score  Grade
+--------------------------------------------------------------------------------
+1    KOTAKBANK    Rs   515.5   +1.1%   55.8   0.5x   -2.7%   +0.8% -0.2x    8/10   A+
+2    EICHERMOT    Rs  8419.5   +1.0%   63.6   0.6x   -0.5%   +0.7%  0.9x    8/10   A+
+3    BAJFINANCE   Rs  1084.4   +0.9%   51.9   0.4x   -6.4%   +0.6%  0.0x    8/10   A+
+4    MARICO       Rs   956.1   +0.6%   57.9   0.3x   -1.6%   +0.4%  0.6x    8/10   A+
+5    ICICIBANK    Rs  1649.5   +1.2%   56.6   0.5x   -2.1%   +0.9% -0.1x    7/10   A
+6    SBIN         Rs  1099.8   +0.7%   50.6   0.6x   -8.8%   +0.4% -0.7x    7/10   A
+7    SUNPHARMA    Rs  2145.0   +0.7%   70.9   0.6x   -1.2%   +0.4%  3.0x    7/10   A
+8    APOLLOHOSP   Rs  9480.0   +0.2%   61.2   0.4x   -1.5%   -0.1%  0.4x    7/10   A
+9    CIPLA        Rs  1539.0   +0.2%   59.2   0.5x   -3.2%   -0.1%  1.0x    7/10   A
+10   DIVISLAB     Rs 12947.0   +0.1%   68.9   0.5x   +0.0%   -0.1%  0.8x    7/10   A
+11   LT           Rs  4219.9   -0.0%   54.7   0.8x   -3.6%   -0.3%  0.3x    7/10   A
+12   ABB          Rs  7539.0   -0.4%   61.7   0.3x   -2.2%   -0.7%  0.5x    7/10   A
+13   DRREDDY      Rs  1358.4   +2.2%   48.5   2.1x   -6.1%   +1.9% -0.6x    6/10   A
+14   SIEMENS      Rs  3780.0   +1.5%   56.5   0.3x   -8.1%   +1.2%  0.5x    6/10   A
+15   POLICYBZR    Rs  1237.9   +0.9%   59.2   0.8x  -34.9%   +0.6%  0.5x    6/10   A
+16   IDFCFIRSTB   Rs    80.8   +0.9%   45.0   0.8x   -9.1%   +0.6% -1.1x    6/10   A
+17   NYKAA        Rs   376.6   +0.2%   55.9   0.6x   -2.2%   -0.1%  0.5x    6/10   A
+18   M&M          Rs  3438.7   -0.1%   53.0   0.6x   -8.6%   -0.4% -0.1x    6/10   A
+19   HDFCBANK     Rs   858.8   -0.1%   55.7   0.6x  -12.8%   -0.4% -0.6x    6/10   A
+20   BHEL         Rs   450.0   -0.3%   58.1   1.0x   -3.0%   -0.6%  0.6x    6/10   A
+21   HAL          Rs  5614.0   -1.1%   63.4   0.5x   -2.6%   -1.4%  0.7x    6/10   A
+22   ADANIPORTS   Rs  1828.9   +1.8%   43.8   1.0x   -5.9%   +1.5% -0.8x    5/10   B
+23   VOLTAS       Rs  1140.0   +1.3%   41.6   0.7x  -26.8%   +1.0% -1.6x    5/10   B
+24   NHPC         Rs    77.2   +0.9%   51.3   0.4x   -9.4%   +0.6% -0.3x    5/10   B
+25   PIDILITIND   Rs  1592.1   +0.7%   51.2   0.5x   -6.4%   +0.4% -0.1x    5/10   B
+
+COLUMNS: Day% = today change | RSI | Vol = volume ratio vs 20d avg |
+         52wH% = distance from 52w high | RS = relative to Nifty today |
+         Ext = ATR extension (>2x = overstretched) | Grade: A+/A/B/C
+
+=================================================================
+  DETAIL — TOP 10
+=================================================================
+
+  KOTAKBANK (Banking) — Rs515.55 | Grade A+ | 8/10
+  52w: Rs352.79 — Rs529.95 | ATR: 2.07%/day | Ext: -0.21x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.8%)
+    [+] Not ATR-extended (-0.2x ATR from SMA20)
+    [+] In leading sector (Banking)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  EICHERMOT (Auto) — Rs8419.5 | Grade A+ | 8/10
+  52w: Rs6517.75 — Rs8460.0 | ATR: 1.93%/day | Ext: 0.88x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.7%)
+    [+] Not ATR-extended (0.9x ATR from SMA20)
+    [+] In leading sector (Auto)
+    [-] RS Accelerating (last 10d > prior 10d)
+
+  BAJFINANCE (Banking) — Rs1084.4 | Grade A+ | 8/10
+  52w: Rs796.65 — Rs1158.8 | ATR: 2.57%/day | Ext: 0.0x
+    [-] RSI < 55 (weak)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (5-10%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.6%)
+    [+] Not ATR-extended (0.0x ATR from SMA20)
+    [+] In leading sector (Banking)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  MARICO (FMCG) — Rs956.1 | Grade A+ | 8/10
+  52w: Rs719.11 — Rs972.0 | ATR: 1.96%/day | Ext: 0.6x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.4%)
+    [+] Not ATR-extended (0.6x ATR from SMA20)
+    [-] In leading sector (FMCG)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  ICICIBANK (Banking) — Rs1649.5 | Grade A | 7/10
+  52w: Rs1195.82 — Rs1685.1 | ATR: 1.84%/day | Ext: -0.08x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.9%)
+    [+] Not ATR-extended (-0.1x ATR from SMA20)
+    [+] In leading sector (Banking)
+    [-] RS Accelerating (last 10d > prior 10d)
+
+  SBIN (Banking) — Rs1099.8 | Grade A | 7/10
+  52w: Rs939.4 — Rs1206.06 | ATR: 2.14%/day | Ext: -0.65x
+    [-] RSI < 55 (weak)
+    [-] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (5-10%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.4%)
+    [+] Not ATR-extended (-0.6x ATR from SMA20)
+    [+] In leading sector (Banking)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  SUNPHARMA (Pharma) — Rs2145.0 | Grade A | 7/10
+  52w: Rs1574.92 — Rs2170.8 | ATR: 2.02%/day | Ext: 3.04x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [-] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.4%)
+    [-] Not ATR-extended (3.0x ATR from SMA20)
+    [+] In leading sector (Pharma)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  APOLLOHOSP (Pharma) — Rs9480.0 | Grade A | 7/10
+  52w: Rs6776.6 — Rs9628.0 | ATR: 1.85%/day | Ext: 0.43x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [-] Outperforming Nifty today (-0.1%)
+    [+] Not ATR-extended (0.4x ATR from SMA20)
+    [+] In leading sector (Pharma)
+    [-] RS Accelerating (last 10d > prior 10d)
+
+  CIPLA (Pharma) — Rs1539.0 | Grade A | 7/10
+  52w: Rs1181.32 — Rs1589.5 | ATR: 2.3%/day | Ext: 1.01x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [-] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [-] Outperforming Nifty today (-0.1%)
+    [+] Not ATR-extended (1.0x ATR from SMA20)
+    [+] In leading sector (Pharma)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  DIVISLAB (Pharma) — Rs12947.0 | Grade A | 7/10
+  52w: Rs5797.09 — Rs12947.0 | ATR: 2.23%/day | Ext: 0.85x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [-] Outperforming Nifty today (-0.1%)
+    [+] Not ATR-extended (0.9x ATR from SMA20)
+    [+] In leading sector (Pharma)
+    [-] RS Accelerating (last 10d > prior 10d)
+
+=================================================================
+  SCORING: 8-10=A+  6-7=A  5=B  <5=C
+  10 criteria (1pt each): RSI zone | MA stack | MACD |
+  Volume | 52w high | RS slope | RS today | Not extended |
+  Sector leader | RS accelerating
+=================================================================
