@@ -1,0 +1,89 @@
+=================================================================
+  PERFORMANCE AUDIT — Monday, December 28 2026
+  Layer 3 | 11:12 PM IST
+=================================================================
+
+TODAY'S SUMMARY:
+  Good Wins       : 0
+  Good Losses     : 1
+  False Positives : 2
+  Valid Skips     : 0
+  Missed Trades   : 7
+
+TRADE-BY-TRADE BREAKDOWN:
+-----------------------------------------------------------------
+  [LOSS]       EICHERMOT    | Verdict: TRADE NOW
+               Entry: Rs 8372.55 | Stop: Rs 8314.95 | T1: Rs 8625.35
+               EOD: O:8361.0 H:8434.5 L:8265.0 C:8419.0
+               Hit stop loss (Rs 8314.95) — -0.69% (clean stop, system worked)
+
+  [FP]         ICICIBANK    | Verdict: TRADE NOW
+               Entry: Rs 1638.05 | Stop: Rs 1621.35 | T1: Rs 1684.16
+               EOD: O:1633.4000244140625 H:1652.5999755859375 L:1621.4000244140625 C:1649.5
+               Triggered but no target/stop hit — closed at Rs 1649.5 (+0.7%)
+
+  [FP]         KOTAKBANK    | Verdict: TRADE NOW
+               Entry: Rs 510.85 | Stop: Rs 506.4 | T1: Rs 526.94
+               EOD: O:509.45001220703125 H:517.75 L:506.45001220703125 C:515.5499877929688
+               Triggered but no target/stop hit — closed at Rs 515.5499877929688 (+0.9%)
+
+  [MISSED]     SIEMENS      | Verdict: WATCH
+               Entry: Rs 3721.05 | Stop: Rs 3700.25 | T1: Rs 3873.89
+               EOD: O:3712.60009765625 H:3789.0 L:3700.300048828125 C:3779.0
+               Entry triggered but no target set — monitor
+
+  [MISSED]     BAJFINANCE   | Verdict: WATCH
+               Entry: Rs 1076.85 | Stop: Rs 1064.45 | T1: Rs 1118.39
+               EOD: O:1075.4000244140625 H:1089.699951171875 L:1064.5 C:1083.800048828125
+               Entry triggered but no target set — monitor
+
+  [MISSED]     MARICO       | Verdict: WATCH
+               Entry: Rs 952.95 | Stop: Rs 947.45 | T1: Rs 980.28
+               EOD: O:951.5499877929688 H:958.8499755859375 L:945.7000122070312 C:956.0999755859375
+               Entry triggered but no target set — monitor
+
+  [MISSED]     DIVISLAB     | Verdict: WATCH
+               Entry: Rs 12931.05 | Stop: Rs 12741.95 | T1: Rs 13359.05
+               EOD: O:12931.0 H:12969.0 L:12742.0 C:12947.0
+               Entry triggered but no target set — monitor
+
+  [MISSED]     POLICYBZR    | Verdict: WATCH
+               Entry: Rs 1243.75 | Stop: Rs 1220.95 | T1: Rs 1314.96
+               EOD: O:1222.0999755859375 H:1248.199951171875 L:1217.800048828125 C:1237.9000244140625
+               Entry triggered but no target set — monitor
+
+  [MISSED]     SBIN         | Verdict: WATCH
+               Entry: Rs 1091.95 | Stop: Rs 1083.55 | T1: Rs 1127.92
+               EOD: O:1089.800048828125 H:1100.0 L:1083.5999755859375 C:1099.9000244140625
+               Entry triggered but no target set — monitor
+
+  [MISSED]     ABB          | Verdict: TRADE NOW
+               Entry: Rs 7556.05 | Stop: Rs 7482.45 | T1: Rs 7807.9
+               EOD: O:7554.5 H:7556.0 L:7464.0 C:7522.0
+               Entry never triggered — stock consolidated, no move
+
+=================================================================
+  RUNNING PERFORMANCE (109 days tracked)
+=================================================================
+  Total Trades    : 217
+  Win Rate        : 6.0%
+  Good Wins       : 13
+  Good Losses     : 63
+  False Positives : 141
+  Valid Skips     : 28
+  Missed Trades   : 372
+
+SYSTEM CALIBRATION NOTES:
+  Win rate low. Review regime filter — may be trading in wrong conditions.
+  High false positives — add VWAP reclaim confirmation before entry.
+  Many missed trades — entry trigger may be set too high above ORB.
+
+=================================================================
+  OUTCOME KEY:
+  GOOD_WIN      = Signal triggered, hit Target 1 or better
+  GOOD_LOSS     = Signal triggered, stop hit cleanly — system worked
+  FALSE_POSITIVE= Triggered but reversed without hitting SL
+  VALID_SKIP    = Correctly avoided a bad setup
+  MISSED_TRADE  = Did not trigger but setup would have worked
+  FALSE_NEGATIVE= Incorrectly skipped a winning setup
+=================================================================
