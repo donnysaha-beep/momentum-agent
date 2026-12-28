@@ -1,0 +1,46 @@
+=================================================================
+  MARKET INTELLIGENCE REPORT — Monday, December 28 2026
+  Layer 0 | Generated: 09:35 AM IST
+=================================================================
+
+MARKET REGIME    : BULL
+CONFIDENCE SCORE : 80/100
+TREND TYPE       : TREND_DAY
+SIZE MULTIPLIER  : 1.0x
+
+INDIAN MARKET (prev close):
+  Nifty 50              :  25,341.05  (+0.24%)
+  Bank Nifty            :  63,339.55  (+0.58%)
+  India VIX             :      13.06  (+3.12%)
+
+GIFT NIFTY (pre-market indicator):
+  Open estimate  : 25429.74  [ESTIMATED]
+  Change vs prev : +0.35%
+  Bias           : BULLISH
+  Based on       : S&P 500 +0.71% overnight (GIFT Nifty unavailable)
+
+FII/DII FLOWS (prev session):
+  FII Net : Rs 0 cr
+  DII Net : Rs 0 cr
+
+GLOBAL MACRO (overnight impact):
+  S&P 500 (US)          :   7,430.93  (+0.71%)
+  Nasdaq (US)           :  25,187.15  (+0.63%)
+  US VIX                :      17.16  (+15.79%)
+  Crude Oil (WTI)       :      81.14  (+0.26%)
+  Gold                  :   3,617.30  (-0.81%)
+  Silver                :      42.00  (-1.00%)
+  USD/INR               :      93.54  (+0.74%)
+
+REGIME FACTORS:
+  * GIFT Nifty est. +0.3% (bullish)
+  * India VIX 13.06 (calm)
+  * FII flows neutral (Rs 0 cr)
+
+SECTOR ROTATION POSTURE:
+  Prioritize : IT, Banking, Infra
+  Avoid      : Energy
+
+TRADING VERDICT: Full position sizing. Favor breakouts and momentum. All sectors open.
+
+=================================================================
