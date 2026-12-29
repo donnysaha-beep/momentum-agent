@@ -10053,5 +10053,102 @@
       "missed_trades": 7,
       "false_negatives": 0
     }
+  },
+  {
+    "date": "2026-12-29",
+    "trades": [
+      {
+        "ticker": "JSWSTEEL",
+        "entry": 1308.95,
+        "target1": 1346.3,
+        "target2": 1371.21,
+        "stop": 1302.95,
+        "verdict": "TRADE NOW",
+        "eod_open": 1308.9000244140625,
+        "eod_high": 1316.5999755859375,
+        "eod_low": 1299.199951171875,
+        "eod_close": 1312.0,
+        "outcome": "GOOD_LOSS",
+        "outcome_detail": "Hit stop loss (Rs 1302.95) \u2014 -0.46% (clean stop, system worked)"
+      },
+      {
+        "ticker": "ABB",
+        "entry": 7548.05,
+        "target1": 7798.6,
+        "target2": 7965.63,
+        "stop": 7505.45,
+        "verdict": "TRADE NOW",
+        "eod_open": 7540.0,
+        "eod_high": 7664.0,
+        "eod_low": 7505.5,
+        "eod_close": 7650.0,
+        "outcome": "FALSE_POSITIVE",
+        "outcome_detail": "Triggered but no target/stop hit \u2014 closed at Rs 7650.0 (+1.4%)"
+      },
+      {
+        "ticker": "POLICYBZR",
+        "entry": 1241.15,
+        "target1": 1309.94,
+        "target2": 1355.79,
+        "stop": 1229.95,
+        "verdict": "TRADE NOW",
+        "eod_open": 1238.0,
+        "eod_high": 1261.800048828125,
+        "eod_low": 1230.0,
+        "eod_close": 1259.0,
+        "outcome": "FALSE_POSITIVE",
+        "outcome_detail": "Triggered but no target/stop hit \u2014 closed at Rs 1259.0 (+1.4%)"
+      },
+      {
+        "ticker": "TORNTPOWER",
+        "entry": 1172.95,
+        "target1": 1217.29,
+        "target2": 1246.85,
+        "stop": 1157.35,
+        "verdict": "WATCH",
+        "eod_open": 1168.800048828125,
+        "eod_high": 1221.5,
+        "eod_low": 1157.4000244140625,
+        "eod_close": 1208.0,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Would have worked \u2014 reached Target 1 (Rs 1217.29)"
+      },
+      {
+        "ticker": "DIVISLAB",
+        "entry": 13159.05,
+        "target1": 13598.52,
+        "target2": 13891.5,
+        "stop": 12973.95,
+        "verdict": "WATCH",
+        "eod_open": 12974.0,
+        "eod_high": 13280.0,
+        "eod_low": 12974.0,
+        "eod_close": 13220.0,
+        "outcome": "MISSED_TRADE",
+        "outcome_detail": "Entry triggered but no target set \u2014 monitor"
+      },
+      {
+        "ticker": "ITC",
+        "entry": 297.55,
+        "target1": 306.63,
+        "target2": 312.69,
+        "stop": 294.95,
+        "verdict": "TRADE NOW",
+        "eod_open": 297.1499938964844,
+        "eod_high": 298.8999938964844,
+        "eod_low": 295.0,
+        "eod_close": 297.75,
+        "outcome": "FALSE_POSITIVE",
+        "outcome_detail": "Triggered but no target/stop hit \u2014 closed at Rs 297.75 (+0.1%)"
+      }
+    ],
+    "summary": {
+      "good_wins": 0,
+      "good_losses": 1,
+      "false_positives": 3,
+      "valid_skips": 0,
+      "missed_trades": 2,
+      "false_negatives": 0
+    }
   }
 ]
