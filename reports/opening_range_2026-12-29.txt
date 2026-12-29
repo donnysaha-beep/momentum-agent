@@ -1,0 +1,236 @@
+=================================================================
+  OPENING RANGE REPORT v2 — Tuesday, December 29 2026 12:38 PM IST
+=================================================================
+
+NIFTY AT 9:45am: BEARISH
+  Price: 25223.3  |  Gap: -0.0%  |  VWAP: nan
+  ORB: 25293.35 — 25398.8
+  *** WARNING ***
+    [-] Nifty broke below opening range low — avoid longs
+
+REGIME: NEUTRAL  |  POSITION SIZE: HALF SIZE (Rs 25,000/trade)
+
+SUMMARY: 4 TRADE NOW | 2 WATCH | 2 WAIT | 7 SKIP
+
+=================================================================
+  *** TRADE NOW ***
+=================================================================
+  TRADE NOW  [80% probability]
+  JSWSTEEL
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1312.0
+  Gap from prev  : -0.1%  (prev Rs 1309.9 | opened Rs 1308.9)
+  Opening Range  : Rs 1303.0 — Rs 1308.9  (0.45% wide)
+  VWAP           : Rs 1304.89  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs 24.9
+
+  TRADE PLAN:
+    Entry trigger  : Rs 1308.95  (break above ORB high)
+    Target 1 (50%) : Rs 1346.3  (+2.9%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 1371.21  (+4.8%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1302.95  (-0.5%)  [below ORB low]
+    Risk/Reward    : 1:6.2 (T1)  |  1:10.35 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 19 shares
+    Capital needed : Rs 24,870
+    Max loss       : Rs 114  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] Making higher highs post-ORB
+    [+] VWAP sloping upward
+  INVALIDATIONS:
+    [-] Nifty broke its own ORB low — avoid all longs
+
+  TRADE NOW  [70% probability]
+  ABB
+  ─────────────────────────────────────────────
+  Current Price  : Rs 7650.0
+  Gap from prev  : -0.1%  (prev Rs 7550.0 | opened Rs 7540.0)
+  Opening Range  : Rs 7505.5 — Rs 7548.0  (0.57% wide)
+  VWAP           : Rs 7620.1  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs 167.03
+
+  TRADE PLAN:
+    Entry trigger  : Rs 7548.05  (break above ORB high)
+    Target 1 (50%) : Rs 7798.6  (+3.3%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 7965.63  (+5.5%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 7505.45  (-0.6%)  [below ORB low]
+    Risk/Reward    : 1:5.93 (T1)  |  1:9.88 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 3 shares
+    Capital needed : Rs 22,644
+    Max loss       : Rs 128  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] VWAP sloping upward
+  INVALIDATIONS:
+    [-] Nifty broke its own ORB low — avoid all longs
+
+  TRADE NOW  [70% probability]
+  POLICYBZR
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1259.0
+  Gap from prev  : -0.1%  (prev Rs 1239.0 | opened Rs 1238.0)
+  Opening Range  : Rs 1230.0 — Rs 1241.1  (0.9% wide)
+  VWAP           : Rs 1247.52  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs 45.86
+
+  TRADE PLAN:
+    Entry trigger  : Rs 1241.15  (break above ORB high)
+    Target 1 (50%) : Rs 1309.94  (+5.5%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 1355.79  (+9.2%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1229.95  (-0.9%)  [below ORB low]
+    Risk/Reward    : 1:6.16 (T1)  |  1:10.27 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 20 shares
+    Capital needed : Rs 24,823
+    Max loss       : Rs 224  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] VWAP sloping upward
+  INVALIDATIONS:
+    [-] Nifty broke its own ORB low — avoid all longs
+
+  TRADE NOW  [70% probability]
+  TORNTPOWER
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1208.0
+  Gap from prev  : -0.1%  (prev Rs 1170.4 | opened Rs 1168.8)
+  Opening Range  : Rs 1157.4 — Rs 1172.9  (1.34% wide)
+  VWAP           : Rs 1188.71  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs 29.56
+
+  TRADE PLAN:
+    Entry trigger  : Rs 1172.95  (break above ORB high)
+    Target 1 (50%) : Rs 1217.29  (+3.8%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 1246.85  (+6.3%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1157.35  (-1.3%)  [below ORB low]
+    Risk/Reward    : 1:2.84 (T1)  |  1:4.74 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 21 shares
+    Capital needed : Rs 24,632
+    Max loss       : Rs 328  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] VWAP sloping upward
+  INVALIDATIONS:
+    [-] Nifty broke its own ORB low — avoid all longs
+
+=================================================================
+  WATCH — Set Price Alert at Entry Trigger
+=================================================================
+  WATCH — near breakout  [70% probability]
+  DIVISLAB
+  ─────────────────────────────────────────────
+  Current Price  : Rs 13220.0
+  Gap from prev  : +0.1%  (prev Rs 12954.0 | opened Rs 12974.0)
+  Opening Range  : Rs 12974.0 — Rs 13159.0  (1.43% wide)
+  VWAP           : Rs 13171.85  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 292.98
+
+  TRADE PLAN:
+    Entry trigger  : Rs 13159.05  (break above ORB high)
+    Target 1 (50%) : Rs 13598.52  (+3.3%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 13891.5  (+5.6%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 12973.95  (-1.4%)  [below ORB low]
+    Risk/Reward    : 1:2.37 (T1)  |  1:3.95 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 1 shares
+    Capital needed : Rs 13,159
+    Max loss       : Rs 185  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+  INVALIDATIONS:
+    [-] Nifty broke its own ORB low — avoid all longs
+
+  WATCH — near breakout  [70% probability]
+  ITC
+  ─────────────────────────────────────────────
+  Current Price  : Rs 297.75
+  Gap from prev  : -0.0%  (prev Rs 297.2 | opened Rs 297.15)
+  Opening Range  : Rs 295.0 — Rs 297.5  (0.85% wide)
+  VWAP           : Rs 297.29  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 6.06
+
+  TRADE PLAN:
+    Entry trigger  : Rs 297.55  (break above ORB high)
+    Target 1 (50%) : Rs 306.63  (+3.0%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 312.69  (+5.1%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 294.95  (-0.9%)  [below ORB low]
+    Risk/Reward    : 1:3.51 (T1)  |  1:5.85 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 84 shares
+    Capital needed : Rs 24,994
+    Max loss       : Rs 218  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+  INVALIDATIONS:
+    [-] Nifty broke its own ORB low — avoid all longs
+
+=================================================================
+  WAIT — No Signal Yet
+=================================================================
+  BHEL  [60%]  |  Rs 451.8  |  ORB: 447.8—451.4  |  VWAP: 453.68
+    [~] Broke ORB but below VWAP — weak breakout, wait for VWAP reclaim
+  SIEMENS  [50%]  |  Rs 3782.0  |  ORB: 3752.2—3778.5  |  VWAP: 3776.22
+    [~] Inside opening range — direction not confirmed yet
+
+=================================================================
+  SKIP — No Valid Setup
+=================================================================
+  SUNPHARMA  [60%]  |  Rs 2165.2
+    [-] Nifty broke its own ORB low — avoid all longs
+  RBLBANK  [60%]  |  Rs 412.45
+    [-] Nifty broke its own ORB low — avoid all longs
+  APOLLOHOSP  [50%]  |  Rs 9460.0
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Stock broke below ORB low — setup invalidated
+    [-] Below VWAP with no breakout — no valid long
+  ICICIBANK  [50%]  |  Rs 1640.6
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Stock broke below ORB low — setup invalidated
+    [-] Below VWAP with no breakout — no valid long
+  IOC  [40%]  |  Rs 146.93
+    [-] Nifty broke its own ORB low — avoid all longs
+  EICHERMOT  [40%]  |  Rs 8400.0
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Stock broke below ORB low — setup invalidated
+    [-] Below VWAP with no breakout — no valid long
+  M&M  [40%]  |  Rs 3434.0
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Stock broke below ORB low — setup invalidated
+    [-] Below VWAP with no breakout — no valid long
+
+=================================================================
+  TRADE MANAGEMENT RULES:
+  1. Enter only on TRADE NOW — price must cross entry trigger
+  2. Confirm with volume spike at breakout candle
+  3. Sell 50% at Target 1 — move stop to entry (risk-free)
+  4. Trail stop below each new higher low for Target 2
+  5. Exit 100% if any 5-min candle closes below VWAP
+  6. Exit 100% if Nifty breaks its opening range low
+  7. No new entries after 1:30pm IST
+  8. Max 3 trades per day
+=================================================================
