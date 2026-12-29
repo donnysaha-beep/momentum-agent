@@ -1,0 +1,529 @@
+=================================================================
+  EVENING RESEARCH REPORT v2 (NSE) — December 29, 2026
+=================================================================
+
+MARKET REGIME: NEUTRAL
+  Nifty 50: Rs25390.65  1D: +0.4%  1W: -1.3%  1M: -1.9%  3M: +8.4%
+
+Ticker             Price      1D      1M    RS-1M    RSI   Ext Verdict       
+---------------------------------------------------------------------------
+ITC            Rs     nan    nan%    nan%     nan%   48.9  0.0x   WATCH NOW
+M&M            Rs     nan    nan%    nan%     nan%   54.3  0.0x   WATCH NOW
+DIVISLAB       Rs     nan    nan%    nan%     nan%   69.0  0.0x   WATCH
+ABB            Rs     nan    nan%    nan%     nan%   62.5  0.0x   WATCH
+IOC            Rs     nan    nan%    nan%     nan%   56.8  0.0x   WATCH
+APOLLOHOSP     Rs     nan    nan%    nan%     nan%   61.4  0.0x   WATCH
+EICHERMOT      Rs     nan    nan%    nan%     nan%   64.3  0.0x   WATCH
+POLICYBZR      Rs     nan    nan%    nan%     nan%   59.3  0.0x   WATCH
+SUNPHARMA      Rs     nan    nan%    nan%     nan%   71.2  0.0x   WATCH
+BHEL           Rs     nan    nan%    nan%     nan%   60.4  0.0x   WATCH
+TORNTPOWER     Rs     nan    nan%    nan%     nan%   48.9  0.0x   WATCH
+JSWSTEEL       Rs     nan    nan%    nan%     nan%   48.7  0.0x   WATCH
+ICICIBANK      Rs     nan    nan%    nan%     nan%   56.0  0.0x   WATCH
+SIEMENS        Rs     nan    nan%    nan%     nan%   56.7  0.0x   WATCH
+RBLBANK        Rs     nan    nan%    nan%     nan%   55.3  0.0x   WAIT
+
+=================================================================
+  FULL DETAIL
+=================================================================
+
+  ITC — ITC Limited
+  Consumer Defensive | Rs3.7T | P/E: 19.738409
+  Price: Rsnan  |  52w range: Rs255.0 — Rs384.26
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.4%  -> RS: nan%
+    1W:  nan%  vs Nifty -1.3%
+    1M:  nan%  vs Nifty -1.9%  -> RS: nan%
+    3M:  nan%  vs Nifty +8.4%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 48.9  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.98x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+
+-----------------------------------------------------------------
+
+  M&M — Mahindra & Mahindra Limited
+  Consumer Cyclical | Rs4.2T | P/E: 20.024326
+  Price: Rsnan  |  52w range: Rs2751.2 — Rs3762.88
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.4%  -> RS: nan%
+    1W:  nan%  vs Nifty -1.3%
+    1M:  nan%  vs Nifty -1.9%  -> RS: nan%
+    3M:  nan%  vs Nifty +8.4%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 54.3  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.73x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Mars, Danone partner on regenerative dairy for ice cream and yogurt
+    * Mars Finds Surprising Value in Personalized M&M’s
+    * How Mars Is Innovating With and For Consumers | WSJLI
+    * Mars Bought Pringles And Cheez-It in a $36B Deal. Now Plans To Open 4 Pet Hospitals As Part Of $1.4B U.S. Expansion
+    * Mahindra & Mahindra Ltd (MAHMF) (Q2 2027) Earnings Call Highlights: Revenue and Profit Jump ...
+
+-----------------------------------------------------------------
+
+  DIVISLAB — Divi's Laboratories Limited
+  Healthcare | Rs3.5T | P/E: 104.57665
+  Price: Rsnan  |  52w range: Rs5797.09 — Rs12954.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.4%  -> RS: nan%
+    1W:  nan%  vs Nifty -1.3%
+    1M:  nan%  vs Nifty -1.9%  -> RS: nan%
+    3M:  nan%  vs Nifty +8.4%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 69.0  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 1.54x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * What Divi's Laboratories Holders Bought Into Before A 103% Run
+    * Divi's Laboratories Is Up 82%, But The Story Isn't Finished
+    * Divi's Laboratories Ltd (BOM:532488) (Q2 2027) Earnings Call Highlights: Profit Surges 64% as ...
+    * Missed Divi's Laboratories' Rally? Here's What Holders Saw
+    * 3 Indian Export Stocks Retail Investors Are Watching For Dollar Earnings
+
+-----------------------------------------------------------------
+
+  ABB — ABB India Limited
+  Industrials | Rs1.6T | P/E: 101.96366
+  Price: Rsnan  |  52w range: Rs4618.03 — Rs7710.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.4%  -> RS: nan%
+    1W:  nan%  vs Nifty -1.3%
+    1M:  nan%  vs Nifty -1.9%  -> RS: nan%
+    3M:  nan%  vs Nifty +8.4%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 62.5  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.78x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * ABB India Ltd (BOM:500002) (Q3 2026) Earnings Call Highlights: Orders Surge 56% to ?4,700 Crore ...
+
+-----------------------------------------------------------------
+
+  IOC — Indian Oil Corporation Limited
+  Energy | N/A | P/E: 4.2072124
+  Price: Rsnan  |  52w range: Rs125.35 — Rs183.5
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.4%  -> RS: nan%
+    1W:  nan%  vs Nifty -1.3%
+    1M:  nan%  vs Nifty -1.9%  -> RS: nan%
+    3M:  nan%  vs Nifty +8.4%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 56.8  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 2.19x 20-day avg
+    RS 55-day slope: NEGATIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Heavy volume today (2.19x avg) = conviction
+
+  RECENT NEWS:
+    * Repsol, Reliance, ONGC Target 210,000 Bpd at Venezuela's Carabobo
+    * India’s Reliance Joins $7.5 Billion Oil Project in Venezuela
+    * Reliance Industries Stock And 2 Oil Producers Facing China Demand Peak
+    * India Ramps Up Iraqi Oil Purchases as Hormuz Flows Recover
+    * Libya’s NOC and Algerian Sonatrach advance 2027 oil and gas exploration plans
+
+-----------------------------------------------------------------
+
+  APOLLOHOSP — Apollo Hospitals Enterprise Limited
+  Healthcare | Rs1.4T | P/E: 60.4898
+  Price: Rsnan  |  52w range: Rs6776.6 — Rs9628.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.4%  -> RS: nan%
+    1W:  nan%  vs Nifty -1.3%
+    1M:  nan%  vs Nifty -1.9%  -> RS: nan%
+    3M:  nan%  vs Nifty +8.4%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 61.4  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.79x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Nvidia Stock Rises on Dip-Buying: 3 Reasons to Be Optimistic
+    * Quantinuum’s Revenue Triples. What It Really Wants Is Quantum for the Masses.
+    * Apollo Hospitals Enterprise Ltd (BOM:508869) (Q1 2027) Earnings Call Highlights: Revenue Surges ...
+    * Personalised gummies firm Rem3dy Health raises funds for global push
+    * Hijos de Rivera invests in gummies firm Rem3dy Health
+
+-----------------------------------------------------------------
+
+  EICHERMOT — Eicher Motors Limited
+  Consumer Cyclical | Rs2.3T | P/E: 38.62957
+  Price: Rsnan  |  52w range: Rs6517.75 — Rs8460.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.4%  -> RS: nan%
+    1W:  nan%  vs Nifty -1.3%
+    1M:  nan%  vs Nifty -1.9%  -> RS: nan%
+    3M:  nan%  vs Nifty +8.4%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 64.3  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.82x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Eicher Motors Ltd (BOM:505200) Q1 2027 Earnings Call Highlights: Record Revenue and Strategic ...
+    * This Motorcycle Company Just Sold More Bikes Than Harley And Indian Combined. In Just Three Months
+    * Eicher Motors Ltd (BOM:505200) Q4 2026 Earnings Call Highlights: Record Sales and Strategic ...
+    * Eicher Motors Ltd (BOM:505200) Q3 2026 Earnings Call Highlights: Robust Revenue Growth and ...
+
+-----------------------------------------------------------------
+
+  POLICYBZR — PB Fintech Limited
+  Financial Services | Rs588.4B | P/E: 73.03118
+  Price: Rsnan  |  52w range: Rs928.0 — Rs1902.5
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.4%  -> RS: nan%
+    1W:  nan%  vs Nifty -1.3%
+    1M:  nan%  vs Nifty -1.9%  -> RS: nan%
+    3M:  nan%  vs Nifty +8.4%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 59.3  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.71x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * What Investors Got Wrong About PB Fintech (NSEI:POLICYBZR) Before The Drop
+    * Did PB Fintech's Fall Catch You Out? What Investors Missed
+    * Did PB Fintech's Fall Catch You Out? What Bears Saw
+    * Why PB Fintech Fell Even As Profit Rose
+    * Jefferies sees brighter India outlook as credit, capital flows ramp up; removes HDFC Bank in portfolio revamp
+
+-----------------------------------------------------------------
+
+  SUNPHARMA — Sun Pharmaceutical Industries Limited
+  Healthcare | Rs5.2T | P/E: 47.428883
+  Price: Rsnan  |  52w range: Rs1574.92 — Rs2170.8
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.4%  -> RS: nan%
+    1W:  nan%  vs Nifty -1.3%
+    1M:  nan%  vs Nifty -1.9%  -> RS: nan%
+    3M:  nan%  vs Nifty +8.4%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 71.2  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 1.06x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+
+  RECENT NEWS:
+    * 3 Indian Pharma Stocks Investors Are Watching After The India US Trade Deal
+    * Perimeter Group Soars 13% on S&P SmallCap 600 Inclusion
+    * FDA Decision Watch: What Investors Need To Know About Four Upcoming Drug Rulings
+    * Trump Expands Drug Pricing Deals With 9 Pharma Companies, Bringing Total to 26 — RFK Jr. Details 'Very, Very Emotional' Conversations With President
+    * Mid-cap biotechs join Trump’s latest round of drug pricing deals
+
+-----------------------------------------------------------------
+
+  BHEL — Bharat Heavy Electricals Limited
+  Industrials | Rs1.6T | P/E: 54.897217
+  Price: Rsnan  |  52w range: Rs241.72 — Rs464.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.4%  -> RS: nan%
+    1W:  nan%  vs Nifty -1.3%
+    1M:  nan%  vs Nifty -1.9%  -> RS: nan%
+    3M:  nan%  vs Nifty +8.4%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 60.4  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 1.04x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Azad Engineering Ltd (NSE:AZAD) (Q2 2027) Earnings Call Highlights: Record Revenue of Rs 187. ...
+    * thyssenkrupp nucera AG & Co (THYKF) (Q3 2026) Earnings Call Highlights: Strategic Pivot to ...
+    * GE Power India Ltd (BOM:532309) Q3 2026 Earnings Call Highlights: Strong Profit Growth Amid ...
+    * Synergy Green Industries Ltd (BOM:541929) Q3 2026 Earnings Call Highlights: Expansion Plans and ...
+    * Adani secures Japanese funding for India’s green energy corridor
+
+-----------------------------------------------------------------
+
+  TORNTPOWER — Torrent Power Limited
+  Utilities | Rs606.7B | P/E: 25.072886
+  Price: Rsnan  |  52w range: Rs1138.7 — Rs1766.38
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.4%  -> RS: nan%
+    1W:  nan%  vs Nifty -1.3%
+    1M:  nan%  vs Nifty -1.9%  -> RS: nan%
+    3M:  nan%  vs Nifty +8.4%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 48.9  |  Days above SMA50 (last 20): 0/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 2.26x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+    [+] Heavy volume today (2.26x avg) = conviction
+    [~] Weak trend (only {days_above_50}/20 days above SMA50)
+
+  RECENT NEWS:
+    * Torrent Green Energy commissions 322MWp of solar projects in India
+    * Torrent Power Ltd (BOM:532779) Q4 2026 Earnings Call Highlights: Navigating Challenges with ...
+    * Torrent Power Ltd (BOM:532779) Q3 2026 Earnings Call Highlights: Strong PBT Growth and ...
+
+-----------------------------------------------------------------
+
+  JSWSTEEL — JSW Steel Limited
+  Basic Materials | Rs3.2T | P/E: 11.287121
+  Price: Rsnan  |  52w range: Rs1086.36 — Rs1358.6
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.4%  -> RS: nan%
+    1W:  nan%  vs Nifty -1.3%
+    1M:  nan%  vs Nifty -1.9%  -> RS: nan%
+    3M:  nan%  vs Nifty +8.4%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 48.7  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.96x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * What JSW Steel Doubters Got Wrong
+
+-----------------------------------------------------------------
+
+  ICICIBANK — ICICI Bank Limited
+  Financial Services | Rs11.8T | P/E: 20.165787
+  Price: Rsnan  |  52w range: Rs1195.82 — Rs1685.1
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.4%  -> RS: nan%
+    1W:  nan%  vs Nifty -1.3%
+    1M:  nan%  vs Nifty -1.9%  -> RS: nan%
+    3M:  nan%  vs Nifty +8.4%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 56.0  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.9x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Why Oil Prices Could Remain Stubbornly High in 2027
+    * Top Research Reports for Amazon, Morgan Stanley & Applied Materials
+    * Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading
+    * Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Tuesday Trading
+    * The Zacks Analyst Blog Highlights ICICI Bank, ParkerHannifin and Quanta Services
+
+-----------------------------------------------------------------
+
+  SIEMENS — Siemens Limited
+  Industrials | Rs1.4T | P/E: 91.725136
+  Price: Rsnan  |  52w range: Rs2834.67 — Rs4114.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.4%  -> RS: nan%
+    1W:  nan%  vs Nifty -1.3%
+    1M:  nan%  vs Nifty -1.9%  -> RS: nan%
+    3M:  nan%  vs Nifty +8.4%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 56.7  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.3x 20-day avg
+    RS 55-day slope: NEGATIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * Siemens Ltd (BOM:500550) (Q2 2027) Earnings Call Highlights: Record INR470 Billion Order ...
+    * Siemens Ltd (BOM:500550) (Q2 2027) Earnings Call Highlights: Record INR470 Billion Order ...
+    * Siemens Ltd (BOM:500550) Q4 2026 Earnings Call Highlights: Strong Order Growth Amid ...
+
+-----------------------------------------------------------------
+
+  RBLBANK — RBL Bank Limited
+  Financial Services | Rs640.8B | P/E: 29.783392
+  Price: Rsnan  |  52w range: Rs287.85 — Rs428.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.4%  -> RS: nan%
+    1W:  nan%  vs Nifty -1.3%
+    1M:  nan%  vs Nifty -1.9%  -> RS: nan%
+    3M:  nan%  vs Nifty +8.4%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 55.3  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: EXPANDING
+    Volume today: 0.91x 20-day avg
+    RS 55-day slope: NEGATIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WAIT
+
+  RECENT NEWS:
+    * RBI sanctions amalgamation of Emirates NBD India branches with RBL Bank
+    * BofA to take 49.9% stake in Jio Credit for $1.9 billion in India push
+    * Emirates NBD receives all approvals for majority stake acquisition in RBL Bank
+    * RBL Bank Ltd (BOM:540065) Q4 2026 Earnings Call Highlights: Strong Growth in Advances and ...
+    * Reserve Bank of India clears Emirates NBD’s stake purchase in RBL Bank
+
+-----------------------------------------------------------------
+
+=================================================================
+  VERDICT KEY:
+  WATCH NOW = strong setup, entry conditions met
+  WATCH     = good stock, monitor for entry trigger
+  WAIT      = momentum present but entry not ideal yet
+  AVOID     = overbought or breaking down
+=================================================================
