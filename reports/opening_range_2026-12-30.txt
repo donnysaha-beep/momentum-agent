@@ -1,0 +1,154 @@
+=================================================================
+  OPENING RANGE REPORT v2 — Wednesday, December 30 2026 11:55 AM IST
+=================================================================
+
+NIFTY AT 9:45am: BEARISH
+  Price: 25149.35  |  Gap: +0.4%  |  VWAP: nan
+  ORB: 25285.8 — 25475.25
+  *** WARNING ***
+    [-] Nifty broke below opening range low — avoid longs
+
+REGIME: NEUTRAL  |  POSITION SIZE: HALF SIZE (Rs 25,000/trade)
+
+SUMMARY: 3 TRADE NOW | 0 WATCH | 0 WAIT | 12 SKIP
+
+=================================================================
+  *** TRADE NOW ***
+=================================================================
+  TRADE NOW  [80% probability]
+  DMART
+  ─────────────────────────────────────────────
+  Current Price  : Rs 3501.0
+  Gap from prev  : +0.2%  (prev Rs 3409.5 | opened Rs 3415.7)
+  Opening Range  : Rs 3415.7 — Rs 3488.4  (2.13% wide)
+  VWAP           : Rs 3484.25  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs 78.95
+
+  TRADE PLAN:
+    Entry trigger  : Rs 3488.45  (break above ORB high)
+    Target 1 (50%) : Rs 3606.88  (+3.4%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 3685.83  (+5.7%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 3415.65  (-2.1%)  [below ORB low]
+    Risk/Reward    : 1:1.62 (T1)  |  1:2.71 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 7 shares
+    Capital needed : Rs 24,419
+    Max loss       : Rs 510  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] VWAP sloping upward
+  INVALIDATIONS:
+    [-] Nifty broke its own ORB low — avoid all longs
+
+  TRADE NOW  [70% probability]
+  NYKAA
+  ─────────────────────────────────────────────
+  Current Price  : Rs 383.0
+  Gap from prev  : -0.2%  (prev Rs 374.0 | opened Rs 373.15)
+  Opening Range  : Rs 373.15 — Rs 378.2  (1.35% wide)
+  VWAP           : Rs 381.96  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs 9.41
+
+  TRADE PLAN:
+    Entry trigger  : Rs 378.25  (break above ORB high)
+    Target 1 (50%) : Rs 392.37  (+3.7%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 401.78  (+6.2%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 373.1  (-1.4%)  [below ORB low]
+    Risk/Reward    : 1:2.74 (T1)  |  1:4.57 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 66 shares
+    Capital needed : Rs 24,964
+    Max loss       : Rs 340  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] VWAP sloping upward
+  INVALIDATIONS:
+    [-] Nifty broke its own ORB low — avoid all longs
+
+  TRADE NOW  [70% probability]
+  SUNPHARMA
+  ─────────────────────────────────────────────
+  Current Price  : Rs 2167.0
+  Gap from prev  : -0.4%  (prev Rs 2167.5 | opened Rs 2159.5)
+  Opening Range  : Rs 2144.9 — Rs 2165.0  (0.94% wide)
+  VWAP           : Rs 2156.36  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs 43.75
+
+  TRADE PLAN:
+    Entry trigger  : Rs 2165.05  (break above ORB high)
+    Target 1 (50%) : Rs 2230.67  (+3.0%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 2274.42  (+5.0%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 2144.85  (-0.9%)  [below ORB low]
+    Risk/Reward    : 1:3.26 (T1)  |  1:5.43 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 11 shares
+    Capital needed : Rs 23,816
+    Max loss       : Rs 222  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] VWAP sloping upward
+  INVALIDATIONS:
+    [-] Nifty broke its own ORB low — avoid all longs
+
+=================================================================
+  SKIP — No Valid Setup
+=================================================================
+  IDFCFIRSTB  [70%]  |  Rs 81.1
+    [-] Nifty broke its own ORB low — avoid all longs
+  ABB  [70%]  |  Rs 7537.5
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Stock broke below ORB low — setup invalidated
+  POLICYBZR  [60%]  |  Rs 1270.6
+    [-] Nifty broke its own ORB low — avoid all longs
+  DIVISLAB  [50%]  |  Rs 13287.0
+    [-] Nifty broke its own ORB low — avoid all longs
+  EICHERMOT  [50%]  |  Rs 8434.0
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Below VWAP with no breakout — no valid long
+  KOTAKBANK  [50%]  |  Rs 519.0
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Below VWAP with no breakout — no valid long
+  ICICIBANK  [50%]  |  Rs 1635.9
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Stock broke below ORB low — setup invalidated
+    [-] Below VWAP with no breakout — no valid long
+  BAJFINANCE  [40%]  |  Rs 1081.5
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Stock broke below ORB low — setup invalidated
+    [-] Below VWAP with no breakout — no valid long
+  TRENT  [40%]  |  Rs 3325.1
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Below VWAP with no breakout — no valid long
+  BANDHANBNK  [40%]  |  Rs 148.3
+    [-] Nifty broke its own ORB low — avoid all longs
+  APOLLOHOSP  [30%]  |  Rs 9499.5
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Below VWAP with no breakout — no valid long
+  HAL  [30%]  |  Rs 5417.0
+    [-] Nifty broke its own ORB low — avoid all longs
+    [-] Stock broke below ORB low — setup invalidated
+    [-] Below VWAP with no breakout — no valid long
+
+=================================================================
+  TRADE MANAGEMENT RULES:
+  1. Enter only on TRADE NOW — price must cross entry trigger
+  2. Confirm with volume spike at breakout candle
+  3. Sell 50% at Target 1 — move stop to entry (risk-free)
+  4. Trail stop below each new higher low for Target 2
+  5. Exit 100% if any 5-min candle closes below VWAP
+  6. Exit 100% if Nifty breaks its opening range low
+  7. No new entries after 1:30pm IST
+  8. Max 3 trades per day
+=================================================================
