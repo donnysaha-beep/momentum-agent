@@ -1,0 +1,54 @@
+=================================================================
+  PERFORMANCE AUDIT — Wednesday, December 30 2026
+  Layer 3 | 08:03 PM IST
+=================================================================
+
+TODAY'S SUMMARY:
+  Good Wins       : 0
+  Good Losses     : 1
+  False Positives : 2
+  Valid Skips     : 0
+  Missed Trades   : 0
+
+TRADE-BY-TRADE BREAKDOWN:
+-----------------------------------------------------------------
+  [FP]         DMART        | Verdict: TRADE NOW
+               Entry: Rs 3488.45 | Stop: Rs 3415.65 | T1: Rs 3606.88
+               EOD: O:3415.699951171875 H:3512.5 L:3415.699951171875 C:3501.0
+               Triggered but no target/stop hit — closed at Rs 3501.0 (+0.4%)
+
+  [FP]         NYKAA        | Verdict: TRADE NOW
+               Entry: Rs 378.25 | Stop: Rs 373.1 | T1: Rs 392.37
+               EOD: O:373.1499938964844 H:384.8999938964844 L:373.1499938964844 C:383.0
+               Triggered but no target/stop hit — closed at Rs 383.0 (+1.3%)
+
+  [LOSS]       SUNPHARMA    | Verdict: TRADE NOW
+               Entry: Rs 2165.05 | Stop: Rs 2144.85 | T1: Rs 2230.67
+               EOD: O:2159.5 H:2168.10009765625 L:2136.199951171875 C:2167.0
+               Hit stop loss (Rs 2144.85) — -0.93% (clean stop, system worked)
+
+=================================================================
+  RUNNING PERFORMANCE (111 days tracked)
+=================================================================
+  Total Trades    : 224
+  Win Rate        : 5.8%
+  Good Wins       : 13
+  Good Losses     : 65
+  False Positives : 146
+  Valid Skips     : 28
+  Missed Trades   : 374
+
+SYSTEM CALIBRATION NOTES:
+  Win rate low. Review regime filter — may be trading in wrong conditions.
+  High false positives — add VWAP reclaim confirmation before entry.
+  Many missed trades — entry trigger may be set too high above ORB.
+
+=================================================================
+  OUTCOME KEY:
+  GOOD_WIN      = Signal triggered, hit Target 1 or better
+  GOOD_LOSS     = Signal triggered, stop hit cleanly — system worked
+  FALSE_POSITIVE= Triggered but reversed without hitting SL
+  VALID_SKIP    = Correctly avoided a bad setup
+  MISSED_TRADE  = Did not trigger but setup would have worked
+  FALSE_NEGATIVE= Incorrectly skipped a winning setup
+=================================================================
