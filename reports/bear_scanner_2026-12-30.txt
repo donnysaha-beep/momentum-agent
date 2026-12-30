@@ -1,0 +1,205 @@
+=================================================================
+  BEAR SCANNER — Wednesday, December 30 2026 12:09 PM IST
+  Short-side signals for NSE India
+=================================================================
+
+NIFTY AT 10:00am: BEARISH
+  Price: 25149.35  |  Gap: +0.4%  |  VWAP: nan
+  ORB: 25285.8 — 25475.25
+  *** Nifty broke ORB low — bearish breadth confirmed ***
+
+REGIME: NEUTRAL  |  SHORT SIZE: REDUCED SHORT SIZE (Rs 25,000/trade)
+
+SUMMARY: 3 SHORT NOW | 2 WATCH SHORT | 1 WAIT | 9 SKIP
+
+=================================================================
+  *** SHORT NOW ***
+=================================================================
+  SHORT NOW  [80% probability]
+  ICICIBANK
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1635.9
+  Gap from prev  : +0.4%  (prev Rs 1640.6 | opened Rs 1647.0)
+  Opening Range  : Rs 1643.0 — Rs 1659.0  (0.96% wide)
+  VWAP           : Rs 1640.12  (BELOW, sloping DOWN)
+  Volume         : EXPANDING
+  RSI (daily)    : 43.8
+  ATR (daily)    : Rs 32.15
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 1642.95  (break BELOW ORB low)
+    Target 1 (50%) : Rs 1594.73  (-2.9%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 1562.58  (-4.9%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1659.05  (+1.0%)  [above ORB high]
+    Risk/Reward    : 1:2.99 (T1)  |  1:4.99 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 15 shares
+    Capital needed : Rs 24,644  (margin)
+    Max loss       : Rs 242  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Broke ORB low with VWAP rejection
+    [+] Volume expanding — conviction confirmed
+    [+] Making lower lows — bearish continuation
+    [+] VWAP sloping downward
+
+  SHORT NOW  [70% probability]
+  BAJFINANCE
+  ─────────────────────────────────────────────
+  Current Price  : Rs 1081.5
+  Gap from prev  : -0.1%  (prev Rs 1084.5 | opened Rs 1083.0)
+  Opening Range  : Rs 1083.0 — Rs 1107.3  (2.19% wide)
+  VWAP           : Rs 1090.52  (BELOW, sloping DOWN)
+  Volume         : WEAK
+  RSI (daily)    : 56.9
+  ATR (daily)    : Rs 27.52
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 1082.95  (break BELOW ORB low)
+    Target 1 (50%) : Rs 1041.67  (-3.8%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 1014.15  (-6.3%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 1107.35  (+2.2%)  [above ORB high]
+    Risk/Reward    : 1:1.69 (T1)  |  1:2.82 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 23 shares
+    Capital needed : Rs 24,908  (margin)
+    Max loss       : Rs 561  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Broke ORB low with VWAP rejection
+    [~] Volume weak — keep position size at minimum
+
+  SHORT NOW  [70% probability]
+  HAL
+  ─────────────────────────────────────────────
+  Current Price  : Rs 5417.0
+  Gap from prev  : -0.1%  (prev Rs 5451.0 | opened Rs 5446.5)
+  Opening Range  : Rs 5436.0 — Rs 5480.0  (0.8% wide)
+  VWAP           : Rs 5426.01  (BELOW, sloping DOWN)
+  Volume         : WEAK
+  RSI (daily)    : 42.7
+  ATR (daily)    : Rs 154.68
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 5435.95  (break BELOW ORB low)
+    Target 1 (50%) : Rs 5203.93  (-4.3%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 5049.25  (-7.1%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 5480.05  (+0.8%)  [above ORB high]
+    Risk/Reward    : 1:5.27 (T1)  |  1:8.78 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 4 shares
+    Capital needed : Rs 21,744  (margin)
+    Max loss       : Rs 176  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Broke ORB low with VWAP rejection
+    [~] Volume weak — keep position size at minimum
+
+=================================================================
+  WATCH SHORT — Set Price Alert at Entry Trigger
+=================================================================
+  WATCH SHORT — near breakdown  [60% probability]
+  KOTAKBANK
+  ─────────────────────────────────────────────
+  Current Price  : Rs 519.0
+  Gap from prev  : +0.6%  (prev Rs 515.55 | opened Rs 518.75)
+  Opening Range  : Rs 516.65 — Rs 522.45  (1.11% wide)
+  VWAP           : Rs 520.07  (BELOW, sloping DOWN)
+  Volume         : EXPANDING
+  RSI (daily)    : 43.9
+  ATR (daily)    : Rs 11.33
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 516.6  (break BELOW ORB low)
+    Target 1 (50%) : Rs 499.61  (-3.3%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 488.28  (-5.5%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 522.5  (+1.1%)  [above ORB high]
+    Risk/Reward    : 1:2.89 (T1)  |  1:4.81 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 48 shares
+    Capital needed : Rs 24,797  (margin)
+    Max loss       : Rs 283  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Below VWAP — distribution confirmed
+    [~] Within 0.5% of ORB low (Rs 516.6500244140625) — set alert
+
+  WATCH SHORT — near breakdown  [50% probability]
+  EICHERMOT
+  ─────────────────────────────────────────────
+  Current Price  : Rs 8434.0
+  Gap from prev  : +0.2%  (prev Rs 8400.0 | opened Rs 8415.0)
+  Opening Range  : Rs 8397.0 — Rs 8486.0  (1.05% wide)
+  VWAP           : Rs 8439.53  (BELOW, sloping DOWN)
+  Volume         : WEAK
+  RSI (daily)    : 57.7
+  ATR (daily)    : Rs 161.24
+
+  SHORT TRADE PLAN:
+    Entry trigger  : Rs 8396.95  (break BELOW ORB low)
+    Target 1 (50%) : Rs 8155.09  (-2.9%)  [1.5x ATR] — cover half here
+    Target 2 (50%) : Rs 7993.85  (-4.8%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 8486.05  (+1.1%)  [above ORB high]
+    Risk/Reward    : 1:2.72 (T1)  |  1:4.53 (T2)
+
+  POSITION SIZE (NEUTRAL regime):
+    Qty            : 2 shares
+    Capital needed : Rs 16,794  (margin)
+    Max loss       : Rs 178  (if stop hit)
+
+  WHY THIS SHORT:
+    [+] Below VWAP — distribution confirmed
+    [~] Within 0.5% of ORB low (Rs 8397.0) — set alert
+
+=================================================================
+  WAIT — No Short Signal Yet
+=================================================================
+  ABB  [70%]  |  Rs 7537.5  |  ORB: 7610.0—7661.0  |  VWAP: 7532.45
+    [~] Broke ORB low but reclaimed VWAP — wait for VWAP rejection
+
+=================================================================
+  SKIP — No Valid Short Setup
+=================================================================
+  APOLLOHOSP  [60%]  |  Rs 9499.5
+    [-] Stock holding above ORB low — no breakdown yet
+  TRENT  [50%]  |  Rs 3325.1
+    [-] Stock holding above ORB low — no breakdown yet
+  SUNPHARMA  [50%]  |  Rs 2167.0
+    [-] Stock holding above ORB low — no breakdown yet
+    [-] Above VWAP — no institutional selling confirmed
+  DIVISLAB  [40%]  |  Rs 13287.0
+    [-] Stock holding above ORB low — no breakdown yet
+    [-] Above VWAP — no institutional selling confirmed
+  NYKAA  [40%]  |  Rs 383.0
+    [-] Stock holding above ORB low — no breakdown yet
+    [-] Above VWAP — no institutional selling confirmed
+  IDFCFIRSTB  [40%]  |  Rs 81.1
+    [-] Stock holding above ORB low — no breakdown yet
+    [-] Above VWAP — no institutional selling confirmed
+  POLICYBZR  [40%]  |  Rs 1270.6
+    [-] Stock holding above ORB low — no breakdown yet
+    [-] Above VWAP — no institutional selling confirmed
+  DMART  [40%]  |  Rs 3501.0
+    [-] Stock holding above ORB low — no breakdown yet
+    [-] Above VWAP — no institutional selling confirmed
+  BANDHANBNK  [20%]  |  Rs 148.3
+    [-] Stock holding above ORB low — no breakdown yet
+    [-] Above VWAP — no institutional selling confirmed
+
+=================================================================
+  SHORT TRADE MANAGEMENT RULES:
+  1. Short only on SHORT NOW — price must cross BELOW entry trigger
+  2. Confirm with volume expansion on breakdown candle
+  3. Cover 50% at Target 1 — move stop to entry (risk-free)
+  4. Trail stop above each new lower high for Target 2
+  5. Cover 100% if any 5-min candle CLOSES ABOVE VWAP
+  6. Cover 100% if Nifty breaks ABOVE its opening range HIGH
+  7. No new short entries after 1:30pm IST
+  8. Max 3 short trades per day
+  9. Never short a stock with RSI below 25 — bounce risk
+ 10. Need F&O/MIS margin — activate intraday short on Groww
+=================================================================
