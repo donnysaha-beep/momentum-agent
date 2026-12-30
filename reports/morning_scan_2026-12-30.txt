@@ -1,0 +1,183 @@
+=================================================================
+  MOMENTUM SCANNER v2 (NSE) — Wednesday, December 30 2026 09:40 AM
+=================================================================
+
+MARKET REGIME: NEUTRAL [SELECTIVE]
+  Nifty 50:  Rs25047.65  | Today: -0.9%  | 1W: -1.6%
+  EMA20: BELOW  | EMA50: ABOVE
+  India VIX: 13.47  (+2.8%)
+
+SECTOR PERFORMANCE (today avg):
+  Leading : NewEconomy (+1.9%) | IT (+0.1%) | Consumer (-0.0%)
+  Lagging : Electricals (-2.9%) | Metals (-3.4%) | Finance (-5.0%)
+
+Found 66 momentum stocks → 21 pass regime filter.
+
+#    Ticker           Price    Day%    RSI    Vol   52wH%     RS   Ext  Score  Grade
+--------------------------------------------------------------------------------
+1    DIVISLAB     Rs 13194.0   -0.5%   71.3   2.9x   -0.4%   +0.5%  1.3x   10/10   A+
+2    NYKAA        Rs   383.5   +2.5%   60.0   2.2x   -0.4%   +3.4%  1.0x    8/10   A+
+3    APOLLOHOSP   Rs  9548.0   +0.9%   63.5   0.4x   -0.8%   +1.8%  0.6x    8/10   A+
+4    EICHERMOT    Rs  8423.5   +0.3%   62.6   0.6x   -0.4%   +1.2%  0.7x    8/10   A+
+5    KOTAKBANK    Rs   517.1   +0.2%   56.8   0.8x   -2.4%   +1.1% -0.1x    8/10   A+
+6    BAJFINANCE   Rs  1086.0   -0.4%   52.0   1.1x   -6.3%   +0.5%  0.1x    8/10   A+
+7    IDFCFIRSTB   Rs    81.2   +2.4%   47.5   2.5x   -8.7%   +3.3% -0.6x    7/10   A
+8    TRENT        Rs  3312.1   +1.5%   59.6   1.1x  -22.5%   +2.4%  0.6x    7/10   A
+9    POLICYBZR    Rs  1264.8   -0.0%   62.9   1.0x  -32.9%   +0.9%  0.9x    7/10   A
+10   SUNPHARMA    Rs  2163.2   -0.2%   71.8   1.0x   -0.4%   +0.7%  3.0x    7/10   A
+11   ICICIBANK    Rs  1629.6   -0.8%   51.9   0.4x   -3.3%   +0.1% -0.6x    7/10   A
+12   HAL          Rs  5409.5   -0.8%   50.0   0.7x   -6.1%   +0.1% -0.8x    7/10   A
+13   ABB          Rs  7494.0   -1.8%   56.6   1.0x   -2.8%   -0.9%  0.1x    7/10   A
+14   DMART        Rs  3491.9   +2.4%   50.2   1.6x  -24.6%   +3.3% -0.2x    6/10   A
+15   BANDHANBNK   Rs   146.9   +1.2%   35.5   2.5x  -31.6%   +2.1% -1.5x    6/10   A
+16   IOC          Rs   145.2   +0.8%   59.6   0.9x  -19.2%   +1.7%  1.0x    6/10   A
+17   TORNTPOWER   Rs  1212.4   +0.7%   58.9   2.4x  -31.4%   +1.6%  1.4x    6/10   A
+18   TITAN        Rs  4769.7   -0.1%   52.3   0.6x   -7.7%   +0.8%  0.3x    6/10   A
+19   AXISBANK     Rs  1389.5   -0.4%   47.9   0.5x   -5.3%   +0.5% -1.1x    6/10   A
+20   ULTRACEMCO   Rs 11668.0   -0.4%   39.6   1.0x   -9.8%   +0.5% -1.5x    6/10   A
+21   CIPLA        Rs  1500.2   -0.8%   51.6   0.8x   -5.6%   +0.1% -0.2x    6/10   A
+
+COLUMNS: Day% = today change | RSI | Vol = volume ratio vs 20d avg |
+         52wH% = distance from 52w high | RS = relative to Nifty today |
+         Ext = ATR extension (>2x = overstretched) | Grade: A+/A/B/C
+
+=================================================================
+  DETAIL — TOP 10
+=================================================================
+
+  DIVISLAB (Pharma) — Rs13194.0 | Grade A+ | 10/10
+  52w: Rs5797.09 — Rs13253.0 | ATR: 2.29%/day | Ext: 1.27x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [+] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.5%)
+    [+] Not ATR-extended (1.3x ATR from SMA20)
+    [+] In leading sector (Pharma)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  NYKAA (NewEconomy) — Rs383.5 | Grade A+ | 8/10
+  52w: Rs234.7 — Rs385.0 | ATR: 2.52%/day | Ext: 0.97x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [+] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [-] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+3.4%)
+    [+] Not ATR-extended (1.0x ATR from SMA20)
+    [+] In leading sector (NewEconomy)
+    [-] RS Accelerating (last 10d > prior 10d)
+
+  APOLLOHOSP (Pharma) — Rs9548.0 | Grade A+ | 8/10
+  52w: Rs6776.6 — Rs9628.0 | ATR: 1.81%/day | Ext: 0.6x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+1.8%)
+    [+] Not ATR-extended (0.6x ATR from SMA20)
+    [+] In leading sector (Pharma)
+    [-] RS Accelerating (last 10d > prior 10d)
+
+  EICHERMOT (Auto) — Rs8423.5 | Grade A+ | 8/10
+  52w: Rs6517.75 — Rs8460.0 | ATR: 1.88%/day | Ext: 0.71x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+1.2%)
+    [+] Not ATR-extended (0.7x ATR from SMA20)
+    [+] In leading sector (Auto)
+    [-] RS Accelerating (last 10d > prior 10d)
+
+  KOTAKBANK (Banking) — Rs517.15 | Grade A+ | 8/10
+  52w: Rs352.79 — Rs529.95 | ATR: 2.01%/day | Ext: -0.08x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+1.1%)
+    [+] Not ATR-extended (-0.1x ATR from SMA20)
+    [+] In leading sector (Banking)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  BAJFINANCE (Banking) — Rs1086.0 | Grade A+ | 8/10
+  52w: Rs796.65 — Rs1158.8 | ATR: 2.54%/day | Ext: 0.07x
+    [-] RSI < 55 (weak)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (5-10%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.5%)
+    [+] Not ATR-extended (0.1x ATR from SMA20)
+    [+] In leading sector (Banking)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  IDFCFIRSTB (Banking) — Rs81.2 | Grade A | 7/10
+  52w: Rs58.68 — Rs88.97 | ATR: 2.77%/day | Ext: -0.62x
+    [-] RSI < 55 (weak)
+    [-] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [+] Volume > 1.5x avg
+    [+] Near 52w High (5-10%)
+    [-] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+3.3%)
+    [+] Not ATR-extended (-0.6x ATR from SMA20)
+    [+] In leading sector (Banking)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  TRENT (Consumer) — Rs3312.1 | Grade A | 7/10
+  52w: Rs2193.96 — Rs4272.69 | ATR: 2.52%/day | Ext: 0.6x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [-] Far from 52w High (>10%)
+    [-] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+2.4%)
+    [+] Not ATR-extended (0.6x ATR from SMA20)
+    [+] In leading sector (Consumer)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  POLICYBZR (NewEconomy) — Rs1264.8 | Grade A | 7/10
+  52w: Rs928.0 — Rs1886.3 | ATR: 3.57%/day | Ext: 0.89x
+    [+] RSI 55-75 (ideal zone)
+    [-] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [-] Far from 52w High (>10%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.9%)
+    [+] Not ATR-extended (0.9x ATR from SMA20)
+    [+] In leading sector (NewEconomy)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  SUNPHARMA (Pharma) — Rs2163.2 | Grade A | 7/10
+  52w: Rs1574.92 — Rs2170.8 | ATR: 1.93%/day | Ext: 3.04x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [-] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.7%)
+    [-] Not ATR-extended (3.0x ATR from SMA20)
+    [+] In leading sector (Pharma)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+=================================================================
+  SCORING: 8-10=A+  6-7=A  5=B  <5=C
+  10 criteria (1pt each): RSI zone | MA stack | MACD |
+  Volume | 52w high | RS slope | RS today | Not extended |
+  Sector leader | RS accelerating
+=================================================================
