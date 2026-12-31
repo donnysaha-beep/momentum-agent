@@ -1,0 +1,54 @@
+=================================================================
+  PERFORMANCE AUDIT — Thursday, December 31 2026
+  Layer 3 | 08:25 PM IST
+=================================================================
+
+TODAY'S SUMMARY:
+  Good Wins       : 0
+  Good Losses     : 0
+  False Positives : 1
+  Valid Skips     : 0
+  Missed Trades   : 2
+
+TRADE-BY-TRADE BREAKDOWN:
+-----------------------------------------------------------------
+  [MISSED]     KOTAKBANK    | Verdict: WATCH
+               Entry: Rs 515.9 | Stop: Rs 508.0 | T1: Rs 533.5
+               EOD: O:508.04998779296875 H:519.2999877929688 L:508.04998779296875 C:518.0
+               Entry triggered but no target set — monitor
+
+  [MISSED]     ABB          | Verdict: WATCH
+               Entry: Rs 7550.05 | Stop: Rs 7420.45 | T1: Rs 7805.99
+               EOD: O:7481.0 H:7590.0 L:7395.0 C:7588.0
+               Entry triggered but no target set — monitor
+
+  [FP]         EICHERMOT    | Verdict: TRADE NOW
+               Entry: Rs 8429.55 | Stop: Rs 8270.95 | T1: Rs 8681.06
+               EOD: O:8352.5 H:8520.0 L:8271.0 C:8505.5
+               Triggered but no target/stop hit — closed at Rs 8505.5 (+0.9%)
+
+=================================================================
+  RUNNING PERFORMANCE (112 days tracked)
+=================================================================
+  Total Trades    : 225
+  Win Rate        : 5.8%
+  Good Wins       : 13
+  Good Losses     : 65
+  False Positives : 147
+  Valid Skips     : 28
+  Missed Trades   : 376
+
+SYSTEM CALIBRATION NOTES:
+  Win rate low. Review regime filter — may be trading in wrong conditions.
+  High false positives — add VWAP reclaim confirmation before entry.
+  Many missed trades — entry trigger may be set too high above ORB.
+
+=================================================================
+  OUTCOME KEY:
+  GOOD_WIN      = Signal triggered, hit Target 1 or better
+  GOOD_LOSS     = Signal triggered, stop hit cleanly — system worked
+  FALSE_POSITIVE= Triggered but reversed without hitting SL
+  VALID_SKIP    = Correctly avoided a bad setup
+  MISSED_TRADE  = Did not trigger but setup would have worked
+  FALSE_NEGATIVE= Incorrectly skipped a winning setup
+=================================================================
