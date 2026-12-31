@@ -1,0 +1,106 @@
+=================================================================
+  OPENING RANGE REPORT v2 — Thursday, December 31 2026 12:23 PM IST
+=================================================================
+
+NIFTY AT 9:45am: BEARISH
+  Price: 25258.85  |  Gap: -0.1%  |  VWAP: nan
+  ORB: 25046.0 — 25144.05
+
+REGIME: CAUTION  |  POSITION SIZE: QUARTER SIZE (Rs 12,500/trade)
+
+SUMMARY: 1 TRADE NOW | 2 WATCH | 0 WAIT | 0 SKIP
+
+=================================================================
+  *** TRADE NOW ***
+=================================================================
+  TRADE NOW  [80% probability]
+  KOTAKBANK
+  ─────────────────────────────────────────────
+  Current Price  : Rs 518.0
+  Gap from prev  : +0.3%  (prev Rs 506.3 | opened Rs 508.05)
+  Opening Range  : Rs 508.05 — Rs 515.85  (1.54% wide)
+  VWAP           : Rs 514.02  (ABOVE, sloping UP)
+  Volume         : EXPANDING
+  ATR (daily)    : Rs 11.73
+
+  TRADE PLAN:
+    Entry trigger  : Rs 515.9  (break above ORB high)
+    Target 1 (50%) : Rs 533.5  (+3.4%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 545.23  (+5.7%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 508.0  (-1.5%)  [below ORB low]
+    Risk/Reward    : 1:2.23 (T1)  |  1:3.72 (T2)
+
+  POSITION SIZE (CAUTION regime):
+    Qty            : 24 shares
+    Capital needed : Rs 12,382
+    Max loss       : Rs 190  (if stop hit)
+
+  WHY THIS SETUP:
+    [+] Broke ORB high with VWAP support
+    [+] Volume expanding — conviction confirmed
+    [+] VWAP sloping upward
+
+=================================================================
+  WATCH — Set Price Alert at Entry Trigger
+=================================================================
+  WATCH — near breakout  [70% probability]
+  ABB
+  ─────────────────────────────────────────────
+  Current Price  : Rs 7588.0
+  Gap from prev  : +0.8%  (prev Rs 7421.0 | opened Rs 7481.0)
+  Opening Range  : Rs 7420.5 — Rs 7550.0  (1.75% wide)
+  VWAP           : Rs 7486.05  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 170.63
+
+  TRADE PLAN:
+    Entry trigger  : Rs 7550.05  (break above ORB high)
+    Target 1 (50%) : Rs 7805.99  (+3.4%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 7976.62  (+5.7%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 7420.45  (-1.7%)  [below ORB low]
+    Risk/Reward    : 1:1.97 (T1)  |  1:3.28 (T2)
+
+  POSITION SIZE (CAUTION regime):
+    Qty            : 1 shares
+    Capital needed : Rs 7,550
+    Max loss       : Rs 130  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+
+  WATCH — near breakout  [60% probability]
+  EICHERMOT
+  ─────────────────────────────────────────────
+  Current Price  : Rs 8505.5
+  Gap from prev  : -0.1%  (prev Rs 8362.5 | opened Rs 8352.5)
+  Opening Range  : Rs 8271.0 — Rs 8429.5  (1.92% wide)
+  VWAP           : Rs 8460.25  (ABOVE, sloping UP)
+  Volume         : WEAK
+  ATR (daily)    : Rs 167.67
+
+  TRADE PLAN:
+    Entry trigger  : Rs 8429.55  (break above ORB high)
+    Target 1 (50%) : Rs 8681.06  (+3.0%)  [1.5x ATR] — sell half here
+    Target 2 (50%) : Rs 8848.73  (+5.0%)  [2.5x ATR] — trail stop for rest
+    Stop Loss      : Rs 8270.95  (-1.9%)  [below ORB low]
+    Risk/Reward    : 1:1.59 (T1)  |  1:2.64 (T2)
+
+  POSITION SIZE (CAUTION regime):
+    Qty            : 1 shares
+    Capital needed : Rs 8,430
+    Max loss       : Rs 159  (if stop hit)
+
+    [~] Broke ORB high but VOLUME WEAK — wait for volume to confirm
+    [~] Volume must exceed 20-day avg before entering
+
+=================================================================
+  TRADE MANAGEMENT RULES:
+  1. Enter only on TRADE NOW — price must cross entry trigger
+  2. Confirm with volume spike at breakout candle
+  3. Sell 50% at Target 1 — move stop to entry (risk-free)
+  4. Trail stop below each new higher low for Target 2
+  5. Exit 100% if any 5-min candle closes below VWAP
+  6. Exit 100% if Nifty breaks its opening range low
+  7. No new entries after 1:30pm IST
+  8. Max 3 trades per day
+=================================================================
