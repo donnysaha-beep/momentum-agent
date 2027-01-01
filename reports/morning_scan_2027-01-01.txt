@@ -1,0 +1,76 @@
+=================================================================
+  MOMENTUM SCANNER v2 (NSE) — Friday, January 01 2027 09:58 AM
+=================================================================
+
+MARKET REGIME: CAUTION [REDUCE SIZE]
+  Nifty 50:  Rs25297.05  | Today: -0.1%  | 1W: +0.1%
+  EMA20: BELOW  | EMA50: ABOVE
+  India VIX: 13.3  (-0.6%)
+
+  Trade only A+ grade setups. Reduce position size by 50%.
+
+SECTOR PERFORMANCE (today avg):
+  Leading : Auto (+0.7%) | NewEconomy (+0.7%) | Finance (+0.6%)
+  Lagging : IT (-0.7%) | Infra (-0.9%) | Metals (-1.2%)
+
+Found 53 momentum stocks → 3 pass regime filter.
+
+#    Ticker           Price    Day%    RSI    Vol   52wH%     RS   Ext  Score  Grade
+--------------------------------------------------------------------------------
+1    AXISBANK     Rs  1424.0   +1.6%   57.7   0.6x   -3.0%   +1.6%  0.1x    9/10   A+
+2    DIVISLAB     Rs 13081.0   +0.0%   66.4   0.4x   -1.6%   +0.1%  0.7x    8/10   A+
+3    KOTAKBANK    Rs   518.5   -0.6%   55.7   0.5x   -2.2%   -0.6%  0.1x    8/10   A+
+
+COLUMNS: Day% = today change | RSI | Vol = volume ratio vs 20d avg |
+         52wH% = distance from 52w high | RS = relative to Nifty today |
+         Ext = ATR extension (>2x = overstretched) | Grade: A+/A/B/C
+
+=================================================================
+  DETAIL — TOP 10
+=================================================================
+
+  AXISBANK (Banking) — Rs1424.0 | Grade A+ | 9/10
+  52w: Rs1160.41 — Rs1467.5 | ATR: 1.93%/day | Ext: 0.1x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+1.6%)
+    [+] Not ATR-extended (0.1x ATR from SMA20)
+    [+] In leading sector (Banking)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  DIVISLAB (Pharma) — Rs13081.0 | Grade A+ | 8/10
+  52w: Rs5797.09 — Rs13290.0 | ATR: 2.35%/day | Ext: 0.7x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [+] Outperforming Nifty today (+0.1%)
+    [+] Not ATR-extended (0.7x ATR from SMA20)
+    [-] In leading sector (Pharma)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+  KOTAKBANK (Banking) — Rs518.5 | Grade A+ | 8/10
+  52w: Rs352.79 — Rs529.95 | ATR: 2.16%/day | Ext: 0.08x
+    [+] RSI 55-75 (ideal zone)
+    [+] MA Stack (price>20>50>200)
+    [+] MACD Bullish
+    [-] Volume > 1.5x avg
+    [+] Near 52w High (<5%)
+    [+] RS vs Nifty (55d slope +ve)
+    [-] Outperforming Nifty today (-0.6%)
+    [+] Not ATR-extended (0.1x ATR from SMA20)
+    [+] In leading sector (Banking)
+    [+] RS Accelerating (last 10d > prior 10d)
+
+=================================================================
+  SCORING: 8-10=A+  6-7=A  5=B  <5=C
+  10 criteria (1pt each): RSI zone | MA stack | MACD |
+  Volume | 52w high | RS slope | RS today | Not extended |
+  Sector leader | RS accelerating
+=================================================================
