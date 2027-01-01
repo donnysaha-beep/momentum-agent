@@ -1,0 +1,128 @@
+=================================================================
+  EVENING RESEARCH REPORT v2 (NSE) — January 01, 2027
+=================================================================
+
+MARKET REGIME: BEAR
+  Nifty 50: Rs25309.9  1D: +0.9%  1W: -0.8%  1M: -2.2%  3M: +9.7%
+
+Ticker             Price      1D      1M    RS-1M    RSI   Ext Verdict       
+---------------------------------------------------------------------------
+DIVISLAB       Rs     nan    nan%    nan%     nan%   66.3  0.0x   WATCH NOW
+KOTAKBANK      Rs     nan    nan%    nan%     nan%   58.2  0.0x   WATCH NOW
+AXISBANK       Rs     nan    nan%    nan%     nan%   51.5  0.0x   WATCH
+
+=================================================================
+  FULL DETAIL
+=================================================================
+
+  DIVISLAB — Divi's Laboratories Limited
+  Healthcare | Rs3.5T | P/E: 101.01813
+  Price: Rsnan  |  52w range: Rs5797.09 — Rs13290.0
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.9%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.8%
+    1M:  nan%  vs Nifty -2.2%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.7%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 66.3  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.39x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * What Divi's Laboratories Holders Bought Into Before A 103% Run
+    * Divi's Laboratories Is Up 82%, But The Story Isn't Finished
+    * Divi's Laboratories Ltd (BOM:532488) (Q2 2027) Earnings Call Highlights: Profit Surges 64% as ...
+    * Missed Divi's Laboratories' Rally? Here's What Holders Saw
+    * 3 Indian Export Stocks Retail Investors Are Watching For Dollar Earnings
+
+-----------------------------------------------------------------
+
+  KOTAKBANK — Kotak Mahindra Bank Limited
+  Financial Services | Rs5.2T | P/E: 24.05468
+  Price: Rsnan  |  52w range: Rs352.79 — Rs529.95
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.9%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.8%
+    1M:  nan%  vs Nifty -2.2%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.7%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 58.2  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.53x 20-day avg
+    RS 55-day slope: POSITIVE | RS ACCELERATING
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH NOW
+    [+] RS slope positive (institutional accumulation)
+    [+] RS accelerating (momentum building)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * India calls on PSBs to boost cyber readiness after string of breaches
+    * Kotak wealth arm bets on India’s family succession demand – report
+    * Kotak Mahindra Bank restores digital services after cloud security alert
+    * European Stock Indexes Rise as Tech Rally Extends
+    * CORPWATCH: India clears SBI Mutual Fund for near-10% South Indian Bank stake
+
+-----------------------------------------------------------------
+
+  AXISBANK — Axis Bank Limited
+  Financial Services | Rs4.4T | P/E: 14.851298
+  Price: Rsnan  |  52w range: Rs1160.41 — Rs1467.5
+
+  PERFORMANCE vs NIFTY:
+    1D:  nan%  vs Nifty +0.9%  -> RS: nan%
+    1W:  nan%  vs Nifty -0.8%
+    1M:  nan%  vs Nifty -2.2%  -> RS: nan%
+    3M:  nan%  vs Nifty +9.7%  -> RS: nan%
+    6M:  nan%
+
+  TREND HEALTH:
+    RSI: 51.5  |  Days above SMA50 (last 20): 19/20
+    Daily volatility (ATR%): nan%
+    ATR extension from SMA20: 0x  (HEALTHY)
+    Volatility trend: CONTRACTING (base forming)
+    Volume today: 0.62x 20-day avg
+    RS 55-day slope: POSITIVE
+
+  SUGGESTED STOP LOSS (1.5x ATR): Rsnan (nan%)
+
+  VERDICT: WATCH
+    [+] RS slope positive (institutional accumulation)
+    [+] Volatility contracting (base forming, potential breakout)
+
+  RECENT NEWS:
+    * India calls on PSBs to boost cyber readiness after string of breaches
+    * Bandhan Bank becomes latest Indian lender to flag cyber incident
+    * Walmart-owned Flipkart names Rohit Bhagat as CEO
+    * Jindal Power secures $470m funding for Botswana power project
+    * Here's Where Investors Turned To As They Fled AI Stocks
+
+-----------------------------------------------------------------
+
+=================================================================
+  VERDICT KEY:
+  WATCH NOW = strong setup, entry conditions met
+  WATCH     = good stock, monitor for entry trigger
+  WAIT      = momentum present but entry not ideal yet
+  AVOID     = overbought or breaking down
+=================================================================
